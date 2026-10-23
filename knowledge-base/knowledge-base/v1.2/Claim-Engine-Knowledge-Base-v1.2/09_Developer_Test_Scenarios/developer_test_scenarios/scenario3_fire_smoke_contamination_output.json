@@ -1,0 +1,280 @@
+{
+ "meta": {
+  "reasoning_mode": "deterministic_fallback (structured synthesis; no LLM)",
+  "llm_invoked": false,
+  "llm_provider": "deterministic_fallback",
+  "retrieval_methods": {
+   "keyword": true,
+   "tfidf_semantic": true,
+   "structured_metadata_filter": true,
+   "evidence_quality_ranking": true,
+   "issue_metadata_match": true,
+   "jurisdiction_filter": true,
+   "embeddings_semantic": false
+  }
+ },
+ "1_claim_overview": {
+  "[ACTIVE]_documented_facts": {
+   "loss_type": "fire_smoke",
+   "date_of_loss": "2025-06-20",
+   "property_type": "residential",
+   "state": "CA",
+   "carrier_position": "Carrier pays visible fire damage but disputes smoke contamination in adjacent rooms as cosmetic cleanable residue",
+   "damage_observations": "soot in adjacent rooms and HVAC returns; persistent odor"
+  },
+  "missing_information": [
+   "policy_language",
+   "engineering_findings",
+   "estimate_disagreements"
+  ]
+ },
+ "2_disputed_issues": [
+  {
+   "issue": "fire smoke dispute",
+   "mechanism": "fire_smoke",
+   "component": "HVAC"
+  }
+ ],
+ "3_carrier_position": [
+  {
+   "issue": "fire smoke dispute",
+   "[ACTIVE]_carrier_position": "Carrier pays visible fire damage but disputes smoke contamination in adjacent rooms as cosmetic cleanable residue",
+   "documented_in_active_file": true,
+   "is_adverse": true
+  }
+ ],
+ "4_evidence_assessment": [
+  {
+   "issue": "fire smoke dispute",
+   "evidence_supporting_carrier": [
+    "Carrier pays visible fire damage but disputes smoke contamination in adjacent rooms as cosmetic cleanable residue",
+    "see competing hypotheses for which evidence would support the carrier"
+   ],
+   "evidence_contradicting_carrier": [
+    "insured IH report: chloride-bearing residue in adjacent rooms"
+   ],
+   "competing_hypotheses": [
+    {
+     "explanation": "Fire/smoke from the covered event",
+     "supporting_evidence": [
+      "continuity of soot/char from origin",
+      "HVAC-distributed residue"
+     ],
+     "contradictory_evidence": [
+      "pre-existing soot",
+      "industrial/agricultural source"
+     ],
+     "missing_evidence": [
+      "NFPA 921 origin & cause",
+      "chloride/soot testing"
+     ],
+     "verification_methods": [
+      "NFPA 921; corrosive-byproduct testing"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Pre-existing contamination / soot",
+     "supporting_evidence": [
+      "historical cooking/smoking residue"
+     ],
+     "contradictory_evidence": [
+      "event-continuous distribution"
+     ],
+     "missing_evidence": [
+      "pre-loss condition"
+     ],
+     "verification_methods": [
+      "comparative sampling"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Cosmetic residue vs functional damage",
+     "supporting_evidence": [
+      "surface residue, cleanable"
+     ],
+     "contradictory_evidence": [
+      "embedded corrosive byproducts, odor"
+     ],
+     "missing_evidence": [
+      "cleaning test",
+      "odor assessment"
+     ],
+     "verification_methods": [
+      "cleaning vs replacement test"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Electrical/appliance ignition (coverage/subrogation)",
+     "supporting_evidence": [
+      "origin at electrical/appliance"
+     ],
+     "contradictory_evidence": [
+      "external ignition source"
+     ],
+     "missing_evidence": [
+      "origin-cause report"
+     ],
+     "verification_methods": [
+      "NFPA 921 electrical analysis"
+     ],
+     "uncertainty": "high",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    }
+   ]
+  }
+ ],
+ "5_historical_intelligence": [
+  {
+   "issue": "fire smoke dispute",
+   "[HISTORICAL KB]_retrieved_cases": [
+    {
+     "case": "case31",
+     "issue_id": "CE-ISSUE-0165",
+     "carrier_statement": "Based on the facts, methodology, evidence, and reasoning set forth above, it is my opinion that Tyson's timekeeper fees at issue in the current action should be",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.082
+    },
+    {
+     "case": "case259",
+     "issue_id": "CE-ISSUE-0113",
+     "carrier_statement": "NOT_EXTRACTED",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "none",
+     "relevance": 0.187
+    },
+    {
+     "case": "case174",
+     "issue_id": "CE-ISSUE-0066",
+     "carrier_statement": "NOT_EXTRACTED",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "PENDING/UNRESOLVED",
+      "source": "docket status"
+     },
+     "statement_type": "none",
+     "relevance": 0.166
+    },
+    {
+     "case": "case125",
+     "issue_id": "CE-ISSUE-0033",
+     "carrier_statement": "NOT_EXTRACTED",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "PENDING/UNRESOLVED",
+      "source": "docket status"
+     },
+     "statement_type": "none",
+     "relevance": 0.106
+    }
+   ],
+   "applicable_playbooks": [
+    "PB-FIRE-VISIBLE-VS-CONCEALED",
+    "PB-FIRE-SMOKE-MIGRATION",
+    "PB-FIRE-SOOT-RESIDUE"
+   ]
+  }
+ ],
+ "6_investigation_opportunities": [
+  {
+   "issue": "fire smoke dispute",
+   "recommended": [
+    "NFPA 921 origin & cause",
+    "chloride/soot testing",
+    "pre-loss condition",
+    "cleaning test",
+    "odor assessment",
+    "origin-cause report",
+    "NFPA 921 electrical analysis",
+    "NFPA 921; corrosive-byproduct testing",
+    "cleaning vs replacement test",
+    "comparative sampling"
+   ]
+  }
+ ],
+ "7_strategy_assessment": [
+  {
+   "issue": "fire smoke dispute",
+   "recommendation": "CHALLENGE SUPPORTABLE",
+   "factual_triggers": [
+    "documented carrier position: \"Carrier pays visible fire damage but disputes smoke contamination in adjacent rooms as cosmetic cleanable residue\"",
+    "contradicting evidence: insured IH report: chloride-bearing residue in adjacent rooms"
+   ],
+   "rationale": "A documented carrier position is materially contradicted by identified evidence (above). Gates 1-6 satisfied for this issue.",
+   "gates": {
+    "1_carrier_position_identified": true,
+    "2_relevant_technical_issue": true,
+    "3_specific_contradicting_evidence": true,
+    "4_explains_contradiction": true,
+    "5_missing_or_conflicting_identified": true,
+    "6_source_supported_rationale": true
+   }
+  }
+ ],
+ "8_action_plan": [
+  {
+   "issue": "fire smoke dispute",
+   "priority": "high",
+   "next_step": [
+    "NFPA 921 origin & cause",
+    "chloride/soot testing",
+    "pre-loss condition"
+   ],
+   "depends_on": "obtaining the active carrier position + loss-appropriate testing",
+   "no_deadlines_invented": true
+  }
+ ],
+ "9_attorney_preparation": {
+  "legal_questions_to_verify": [
+   "Concurrent-causation / anti-concurrent-cause rule (state-specific)",
+   "Governing CA law on fire smoke (VERIFY)"
+  ],
+  "attorney_evidence_checklist": [
+   "policy + endorsements index [ACTIVE]",
+   "denial letter [ACTIVE]",
+   "carrier/engineer report [ACTIVE]",
+   "independent report + estimate [ACTIVE]",
+   "captioned photo set [ACTIVE]",
+   "claim chronology [ACTIVE]",
+   "relevant historical case citations [HISTORICAL KB, cited above]",
+   "state-law research memo (VERIFY)"
+  ],
+  "note": "No legal conclusions are offered; items marked VERIFY require attorney research in the governing state."
+ },
+ "10_confidence_and_limitations": {
+  "reasoning_engine": "deterministic_fallback (structured synthesis; no LLM)",
+  "actual_LLM_invoked": false,
+  "limitations": [
+   "Historical knowledge is public CourtListener-derived and de-identified; it NEVER establishes facts about THIS active claim.",
+   "Where the active carrier position is not provided, no challenge is asserted (INSUFFICIENT EVIDENCE).",
+   "No capability is human-expert-validated; attorney/engineer review required before action.",
+   "Deterministic fallback used (no LLM credentials): structured synthesis over retrieved evidence, NOT semantic LLM reasoning."
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "loss_type": "water_plumbing",
+ "date_of_loss": "2025-02-01",
+ "property_type": "residential",
+ "state": "FL",
+ "carrier_position": "Carrier denies citing long-term seepage and deterioration of the supply line",
+ "damage_observations": "staining rings and corrosion around the supply line; microbial growth",
+ "inspection_findings": "no sudden-event evidence documented yet",
+ "available_evidence": []
+}

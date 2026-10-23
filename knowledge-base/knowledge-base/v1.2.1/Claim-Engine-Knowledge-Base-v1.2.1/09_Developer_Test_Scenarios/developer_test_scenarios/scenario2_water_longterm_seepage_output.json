@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "reasoning_mode": "deterministic_fallback (structured synthesis; no LLM)",
+  "llm_invoked": false,
+  "llm_provider": "deterministic_fallback",
+  "retrieval_methods": {
+   "keyword": true,
+   "tfidf_semantic": true,
+   "structured_metadata_filter": true,
+   "evidence_quality_ranking": true,
+   "issue_metadata_match": true,
+   "jurisdiction_filter": true,
+   "embeddings_semantic": false
+  }
+ },
+ "1_claim_overview": {
+  "[ACTIVE]_documented_facts": {
+   "loss_type": "water_plumbing",
+   "date_of_loss": "2025-02-01",
+   "property_type": "residential",
+   "state": "FL",
+   "carrier_position": "Carrier denies citing long-term seepage and deterioration of the supply line",
+   "damage_observations": "staining rings and corrosion around the supply line; microbial growth"
+  },
+  "missing_information": [
+   "policy_language",
+   "engineering_findings",
+   "estimate_disagreements"
+  ]
+ },
+ "2_disputed_issues": [
+  {
+   "issue": "water plumbing dispute",
+   "mechanism": "water_plumbing",
+   "component": "plumbing/supply"
+  }
+ ],
+ "3_carrier_position": [
+  {
+   "issue": "water plumbing dispute",
+   "[ACTIVE]_carrier_position": "Carrier denies citing long-term seepage and deterioration of the supply line",
+   "documented_in_active_file": true,
+   "is_adverse": true
+  }
+ ],
+ "4_evidence_assessment": [
+  {
+   "issue": "water plumbing dispute",
+   "evidence_supporting_carrier": [
+    "Carrier denies citing long-term seepage and deterioration of the supply line",
+    "see competing hypotheses for which evidence would support the carrier"
+   ],
+   "evidence_contradicting_carrier": [
+    "NONE PROVIDED in the active file - obtain loss-appropriate testing (see investigation)"
+   ],
+   "competing_hypotheses": [
+    {
+     "explanation": "Sudden & accidental discharge (covered)",
+     "supporting_evidence": [
+      "single event, clean break/burst",
+      "rapid saturation pattern"
+     ],
+     "contradictory_evidence": [
+      "staining rings / long-term seepage marks",
+      "corrosion over time"
+     ],
+     "missing_evidence": [
+      "plumber report",
+      "moisture mapping"
+     ],
+     "verification_methods": [
+      "moisture-meter mapping; Cat 1/2/3 (IICRC S500)"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Long-term seepage / repeated leakage (often excluded)",
+     "supporting_evidence": [
+      "tide lines / staining layers",
+      "corrosion, microbial growth"
+     ],
+     "contradictory_evidence": [
+      "sudden-event evidence"
+     ],
+     "missing_evidence": [
+      "date-of-onset",
+      "maintenance records"
+     ],
+     "verification_methods": [
+      "destructive moisture inspection"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Wear/corrosion of plumbing (age)",
+     "supporting_evidence": [
+      "corroded supply lines, old fittings"
+     ],
+     "contradictory_evidence": [
+      "new fittings, sudden rupture"
+     ],
+     "missing_evidence": [
+      "pipe age/material"
+     ],
+     "verification_methods": [
+      "pipe-material metallurgy"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Installation/workmanship defect",
+     "supporting_evidence": [
+      "improper joints/solder, code non-compliance"
+     ],
+     "contradictory_evidence": [
+      "code-compliant install"
+     ],
+     "missing_evidence": [
+      "permit/inspection records"
+     ],
+     "verification_methods": [
+      "joint/fitting inspection"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Sewer/drain backup (endorsement-dependent)",
+     "supporting_evidence": [
+      "backup from sewer/drain line"
+     ],
+     "contradictory_evidence": [
+      "supply-side failure"
+     ],
+     "missing_evidence": [
+      "sewer scope",
+      "endorsement check (e.g. HQ-208)"
+     ],
+     "verification_methods": [
+      "sewer camera scope"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Flood (separate flood policy)",
+     "supporting_evidence": [
+      "surface water / rising water intrusion"
+     ],
+     "contradictory_evidence": [
+      "internal plumbing source"
+     ],
+     "missing_evidence": [
+      "flood vs water-damage classification"
+     ],
+     "verification_methods": [
+      "elevation/inundation analysis"
+     ],
+     "uncertainty": "high",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    }
+   ]
+  }
+ ],
+ "5_historical_intelligence": [
+  {
+   "issue": "water plumbing dispute",
+   "[HISTORICAL KB]_retrieved_cases": [
+    {
+     "case": "case170",
+     "issue_id": "CE-ISSUE-0063",
+     "carrier_statement": "The amount we will pay is determined by the following steps: a.",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.087
+    },
+    {
+     "case": "case341",
+     "issue_id": "CE-ISSUE-0175",
+     "carrier_statement": "NOT_EXTRACTED",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "none",
+     "relevance": 0.158
+    },
+    {
+     "case": "case119",
+     "issue_id": "CE-ISSUE-0029",
+     "carrier_statement": "NOT_EXTRACTED",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "none",
+     "relevance": 0.149
+    },
+    {
+     "case": "case218",
+     "issue_id": "CE-ISSUE-0092",
+     "carrier_statement": "NOT_EXTRACTED",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "none",
+     "relevance": 0.132
+    }
+   ],
+   "applicable_playbooks": [
+    "PB-WATER-SUDDEN-VS-SEEPAGE",
+    "PB-WATER-HIDDEN-MOISTURE",
+    "PB-WATER-MOLD-MICROBIAL"
+   ]
+  }
+ ],
+ "6_investigation_opportunities": [
+  {
+   "issue": "water plumbing dispute",
+   "recommended": [
+    "plumber report",
+    "moisture mapping",
+    "date-of-onset",
+    "maintenance records",
+    "pipe age/material",
+    "permit/inspection records",
+    "destructive moisture inspection",
+    "elevation/inundation analysis",
+    "joint/fitting inspection",
+    "moisture-meter mapping; Cat 1/2/3 (IICRC S500)",
+    "pipe-material metallurgy",
+    "sewer camera scope"
+   ]
+  }
+ ],
+ "7_strategy_assessment": [
+  {
+   "issue": "water plumbing dispute",
+   "recommendation": "CARRIER POSITION POTENTIALLY SUPPORTED",
+   "factual_triggers": [
+    "documented adverse carrier finding: \"Carrier denies citing long-term seepage and deterioration of the supply line\""
+   ],
+   "rationale": "The carrier's adverse finding stands on this record and no contradicting evidence has been identified. A challenge is NOT yet supportable; obtain the missing evidence above first (the carrier position may be correct).",
+   "gates": {
+    "1_carrier_position_identified": true,
+    "2_relevant_technical_issue": true,
+    "3_specific_contradicting_evidence": false,
+    "4_explains_contradiction": false,
+    "5_missing_or_conflicting_identified": true,
+    "6_source_supported_rationale": true
+   }
+  }
+ ],
+ "8_action_plan": [
+  {
+   "issue": "water plumbing dispute",
+   "priority": "medium (obtain contradicting evidence before disputing)",
+   "next_step": [
+    "plumber report",
+    "moisture mapping",
+    "date-of-onset"
+   ],
+   "depends_on": "obtaining the active carrier position + loss-appropriate testing",
+   "no_deadlines_invented": true
+  }
+ ],
+ "9_attorney_preparation": {
+  "legal_questions_to_verify": [
+   "Concurrent-causation / anti-concurrent-cause rule (state-specific)",
+   "Governing FL law on water plumbing (VERIFY)"
+  ],
+  "attorney_evidence_checklist": [
+   "policy + endorsements index [ACTIVE]",
+   "denial letter [ACTIVE]",
+   "carrier/engineer report [ACTIVE]",
+   "independent report + estimate [ACTIVE]",
+   "captioned photo set [ACTIVE]",
+   "claim chronology [ACTIVE]",
+   "relevant historical case citations [HISTORICAL KB, cited above]",
+   "state-law research memo (VERIFY)"
+  ],
+  "note": "No legal conclusions are offered; items marked VERIFY require attorney research in the governing state."
+ },
+ "10_confidence_and_limitations": {
+  "reasoning_engine": "deterministic_fallback (structured synthesis; no LLM)",
+  "actual_LLM_invoked": false,
+  "limitations": [
+   "Historical knowledge is public CourtListener-derived and de-identified; it NEVER establishes facts about THIS active claim.",
+   "Where the active carrier position is not provided, no challenge is asserted (INSUFFICIENT EVIDENCE).",
+   "No capability is human-expert-validated; attorney/engineer review required before action.",
+   "Deterministic fallback used (no LLM credentials): structured synthesis over retrieved evidence, NOT semantic LLM reasoning."
+  ]
+ }
+}

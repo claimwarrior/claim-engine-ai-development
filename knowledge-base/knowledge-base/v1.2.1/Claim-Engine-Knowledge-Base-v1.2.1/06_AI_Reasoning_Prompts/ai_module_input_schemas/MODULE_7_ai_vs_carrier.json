@@ -1,0 +1,12 @@
+{
+ "module": "ai_vs_carrier",
+ "input_fields": [
+  "carrier_estimate",
+  "independent_estimate",
+  "measurements",
+  "findings"
+ ],
+ "retrieval_filters": [
+  "damage_mechanism"
+ ]
+}

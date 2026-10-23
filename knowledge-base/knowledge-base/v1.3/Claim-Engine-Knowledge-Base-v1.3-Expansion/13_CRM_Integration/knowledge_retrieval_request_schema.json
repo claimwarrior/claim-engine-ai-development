@@ -1,0 +1,14 @@
+{
+ "schema_version": "1.2",
+ "fields": {
+  "query": "str",
+  "loss_type": "opt",
+  "damage_mechanism": "opt",
+  "denial_reason": "opt",
+  "building_component": "opt",
+  "property_type": "opt",
+  "state": "opt",
+  "require_documented_carrier": "bool",
+  "top": "int"
+ }
+}

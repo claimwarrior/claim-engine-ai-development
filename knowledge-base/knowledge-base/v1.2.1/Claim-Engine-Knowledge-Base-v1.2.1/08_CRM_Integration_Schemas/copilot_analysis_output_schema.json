@@ -1,0 +1,29 @@
+{
+ "schema_version": "1.2",
+ "sections": [
+  "identified_claim_issues",
+  "carrier_positions",
+  "evidence_propositions",
+  "evidence_gaps",
+  "competing_hypotheses",
+  "relevant_historical_intelligence",
+  "suggested_investigation_steps",
+  "potential_estimate_discrepancies",
+  "strategy_recommendations",
+  "recommended_team_actions",
+  "attorney_referral_requirements",
+  "source_citations",
+  "confidence_and_limitations"
+ ],
+ "source_category_labels": [
+  "[ACTIVE] active-claim evidence",
+  "[HISTORICAL KB] historical case knowledge",
+  "[GENERAL] general technical guidance",
+  "[AI] AI-generated analysis"
+ ],
+ "rules": [
+  "these four source categories are never combined",
+  "recommendation enum: CHALLENGE SUPPORTABLE | CARRIER POSITION POTENTIALLY SUPPORTED | INSUFFICIENT EVIDENCE",
+  "every historical assertion carries a citation"
+ ]
+}

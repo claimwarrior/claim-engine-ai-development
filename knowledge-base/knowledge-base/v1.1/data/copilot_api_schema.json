@@ -1,0 +1,40 @@
+{
+ "schema_version": "1.1",
+ "operations": {
+  "analyze_claim": {
+   "request": {
+    "operation": "analyze_claim",
+    "active_claim": "{...}"
+   },
+   "response": "10-section grounded analysis"
+  },
+  "analyze_issue": {
+   "request": {
+    "operation": "analyze_issue",
+    "active_claim": "{...}",
+    "issue_mechanism": "roof_wind_hail"
+   }
+  },
+  "retrieve_relevant_cases": {
+   "request": {
+    "operation": "retrieve_relevant_cases",
+    "query": "str",
+    "mechanism": "opt",
+    "denial_reason": "opt",
+    "state": "opt"
+   }
+  },
+  "retrieve_strategy_playbooks": {
+   "request": {
+    "operation": "retrieve_strategy_playbooks",
+    "mechanism": "opt"
+   }
+  },
+  "identify_evidence_gaps": {},
+  "generate_investigation_recommendations": {},
+  "generate_attorney_referral_prep": {},
+  "explain_sources": {}
+ },
+ "tenant_isolation": "historical KB public/de-identified; active-claim data caller-scoped; no cross-tenant sharing",
+ "auth": "caller wraps dispatch() behind auth + per-claim authorization (not implemented in this phase)"
+}

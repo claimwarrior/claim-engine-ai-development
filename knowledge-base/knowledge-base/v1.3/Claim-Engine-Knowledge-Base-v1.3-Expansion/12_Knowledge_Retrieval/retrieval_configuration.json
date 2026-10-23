@@ -1,0 +1,26 @@
+{
+ "schema_version": "1.2",
+ "methods": {
+  "keyword": true,
+  "tfidf_semantic": true,
+  "structured_filter": true,
+  "evidence_quality_ranking": true,
+  "jurisdiction_filter": true,
+  "embeddings_optional": false
+ },
+ "filters": [
+  "loss_type",
+  "damage_mechanism",
+  "carrier_position(documented)",
+  "building_component",
+  "estimate_scope",
+  "investigation_method",
+  "evidence_gap",
+  "property_type",
+  "jurisdiction",
+  "legal_issue",
+  "strategy_playbook"
+ ],
+ "index_build": "python knowledge_retrieval_package/hybrid_retrieval.py (TF-IDF built in-memory at import; deterministic)",
+ "embeddings_optional_strategy": "If desired, precompute sentence embeddings over the record textview and store {intelligence_id, vector}; swap cosine-over-embeddings behind the same search() signature. NOT required for initial integration."
+}

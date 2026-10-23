@@ -1,0 +1,360 @@
+folder,case,category,property_type,court,genuine_carrier_conclusion,strategy_class,real_photos,denial_grounds
+case01_Docket_71264110,case01,roof_wind_hail,commercial,S.D. Tex.,True,CASE_EXTRACTED,97,wear_and_tear;cosmetic;pre_existing;maintenance;no_functional_damage;installation_defect;excluded_cause;insufficient_wind
+case03_Docket_70754581,case03,roof_wind_hail,commercial,E.D. Mo.,True,CASE_EXTRACTED,67,wear_and_tear;cosmetic;maintenance;excluded_cause;insufficient_wind
+case04_Docket_67559436,case04,roof_wind_hail,commercial,S.D. Tex.,True,CASE_EXTRACTED,50,wear_and_tear;pre_existing;maintenance
+case05_Docket_65405958,case05,roof_wind_hail,unknown,S.D. Tex.,False,TEMPLATE_ONLY,24,installation_defect
+case06_Docket_17100006,case06,roof_wind_hail,commercial,D. Colo.,False,TEMPLATE_ONLY,11,installation_defect;excluded_cause
+case07_Docket_61586764,case07,roof_wind_hail,residential,W.D. Okla.,True,CASE_EXTRACTED,0,wear_and_tear;cosmetic;maintenance;installation_defect;insufficient_wind
+case08_Docket_69034752,case08,roof_wind_hail,unknown,N.D. Ohio,False,TEMPLATE_ONLY,0,excluded_cause
+case09_Docket_8482066,case09,fire_smoke,unknown,N.D. Ala.,False,TEMPLATE_ONLY,0,
+case101_Docket_6257976,case101,roof_wind_hail,unknown,N.D. Tex.,False,TEMPLATE_ONLY,0,excluded_cause
+case102_Docket_67423901,case102,roof_wind_hail,residential,N.D. Tex.,False,TEMPLATE_ONLY,1,excluded_cause
+case103_Docket_6247545,case103,roof_wind_hail,unknown,N.D. Tex.,False,TEMPLATE_ONLY,0,
+case104_Docket_6259441,case104,roof_wind_hail,residential,N.D. Tex.,False,TEMPLATE_ONLY,1,excluded_cause
+case105_Docket_5122830,case105,roof_wind_hail,unknown,W.D. Okla.,False,TEMPLATE_ONLY,0,
+case106_Docket_16416097,case106,roof_wind_hail,residential,E.D. Tex.,False,TEMPLATE_ONLY,1,
+case107_Docket_6334079,case107,roof_wind_hail,residential,E.D. Tex.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;excluded_cause
+case108_Docket_68000504,case108,roof_wind_hail,unknown,E.D. Tex.,True,CASE_EXTRACTED,1,wear_and_tear;cosmetic;pre_existing;maintenance;no_functional_damage;excluded_cause;insufficient_wind
+case109_Docket_68276996,case109,roof_wind_hail,commercial,N.D. Tex.,True,CASE_EXTRACTED,51,cosmetic;pre_existing;maintenance;no_functional_damage;installation_defect;excluded_cause;insufficient_wind
+case111_Docket_61687652,case111,structural_foundation,residential,S.D. Fla.,False,TEMPLATE_ONLY,241,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case114_Docket_73529380,case114,other_losses,commercial,gamd,False,TEMPLATE_ONLY,164,
+case115_Docket_72130716,case115,fire_smoke,unknown,W.D. Tex.,False,TEMPLATE_ONLY,8,maintenance;installation_defect;excluded_cause
+case116_Docket_69598041,case116,roof_wind_hail,unknown,W.D. Tex.,False,TEMPLATE_ONLY,0,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case118_Docket_73362229,case118,structural_foundation,residential,ncwd,False,TEMPLATE_ONLY,0,wear_and_tear;installation_defect
+case119_Docket_63139150,case119,water_plumbing,unknown,S.D. Fla.,False,TEMPLATE_ONLY,9,excluded_cause
+case11_Docket_72385238,case11,water_plumbing,residential,E.D. Mo.,False,TEMPLATE_ONLY,7,installation_defect
+case120_Docket_67135988,case120,water_plumbing,commercial,E.D. Pa.,False,TEMPLATE_ONLY,32,installation_defect
+case122_Docket_69491471,case122,water_plumbing,commercial,N.D. Ohio,True,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case123_Docket_68858816,case123,roof_wind_hail,unknown,D.N.J.,False,TEMPLATE_ONLY,2,installation_defect
+case125_Docket_66706505,case125,fire_smoke,unknown,C.D. Cal.,False,TEMPLATE_ONLY,53,wear_and_tear;maintenance;installation_defect;excluded_cause
+case126_Docket_18551995,case126,fire_smoke,unknown,D. Mass.,False,TEMPLATE_ONLY,0,
+case128_Docket_43185905,case128,fire_smoke,unknown,W.D. Wash.,True,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case12_Docket_73505368,case12,roof_wind_hail,commercial,N.D. Ill.,False,TEMPLATE_ONLY,0,
+case130_Docket_13351995,case130,water_plumbing,commercial,ded,False,TEMPLATE_ONLY,1,excluded_cause
+case134_Docket_71984055,case134,other_losses,commercial,S.D.N.Y.,False,TEMPLATE_ONLY,1,wear_and_tear;maintenance;installation_defect;excluded_cause
+case136_Docket_17286886,case136,fire_smoke,unknown,E.D. Pa.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case138_Docket_71100588,case138,fire_smoke,residential,S.D. Fla.,False,TEMPLATE_ONLY,15,maintenance;installation_defect;excluded_cause
+case13_Docket_73128959,case13,roof_wind_hail,unknown,E.D. Pa.,False,TEMPLATE_ONLY,1,
+case140_Docket_62982747,case140,roof_wind_hail,commercial,S.D. Miss.,False,TEMPLATE_ONLY,197,wear_and_tear;cosmetic;pre_existing;maintenance;installation_defect;insufficient_wind
+case141_Docket_69485543,case141,water_plumbing,residential,W.D. Mo.,False,TEMPLATE_ONLY,5,wear_and_tear;maintenance;installation_defect;excluded_cause
+case144_Docket_74882088,case144,fire_smoke,commercial,med,False,TEMPLATE_ONLY,4,maintenance;installation_defect;excluded_cause
+case145_Docket_70312547,case145,fire_smoke,residential,E.D. Mo.,False,TEMPLATE_ONLY,66,wear_and_tear;maintenance;no_functional_damage;installation_defect;excluded_cause
+case146_Docket_17189513,case146,fire_smoke,unknown,W.D. Tex.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case147_Docket_73171797,case147,roof_wind_hail,residential,W.D. Okla.,True,TEMPLATE_ONLY,4,wear_and_tear;cosmetic;pre_existing;maintenance;installation_defect;excluded_cause;insufficient_wind
+case148_Docket_66822665,case148,fire_smoke,unknown,W.D. Mo.,False,TEMPLATE_ONLY,237,
+case14_Docket_70757297,case14,roof_wind_hail,residential,N.D. Ga.,False,TEMPLATE_ONLY,0,maintenance;installation_defect;excluded_cause
+case151_Docket_16194399,case151,other_losses,residential,S.D. Tex.,False,TEMPLATE_ONLY,0,excluded_cause
+case152_Docket_16093528,case152,fire_smoke,unknown,E.D. Tex.,False,TEMPLATE_ONLY,0,
+case153_Docket_73719039,case153,commercial_bi,unknown,D. Kan.,False,TEMPLATE_ONLY,52,maintenance;excluded_cause
+case154_Docket_7735147,case154,other_losses,residential,S.D. Ohio,False,TEMPLATE_ONLY,46,
+case155_Docket_17243407,case155,fire_smoke,unknown,S.D. Tex.,False,TEMPLATE_ONLY,0,
+case156_Docket_74835104,case156,roof_wind_hail,residential,N.D. Fla.,False,TEMPLATE_ONLY,461,installation_defect
+case157_Docket_7624591,case157,roof_wind_hail,residential,S.D. Tex.,True,TEMPLATE_ONLY,28,installation_defect
+case158_Docket_16471965,case158,roof_wind_hail,residential,E.D. Tex.,False,TEMPLATE_ONLY,0,
+case159_Docket_66754219,case159,roof_wind_hail,unknown,S.D. Miss.,False,TEMPLATE_ONLY,3,
+case15_Docket_8482066,case15,roof_wind_hail,commercial,N.D. Ala.,True,CASE_EXTRACTED,601,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case161_Docket_68445798,case161,water_plumbing,residential,C.D. Cal.,True,TEMPLATE_ONLY,31,wear_and_tear;maintenance;installation_defect;excluded_cause
+case162_Docket_59962552,case162,water_plumbing,unknown,M.D. Ala.,False,TEMPLATE_ONLY,0,maintenance;installation_defect;excluded_cause
+case163_Docket_16254570,case163,water_plumbing,unknown,S.D. Tex.,False,TEMPLATE_ONLY,0,wear_and_tear;installation_defect
+case164_Docket_68900098,case164,water_plumbing,unknown,mtd,False,TEMPLATE_ONLY,7,maintenance
+case165_Docket_16599060,case165,water_plumbing,residential,S.D. Tex.,False,TEMPLATE_ONLY,1,
+case169_Docket_71702774,case169,roof_wind_hail,unknown,mdd,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case16_Docket_60370224,case16,other_losses,commercial,nced,False,TEMPLATE_ONLY,0,wear_and_tear;cosmetic;maintenance;installation_defect;excluded_cause;insufficient_wind
+case170_Docket_67801671,case170,water_plumbing,residential,M.D. Fla.,True,TEMPLATE_ONLY,16,wear_and_tear;maintenance;installation_defect;excluded_cause
+case171_Docket_69186054,case171,structural_foundation,unknown,E.D. Pa.,False,TEMPLATE_ONLY,24,wear_and_tear;maintenance;installation_defect;excluded_cause
+case172_Docket_18722089,case172,roof_wind_hail,commercial,W.D. La.,False,TEMPLATE_ONLY,35,wear_and_tear;maintenance;installation_defect;excluded_cause
+case174_Docket_71844587,case174,fire_smoke,unknown,C.D. Cal.,False,TEMPLATE_ONLY,192,wear_and_tear;maintenance;installation_defect;excluded_cause
+case176_Docket_63135063,case176,structural_foundation,residential,S.D. Fla.,False,TEMPLATE_ONLY,55,wear_and_tear;pre_existing;maintenance;installation_defect
+case177_Docket_16788233,case177,roof_wind_hail,unknown,N.D. Cal.,False,TEMPLATE_ONLY,285,wear_and_tear;maintenance;excluded_cause
+case178_Docket_18373652,case178,other_losses,unknown,D.S.C.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case179_Docket_73208159,case179,other_losses,commercial,N.D. Ill.,False,TEMPLATE_ONLY,20,wear_and_tear;maintenance;installation_defect;excluded_cause
+case17_Docket_69447734,case17,water_plumbing,unknown,W.D. Tex.,False,TEMPLATE_ONLY,1,
+case180_Docket_72152471,case180,roof_wind_hail,unknown,W.D. Okla.,False,TEMPLATE_ONLY,0,cosmetic
+case181_Docket_68827733,case181,roof_wind_hail,unknown,N.D. Cal.,False,TEMPLATE_ONLY,140,wear_and_tear;maintenance;excluded_cause
+case183_Docket_67817179,case183,roof_wind_hail,commercial,D. Kan.,False,TEMPLATE_ONLY,47,wear_and_tear;maintenance;installation_defect;excluded_cause
+case184_Docket_69438617,case184,water_plumbing,commercial,N.D. Ill.,False,TEMPLATE_ONLY,15,wear_and_tear;maintenance;installation_defect;excluded_cause
+case188_Docket_71309767,case188,other_losses,unknown,M.D. Fla.,False,TEMPLATE_ONLY,15,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case18_Docket_71734670,case18,fire_smoke,unknown,E.D. Va.,False,TEMPLATE_ONLY,547,
+case190_Docket_73267196,case190,roof_wind_hail,residential,E.D. Mo.,False,TEMPLATE_ONLY,32,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause;insufficient_wind
+case191_Docket_71585193,case191,fire_smoke,residential,E.D. Va.,False,TEMPLATE_ONLY,1,wear_and_tear;pre_existing;maintenance;no_functional_damage;installation_defect;excluded_cause
+case197_Docket_71868572,case197,roof_wind_hail,commercial,N.D. Tex.,False,TEMPLATE_ONLY,48,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case198_Docket_68810888,case198,roof_wind_hail,residential,N.D. Ill.,True,CASE_EXTRACTED,71,wear_and_tear;cosmetic;pre_existing;maintenance;installation_defect;excluded_cause;insufficient_wind
+case199_Docket_73213537,case199,fire_smoke,unknown,N.D. Ga.,False,TEMPLATE_ONLY,17,
+case19_Docket_71017714,case19,fire_smoke,residential,M.D. Fla.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case200_Docket_72069932,case200,water_plumbing,unknown,dcd,True,CASE_EXTRACTED,60,wear_and_tear;maintenance;installation_defect;excluded_cause
+case201_Docket_26976211,case201,water_plumbing,commercial,W.D. Ky.,False,TEMPLATE_ONLY,318,wear_and_tear;maintenance;installation_defect;excluded_cause
+case202_Docket_60051616,case202,roof_wind_hail,commercial,D. Colo.,True,TEMPLATE_ONLY,67,installation_defect;insufficient_wind
+case203_Docket_17372160,case203,fire_smoke,commercial,D. Conn.,False,TEMPLATE_ONLY,13,wear_and_tear;maintenance;installation_defect;excluded_cause
+case209_Docket_67713822,case209,roof_wind_hail,residential,W.D. Okla.,False,TEMPLATE_ONLY,0,wear_and_tear;cosmetic;pre_existing;maintenance;no_functional_damage;installation_defect;excluded_cause;insufficient_wind
+case20_Docket_64870283,case20,other_losses,unknown,mdd,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case210_Docket_6425868,case210,fire_smoke,commercial,E.D. Pa.,False,TEMPLATE_ONLY,37,wear_and_tear;maintenance;installation_defect
+case213_Docket_69674691,case213,other_losses,unknown,S.D. Fla.,False,TEMPLATE_ONLY,1,maintenance;excluded_cause
+case218_Docket_67109624,case218,water_plumbing,residential,S.D. Fla.,False,TEMPLATE_ONLY,8,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case219_Docket_67723104,case219,fire_smoke,unknown,N.D. Ala.,False,TEMPLATE_ONLY,53,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case222_Docket_69488719,case222,other_losses,residential,S.D.N.Y.,True,CASE_EXTRACTED,0,maintenance;excluded_cause
+case223_Docket_68016972,case223,fire_smoke,unknown,gamd,False,TEMPLATE_ONLY,25,excluded_cause
+case225_Docket_70554115,case225,roof_wind_hail,unknown,N.D. Ga.,False,TEMPLATE_ONLY,112,
+case226_Docket_67797459,case226,water_plumbing,residential,S.D. Fla.,False,TEMPLATE_ONLY,944,wear_and_tear;maintenance;installation_defect;excluded_cause
+case228_Docket_65645787,case228,fire_smoke,residential,W.D. Wash.,False,TEMPLATE_ONLY,892,wear_and_tear;maintenance;installation_defect;excluded_cause
+case22_Docket_74648990,case22,roof_wind_hail,residential,S.D. Tex.,True,TEMPLATE_ONLY,134,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case231_Docket_70904252,case231,other_losses,unknown,N.D. Ohio,False,TEMPLATE_ONLY,0,maintenance;installation_defect;excluded_cause
+case232_Docket_69768309,case232,structural_foundation,unknown,D. Mass.,False,TEMPLATE_ONLY,0,
+case233_Docket_60625475,case233,fire_smoke,commercial,E.D. Pa.,False,TEMPLATE_ONLY,48,wear_and_tear;maintenance;installation_defect;excluded_cause
+case236_Docket_64905089,case236,fire_smoke,unknown,nmd,False,TEMPLATE_ONLY,75,wear_and_tear;maintenance;excluded_cause
+case237_Docket_69162582,case237,other_losses,residential,wyd,False,TEMPLATE_ONLY,42,wear_and_tear;maintenance;installation_defect;excluded_cause
+case238_Docket_70896914,case238,other_losses,unknown,W.D. Pa.,False,TEMPLATE_ONLY,150,wear_and_tear;maintenance;installation_defect;excluded_cause
+case239_Docket_70424827,case239,water_plumbing,commercial,N.D. Fla.,False,TEMPLATE_ONLY,9,wear_and_tear;maintenance;no_functional_damage;installation_defect;excluded_cause
+case23_Docket_68849437,case23,fire_smoke,unknown,M.D. Fla.,False,TEMPLATE_ONLY,185,
+case240_Docket_70803207,case240,roof_wind_hail,commercial,N.D. Ill.,False,TEMPLATE_ONLY,17,wear_and_tear;cosmetic;maintenance;installation_defect;excluded_cause;insufficient_wind
+case242_Docket_70720203,case242,roof_wind_hail,commercial,N.D. Ill.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case243_Docket_71941201,case243,water_plumbing,unknown,E.D. Mich.,False,TEMPLATE_ONLY,68,wear_and_tear;maintenance;installation_defect;excluded_cause
+case244_Docket_67468345,case244,structural_foundation,unknown,E.D.N.Y.,False,TEMPLATE_ONLY,172,
+case245_Docket_69458926,case245,roof_wind_hail,unknown,D. Ariz.,False,TEMPLATE_ONLY,131,wear_and_tear;maintenance;installation_defect;excluded_cause
+case246_Docket_14593418,case246,other_losses,commercial,S.D. Fla.,False,TEMPLATE_ONLY,6,wear_and_tear;maintenance;installation_defect;excluded_cause
+case249_Docket_68327037,case249,other_losses,residential,D. Colo.,False,TEMPLATE_ONLY,1,pre_existing;maintenance;installation_defect;excluded_cause
+case252_Docket_6588124,case252,fire_smoke,unknown,W.D. Okla.,False,TEMPLATE_ONLY,0,
+case254_Docket_69538037,case254,fire_smoke,residential,W.D. Okla.,False,TEMPLATE_ONLY,0,
+case255_Docket_70566044,case255,fire_smoke,unknown,utd,False,TEMPLATE_ONLY,1,excluded_cause
+case256_Docket_71503526,case256,roof_wind_hail,residential,utd,False,TEMPLATE_ONLY,1,
+case258_Docket_67962818,case258,fire_smoke,unknown,S.D. Cal.,False,TEMPLATE_ONLY,1,
+case259_Docket_60119116,case259,fire_smoke,unknown,C.D. Cal.,False,TEMPLATE_ONLY,0,installation_defect;excluded_cause
+case25_Docket_64892789,case25,roof_wind_hail,residential,M.D. Fla.,False,TEMPLATE_ONLY,262,installation_defect
+case260_Docket_70966724,case260,roof_wind_hail,unknown,lamd,False,TEMPLATE_ONLY,11,
+case261_Docket_65585112,case261,fire_smoke,commercial,D. Colo.,False,TEMPLATE_ONLY,10,
+case262_Docket_60632246,case262,fire_smoke,commercial,nced,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;excluded_cause
+case263_Docket_68432329,case263,fire_smoke,unknown,E.D.N.Y.,False,TEMPLATE_ONLY,8,excluded_cause
+case264_Docket_72184093,case264,other_losses,unknown,E.D.N.Y.,True,CASE_EXTRACTED,15,
+case265_Docket_63185578,case265,other_losses,commercial,E.D.N.Y.,True,CASE_EXTRACTED,6,pre_existing;insufficient_wind
+case268_Docket_69241756,case268,roof_wind_hail,unknown,alsd,False,TEMPLATE_ONLY,12,maintenance;installation_defect;excluded_cause
+case26_Docket_67095746,case26,roof_wind_hail,unknown,W.D. Tenn.,True,TEMPLATE_ONLY,1,wear_and_tear;pre_existing;installation_defect;excluded_cause;insufficient_wind
+case271_Docket_69438900,case271,water_plumbing,residential,mab,True,TEMPLATE_ONLY,0,maintenance;installation_defect
+case272_Docket_7194480,case272,water_plumbing,residential,D.N.J.,False,TEMPLATE_ONLY,6,wear_and_tear;pre_existing;excluded_cause
+case273_Docket_69802438,case273,roof_wind_hail,unknown,ncmd,True,CASE_EXTRACTED,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case274_Docket_68516386,case274,water_plumbing,residential,E.D. La.,False,TEMPLATE_ONLY,4,installation_defect
+case276_Docket_18750968,case276,roof_wind_hail,residential,S.D. Fla.,False,TEMPLATE_ONLY,49,wear_and_tear;maintenance;installation_defect;insufficient_wind
+case277_Docket_18532725,case277,roof_wind_hail,commercial,S.D. Tex.,False,TEMPLATE_ONLY,287,cosmetic;no_functional_damage;installation_defect
+case278_Docket_66924780,case278,roof_wind_hail,commercial,S.D. Ohio,False,TEMPLATE_ONLY,148,wear_and_tear;maintenance;installation_defect
+case279_Docket_29112206,case279,roof_wind_hail,unknown,M.D. Fla.,False,TEMPLATE_ONLY,1,wear_and_tear;maintenance;installation_defect;excluded_cause
+case27_Docket_17325782,case27,other_losses,unknown,N.D. Cal.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case280_Docket_16790363,case280,roof_wind_hail,unknown,S.D. Tex.,True,CASE_EXTRACTED,1,wear_and_tear;maintenance;excluded_cause;insufficient_wind
+case281_Docket_63374446,case281,roof_wind_hail,commercial,W.D. Tenn.,True,CASE_EXTRACTED,70,wear_and_tear;cosmetic;maintenance;excluded_cause
+case282_Docket_68773848,case282,water_plumbing,residential,M.D. Fla.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case283_Docket_15939842,case283,roof_wind_hail,residential,vid,True,TEMPLATE_ONLY,104,cosmetic;pre_existing;no_functional_damage;installation_defect;excluded_cause
+case284_Docket_6981966,case284,roof_wind_hail,unknown,S.D. Miss.,False,TEMPLATE_ONLY,42,
+case285_Docket_72129759,case285,roof_wind_hail,unknown,msnd,False,TEMPLATE_ONLY,62,pre_existing;maintenance
+case286_Docket_60188877,case286,roof_wind_hail,unknown,E.D. Tex.,True,TEMPLATE_ONLY,35,wear_and_tear;maintenance;no_functional_damage;installation_defect;excluded_cause;insufficient_wind
+case287_Docket_59074069,case287,roof_wind_hail,unknown,D. Mass.,False,TEMPLATE_ONLY,29,
+case288_Docket_64946325,case288,roof_wind_hail,residential,ncmd,False,TEMPLATE_ONLY,18,installation_defect
+case289_Docket_70677255,case289,roof_wind_hail,unknown,D.R.I.,False,TEMPLATE_ONLY,14,pre_existing;maintenance;installation_defect;excluded_cause
+case28_Docket_72352968,case28,roof_wind_hail,unknown,lamd,False,TEMPLATE_ONLY,1,installation_defect;excluded_cause;insufficient_wind
+case290_Docket_67863960,case290,roof_wind_hail,unknown,W.D. Tex.,False,TEMPLATE_ONLY,0,wear_and_tear
+case291_Docket_71576229,case291,roof_wind_hail,commercial,innd,False,TEMPLATE_ONLY,5,
+case294_Docket_68995873,case294,roof_wind_hail,commercial,M.D. Fla.,False,TEMPLATE_ONLY,154,
+case296_Docket_66699915,case296,other_losses,commercial,D. Colo.,False,TEMPLATE_ONLY,13,pre_existing;excluded_cause
+case297_Docket_6493936,case297,roof_wind_hail,residential,E.D. Mich.,False,TEMPLATE_ONLY,96,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case298_Docket_18454941,case298,commercial_bi,commercial,W.D. Tex.,False,TEMPLATE_ONLY,8,maintenance;excluded_cause
+case299_Docket_68039189,case299,roof_wind_hail,unknown,E.D. La.,False,TEMPLATE_ONLY,0,pre_existing;excluded_cause
+case29_Docket_17208534,case29,fire_smoke,unknown,S.D. Tex.,False,TEMPLATE_ONLY,64,
+case300_Docket_69230613,case300,roof_wind_hail,residential,E.D. La.,False,TEMPLATE_ONLY,7,excluded_cause
+case301_Docket_67497033,case301,water_plumbing,commercial,S.D.N.Y.,False,TEMPLATE_ONLY,0,
+case305_Docket_64858646,case305,structural_foundation,unknown,N.D. Fla.,False,TEMPLATE_ONLY,1,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case306_Docket_60276395,case306,water_plumbing,residential,W.D. La.,True,TEMPLATE_ONLY,5,wear_and_tear;maintenance;installation_defect;excluded_cause
+case307_Docket_67861261,case307,fire_smoke,unknown,E.D. Pa.,False,TEMPLATE_ONLY,42,
+case309_Docket_59710494,case309,water_plumbing,commercial,D. Mass.,False,TEMPLATE_ONLY,10,installation_defect
+case30_Docket_71915144,case30,water_plumbing,commercial,C.D. Cal.,False,TEMPLATE_ONLY,225,wear_and_tear;maintenance;installation_defect;excluded_cause
+case310_Docket_59738766,case310,roof_wind_hail,unknown,N.D. Ga.,False,TEMPLATE_ONLY,3,maintenance;installation_defect;excluded_cause
+case311_Docket_68163014,case311,roof_wind_hail,residential,E.D. La.,False,TEMPLATE_ONLY,1,pre_existing
+case312_Docket_68150149,case312,roof_wind_hail,residential,E.D. La.,False,TEMPLATE_ONLY,1,pre_existing;excluded_cause
+case313_Docket_74683617,case313,structural_foundation,unknown,M.D. Fla.,True,CASE_EXTRACTED,11,wear_and_tear;maintenance
+case314_Docket_67665409,case314,water_plumbing,unknown,E.D. La.,False,TEMPLATE_ONLY,0,excluded_cause
+case315_Docket_68622496,case315,fire_smoke,commercial,E.D. Va.,False,TEMPLATE_ONLY,18,maintenance;excluded_cause
+case317_Docket_15880854,case317,roof_wind_hail,unknown,N.D. Tex.,False,TEMPLATE_ONLY,0,wear_and_tear;cosmetic;maintenance;installation_defect;excluded_cause
+case318_Docket_70261603,case318,structural_foundation,residential,E.D.N.Y.,False,TEMPLATE_ONLY,0,excluded_cause
+case31_Docket_65751613,case31,fire_smoke,unknown,N.D. Cal.,True,TEMPLATE_ONLY,273,
+case320_Docket_16798073,case320,roof_wind_hail,commercial,E.D. La.,False,TEMPLATE_ONLY,1,wear_and_tear;excluded_cause;insufficient_wind
+case322_Docket_69660990,case322,roof_wind_hail,unknown,E.D. Tex.,False,TEMPLATE_ONLY,0,
+case325_Docket_73567748,case325,structural_foundation,commercial,D.S.C.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect
+case326_Docket_8166800,case326,structural_foundation,unknown,tned,False,TEMPLATE_ONLY,10,
+case327_Docket_17292841,case327,water_plumbing,unknown,W.D. Pa.,False,TEMPLATE_ONLY,0,
+case328_Docket_72533736,case328,roof_wind_hail,commercial,E.D. La.,False,TEMPLATE_ONLY,8,maintenance;installation_defect
+case329_Docket_6243111,case329,water_plumbing,unknown,N.D. Tex.,False,TEMPLATE_ONLY,0,
+case334_Docket_73669834,case334,fire_smoke,unknown,N.D. Tex.,False,TEMPLATE_ONLY,0,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case335_Docket_70260750,case335,roof_wind_hail,residential,W.D. Okla.,False,TEMPLATE_ONLY,6,wear_and_tear
+case336_Docket_74678369,case336,fire_smoke,unknown,M.D. Fla.,False,TEMPLATE_ONLY,26,excluded_cause
+case337_Docket_17356430,case337,fire_smoke,commercial,E.D.N.Y.,True,TEMPLATE_ONLY,29,maintenance;excluded_cause
+case338_Docket_69012416,case338,fire_smoke,unknown,D. Colo.,False,TEMPLATE_ONLY,19,
+case339_Docket_63175644,case339,fire_smoke,commercial,D. Minn.,False,TEMPLATE_ONLY,0,
+case33_Docket_68356072,case33,water_plumbing,unknown,C.D. Cal.,False,TEMPLATE_ONLY,1,wear_and_tear;installation_defect;excluded_cause
+case340_Docket_8495903,case340,fire_smoke,residential,E.D.N.Y.,False,TEMPLATE_ONLY,3,
+case341_Docket_60645080,case341,water_plumbing,residential,M.D. Fla.,False,TEMPLATE_ONLY,0,excluded_cause
+case342_Docket_69052879,case342,roof_wind_hail,unknown,W.D. Ky.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case344_Docket_71926444,case344,other_losses,commercial,ncwd,True,CASE_EXTRACTED,9,wear_and_tear;maintenance;installation_defect;excluded_cause
+case346_Docket_69385179,case346,water_plumbing,commercial,wyd,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case347_Docket_69716316,case347,water_plumbing,unknown,tned,False,TEMPLATE_ONLY,1,wear_and_tear;maintenance;installation_defect;excluded_cause
+case348_Docket_67936281,case348,fire_smoke,residential,S.D.N.Y.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case349_Docket_70017564,case349,fire_smoke,unknown,N.D. Ala.,True,TEMPLATE_ONLY,20,wear_and_tear;maintenance;installation_defect;excluded_cause
+case350_Docket_71908518,case350,roof_wind_hail,residential,insd,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case351_Docket_70239613,case351,water_plumbing,residential,D.R.I.,False,TEMPLATE_ONLY,31,wear_and_tear;maintenance;installation_defect;excluded_cause
+case353_Docket_70829709,case353,other_losses,unknown,C.D. Cal.,False,TEMPLATE_ONLY,1,
+case354_Docket_66761159,case354,other_losses,commercial,S.D. Ohio,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case355_Docket_69435278,case355,roof_wind_hail,commercial,M.D. Fla.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case356_Docket_69435602,case356,water_plumbing,commercial,M.D. Fla.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case357_Docket_68203624,case357,roof_wind_hail,unknown,C.D. Cal.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case358_Docket_17299131,case358,water_plumbing,unknown,N.D. Cal.,False,TEMPLATE_ONLY,3,wear_and_tear;maintenance;installation_defect;excluded_cause
+case359_Docket_6320535,case359,other_losses,residential,E.D. Tex.,True,CASE_EXTRACTED,0,excluded_cause
+case35_Docket_67959146,case35,water_plumbing,residential,E.D. Pa.,False,TEMPLATE_ONLY,50,wear_and_tear;excluded_cause
+case360_Docket_17351552,case360,roof_wind_hail,residential,D. Colo.,True,CASE_EXTRACTED,106,no_functional_damage;installation_defect;insufficient_wind
+case361_Docket_60654643,case361,other_losses,residential,E.D. Mich.,False,TEMPLATE_ONLY,9,wear_and_tear;cosmetic;maintenance;installation_defect;excluded_cause;insufficient_wind
+case362_Docket_17129971,case362,commercial_bi,commercial,W.D. Wash.,False,TEMPLATE_ONLY,70,maintenance;excluded_cause
+case363_Docket_64897119,case363,fire_smoke,unknown,W.D. Okla.,True,TEMPLATE_ONLY,6,wear_and_tear;maintenance;installation_defect;excluded_cause
+case364_Docket_64453777,case364,other_losses,residential,S.D. Ohio,False,TEMPLATE_ONLY,3,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case365_Docket_73247711,case365,roof_wind_hail,commercial,vid,True,CASE_EXTRACTED,31,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case366_Docket_59998144,case366,roof_wind_hail,commercial,S.D. Tex.,False,TEMPLATE_ONLY,31,wear_and_tear;cosmetic;maintenance;installation_defect;excluded_cause;insufficient_wind
+case368_Docket_59819356,case368,fire_smoke,unknown,D.S.C.,False,TEMPLATE_ONLY,47,
+case369_Docket_6197993,case369,other_losses,residential,N.D. Tex.,False,TEMPLATE_ONLY,0,maintenance;excluded_cause;insufficient_wind
+case370_Docket_16185560,case370,other_losses,unknown,E.D. Tex.,True,CASE_EXTRACTED,2,maintenance;installation_defect;excluded_cause;insufficient_wind
+case371_Docket_73504563,case371,roof_wind_hail,residential,E.D. Mo.,False,TEMPLATE_ONLY,29,
+case373_Docket_6300168,case373,other_losses,unknown,N.D. Tex.,False,TEMPLATE_ONLY,0,excluded_cause
+case374_Docket_69595950,case374,fire_smoke,commercial,W.D. Tenn.,False,TEMPLATE_ONLY,19,maintenance
+case375_Docket_69764405,case375,fire_smoke,residential,idd,True,TEMPLATE_ONLY,5,wear_and_tear;maintenance;installation_defect;excluded_cause
+case377_Docket_16490879,case377,other_losses,unknown,S.D. Tex.,False,TEMPLATE_ONLY,2,excluded_cause
+case378_Docket_72332580,case378,other_losses,residential,dcd,True,CASE_EXTRACTED,9,wear_and_tear
+case379_OPINION_Citizens_Property_Insurance_Corp_v_Demetrescu,case379,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case37_Docket_69029773,case37,roof_wind_hail,unknown,W.D. Tex.,False,TEMPLATE_ONLY,1,excluded_cause
+case380_OPINION_Monzo_v_Nationwide_Property__Casualty_Insuranc,case380,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case381_OPINION_MERRICK_PRESERVE_CONDOMINIUM_ASSOCIATION_INC_v,case381,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case382_OPINION_Stamatakis_v_Metropolitan_Property__Casualty_I,case382,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case383_OPINION_Citizens_Property_Insurance_Corp_v_Mallett,case383,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case384_OPINION_in_Re_Allstate_Vehicle_and_Property_Insurance,case384,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case385_OPINION_Boardwalk_Apartments_LC_v_State_Auto_Property,case385,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case386_OPINION_Cullman_Bowling_Center_LLC_v_Tower_Insurance_C,case386,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case387_OPINION_Pottenburgh_v_Dryden_Mutual_Insurance_Co,case387,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case388_OPINION_Quade_v_Secura_Insurance,case388,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case389_OPINION_Cooper_v_Farmers_Insurance_Exchange,case389,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case38_Docket_67626781,case38,structural_foundation,commercial,E.D. Mo.,False,TEMPLATE_ONLY,12,wear_and_tear;maintenance;excluded_cause
+case390_OPINION_Walsh_Securities_Inc_v_Cristo_Property_Managem,case390,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case391_OPINION_Gumwood_HP_Shopping_Partners_LP_v_Simon_Proper,case391,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case392_OPINION_in_Re_Liberty_Insurance_Corporation,case392,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case393_OPINION_Suzanne_Harvey_etc_v_Geico_General_Insurance_C,case393,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case394_OPINION_In_Re_Ace_American_Insurance_Company_Endurance,case394,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case395_OPINION_Heritage_Property__Casualty_Insurance_Company,case395,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case396_OPINION_CHEN_PENG_AND_XINGZHI_CHEN_v_CITIZENS_PROPERTY,case396,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case397_OPINION_Citizens_Property_Insurance_v_Simkar_LLC,case397,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case398_OPINION_Travelers_Property_Casualty_Co_of_America_v_Na,case398,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case399_OPINION_Varlen_Corporation_v_Liberty_Mutual_Insurance,case399,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case39_Docket_18568852,case39,other_losses,unknown,D. Mass.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case400_OPINION_FIREMANS_FUND_INSURANCE_COMPANY_v_HOLDER_CONST,case400,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case401_OPINION_Scottsdale_Insurance_v_Deere__Co,case401,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case402_OPINION_Thoens_v_Safeco_Insurance,case402,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case403_OPINION_Cary_v_Automobile_Insurance,case403,cross_loss_legal,unknown,unknown,False,TEMPLATE_ONLY,0,
+case40_Docket_7173923,case40,fire_smoke,unknown,E.D. Pa.,False,TEMPLATE_ONLY,89,
+case431_Docket_69879500,case431,other_losses,commercial,W.D. Wash.,False,TEMPLATE_ONLY,35,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case432_Docket_70654893,case432,other_losses,commercial,W.D. Okla.,False,TEMPLATE_ONLY,7,wear_and_tear;pre_existing;maintenance;excluded_cause;insufficient_wind
+case433_Docket_18541368,case433,water_plumbing,commercial,N.D. Ill.,False,TEMPLATE_ONLY,2,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case434_Docket_17088513,case434,fire_smoke,unknown,W.D. Wash.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case436_Docket_16548058,case436,water_plumbing,residential,W.D. Wash.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case438_Docket_18583694,case438,water_plumbing,commercial,W.D. Wash.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case439_Docket_7909570,case439,structural_foundation,commercial,N.D. Ill.,False,TEMPLATE_ONLY,0,maintenance;installation_defect;excluded_cause
+case43_Docket_73176987,case43,other_losses,unknown,E.D. Pa.,False,TEMPLATE_ONLY,54,wear_and_tear;cosmetic;pre_existing;insufficient_wind
+case440_Docket_17095976,case440,water_plumbing,unknown,D. Ariz.,False,TEMPLATE_ONLY,16,wear_and_tear;maintenance;installation_defect;excluded_cause
+case441_Docket_59902632,case441,water_plumbing,commercial,N.D. Ill.,True,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case443_Docket_59973868,case443,water_plumbing,unknown,N.D. Ga.,True,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case444_Docket_66764677,case444,water_plumbing,residential,S.D. Fla.,False,TEMPLATE_ONLY,26,
+case445_Docket_63340160,case445,water_plumbing,unknown,E.D. Pa.,False,TEMPLATE_ONLY,102,
+case446_Docket_60093992,case446,roof_wind_hail,unknown,N.D. Cal.,False,TEMPLATE_ONLY,5,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case447_Docket_61649552,case447,water_plumbing,residential,W.D. Tenn.,True,CASE_EXTRACTED,94,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case448_Docket_69393579,case448,water_plumbing,residential,nced,False,TEMPLATE_ONLY,38,wear_and_tear;maintenance;installation_defect;excluded_cause
+case449_Docket_59708426,case449,roof_wind_hail,unknown,M.D. Fla.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case44_Docket_69016575,case44,roof_wind_hail,residential,N.D. Tex.,True,CASE_EXTRACTED,83,wear_and_tear;maintenance
+case450_Docket_18493185,case450,water_plumbing,residential,M.D. Fla.,False,TEMPLATE_ONLY,3,wear_and_tear;maintenance;installation_defect;excluded_cause
+case452_Docket_73138126,case452,water_plumbing,unknown,E.D. Mo.,False,TEMPLATE_ONLY,3,
+case453_Docket_5367032,case453,fire_smoke,unknown,gamd,False,TEMPLATE_ONLY,6,
+case453_Docket_59747141,case453,water_plumbing,unknown,C.D. Cal.,False,TEMPLATE_ONLY,0,
+case454_Docket_17182639,case454,water_plumbing,unknown,tnmd,False,TEMPLATE_ONLY,61,
+case455_Docket_17226782,case455,other_losses,commercial,N.D. Ohio,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case455_Docket_6133959,case455,water_plumbing,residential,W.D. Okla.,True,TEMPLATE_ONLY,19,wear_and_tear;maintenance;installation_defect
+case456_Docket_59736259,case456,water_plumbing,residential,E.D. La.,False,TEMPLATE_ONLY,0,pre_existing;maintenance;installation_defect
+case457_Docket_16021555,case457,water_plumbing,residential,W.D. Okla.,False,TEMPLATE_ONLY,32,wear_and_tear;maintenance;installation_defect;excluded_cause
+case457_Docket_17245055,case457,fire_smoke,unknown,W.D. Okla.,False,TEMPLATE_ONLY,9,
+case458_Docket_18748292,case458,water_plumbing,residential,insd,False,TEMPLATE_ONLY,5,maintenance;installation_defect;excluded_cause
+case458_Docket_68509516,case458,fire_smoke,residential,N.D. Ga.,False,TEMPLATE_ONLY,127,
+case459_Docket_16839528,case459,water_plumbing,unknown,N.D. Ala.,False,TEMPLATE_ONLY,0,
+case45_Docket_7811557,case45,roof_wind_hail,unknown,W.D. Okla.,False,TEMPLATE_ONLY,0,
+case461_Docket_7558952,case461,structural_foundation,residential,D. Conn.,True,TEMPLATE_ONLY,44,wear_and_tear;maintenance;installation_defect
+case462_Docket_17339355,case462,roof_wind_hail,commercial,S.D. Fla.,False,TEMPLATE_ONLY,119,excluded_cause
+case462_Docket_44677133,case462,water_plumbing,residential,N.D. Ga.,False,TEMPLATE_ONLY,24,excluded_cause
+case463_Docket_72491156,case463,water_plumbing,residential,S.D. Tex.,False,TEMPLATE_ONLY,0,maintenance;excluded_cause
+case464_Docket_59948939,case464,fire_smoke,residential,hid,False,TEMPLATE_ONLY,0,installation_defect
+case465_Docket_63310863,case465,fire_smoke,commercial,E.D. Tex.,False,TEMPLATE_ONLY,16,wear_and_tear;maintenance;installation_defect;excluded_cause
+case465_Docket_68512764,case465,water_plumbing,unknown,E.D.N.Y.,False,TEMPLATE_ONLY,0,
+case466_Docket_71612057,case466,water_plumbing,unknown,E.D. La.,False,TEMPLATE_ONLY,9,
+case466_Docket_72806982,case466,fire_smoke,residential,tnmd,False,TEMPLATE_ONLY,1,wear_and_tear;maintenance;no_functional_damage;installation_defect;excluded_cause
+case467_Docket_14815311,case467,fire_smoke,residential,M.D. Fla.,True,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case467_Docket_71517728,case467,roof_wind_hail,commercial,N.D. Ill.,False,TEMPLATE_ONLY,54,wear_and_tear;pre_existing;no_functional_damage
+case468_Docket_68203833,case468,roof_wind_hail,unknown,N.D. Ga.,False,TEMPLATE_ONLY,67,wear_and_tear;maintenance;installation_defect
+case469_Docket_6313541,case469,fire_smoke,residential,N.D. Ala.,False,TEMPLATE_ONLY,12,wear_and_tear;maintenance;installation_defect;excluded_cause
+case469_Docket_71489395,case469,fire_smoke,unknown,nyeb,False,TEMPLATE_ONLY,8,maintenance;installation_defect;excluded_cause
+case470_Docket_67999427,case470,roof_wind_hail,residential,W.D. Okla.,False,TEMPLATE_ONLY,6,wear_and_tear;cosmetic;maintenance;installation_defect;excluded_cause;insufficient_wind
+case470_Docket_73647821,case470,fire_smoke,commercial,W.D. Okla.,False,TEMPLATE_ONLY,16,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case471_Docket_67869498,case471,roof_wind_hail,commercial,N.D. Tex.,False,TEMPLATE_ONLY,26,maintenance;excluded_cause
+case471_Docket_68308181,case471,roof_wind_hail,residential,W.D. Okla.,True,CASE_EXTRACTED,60,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause;insufficient_wind
+case472_Docket_62629458,case472,roof_wind_hail,commercial,nced,False,TEMPLATE_ONLY,12,excluded_cause;insufficient_wind
+case472_Docket_73482620,case472,other_losses,unknown,tned,False,TEMPLATE_ONLY,63,
+case473_Docket_71958475,case473,roof_wind_hail,residential,W.D. Okla.,False,TEMPLATE_ONLY,0,maintenance
+case474_Docket_59676346,case474,roof_wind_hail,commercial,N.D. Tex.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case474_Docket_64883126,case474,fire_smoke,unknown,hid,False,TEMPLATE_ONLY,37,
+case475_Docket_16372741,case475,fire_smoke,unknown,S.D. Tex.,False,TEMPLATE_ONLY,25,
+case475_Docket_16939452,case475,roof_wind_hail,commercial,E.D. Mo.,False,TEMPLATE_ONLY,0,excluded_cause
+case476_Docket_71300243,case476,roof_wind_hail,residential,M.D. Fla.,False,TEMPLATE_ONLY,6,
+case476_Docket_73715644,case476,fire_smoke,residential,med,False,TEMPLATE_ONLY,7,maintenance;installation_defect
+case477_Docket_14519632,case477,fire_smoke,unknown,oked,False,TEMPLATE_ONLY,22,
+case477_Docket_65644256,case477,roof_wind_hail,residential,D. Colo.,False,TEMPLATE_ONLY,11,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case478_Docket_70687614,case478,fire_smoke,unknown,utd,False,TEMPLATE_ONLY,18,
+case479_Docket_14552172,case479,fire_smoke,residential,S.D. Fla.,False,TEMPLATE_ONLY,0,installation_defect
+case47_Docket_69858226,case47,fire_smoke,commercial,W.D. Okla.,False,TEMPLATE_ONLY,56,
+case480_Docket_67846402,case480,fire_smoke,unknown,D. Colo.,False,TEMPLATE_ONLY,11,
+case481_Docket_73662357,case481,structural_foundation,commercial,E.D. Mo.,False,TEMPLATE_ONLY,0,
+case482_Docket_69336544,case482,fire_smoke,unknown,W.D. Tex.,True,TEMPLATE_ONLY,0,
+case484_Docket_67345724,case484,roof_wind_hail,commercial,N.D. Ill.,False,TEMPLATE_ONLY,16,maintenance;installation_defect;excluded_cause
+case485_Docket_60678373,case485,fire_smoke,unknown,ded,False,TEMPLATE_ONLY,12,maintenance
+case487_Docket_66580443,case487,roof_wind_hail,commercial,med,False,TEMPLATE_ONLY,161,pre_existing;excluded_cause
+case489_Docket_59875167,case489,roof_wind_hail,commercial,N.D. Ga.,False,TEMPLATE_ONLY,51,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause
+case48_Docket_6875141,case48,roof_wind_hail,unknown,S.D. Tex.,False,TEMPLATE_ONLY,36,pre_existing;maintenance;installation_defect
+case492_Docket_68132141,case492,other_losses,commercial,S.D. Fla.,False,TEMPLATE_ONLY,2,maintenance;installation_defect;excluded_cause
+case49_Docket_72169325,case49,water_plumbing,unknown,N.D. Ill.,False,TEMPLATE_ONLY,27,
+case50_Docket_67287279,case50,structural_foundation,unknown,W.D. Pa.,False,TEMPLATE_ONLY,0,maintenance;installation_defect
+case51_Docket_16470747,case51,roof_wind_hail,residential,S.D. Tex.,False,TEMPLATE_ONLY,0,
+case52_Docket_68311947,case52,roof_wind_hail,unknown,W.D. Okla.,False,TEMPLATE_ONLY,0,
+case53_Docket_17379477,case53,structural_foundation,unknown,E.D. Mo.,False,TEMPLATE_ONLY,0,
+case55_Docket_68856338,case55,commercial_bi,residential,D.R.I.,False,TEMPLATE_ONLY,0,pre_existing;excluded_cause
+case56_Docket_71898430,case56,roof_wind_hail,residential,N.D. Tex.,False,TEMPLATE_ONLY,4,excluded_cause
+case57_Docket_71965994,case57,cross_loss_legal,unknown,W.D. Okla.,False,TEMPLATE_ONLY,0,excluded_cause
+case58_Docket_67114148,case58,fire_smoke,unknown,W.D. La.,False,TEMPLATE_ONLY,5,
+case59_Docket_71170913,case59,roof_wind_hail,unknown,C.D. Cal.,False,TEMPLATE_ONLY,6,pre_existing;maintenance;installation_defect;excluded_cause;insufficient_wind
+case61_Docket_16913848,case61,fire_smoke,commercial,W.D. Ky.,False,TEMPLATE_ONLY,0,
+case65_Docket_60508410,case65,water_plumbing,residential,D. Colo.,False,TEMPLATE_ONLY,44,wear_and_tear;maintenance;installation_defect;excluded_cause
+case66_Docket_72517859,case66,fire_smoke,unknown,N.D.W. Va.,False,TEMPLATE_ONLY,9,wear_and_tear;maintenance;excluded_cause
+case67_Docket_71896723,case67,fire_smoke,commercial,E.D. Va.,False,TEMPLATE_ONLY,0,wear_and_tear;maintenance;installation_defect;excluded_cause
+case68_Docket_72301002,case68,fire_smoke,unknown,E.D. Va.,False,TEMPLATE_ONLY,24,wear_and_tear;maintenance;installation_defect;excluded_cause
+case69_Docket_62986492,case69,water_plumbing,residential,D. Colo.,False,TEMPLATE_ONLY,33,no_functional_damage;installation_defect;excluded_cause
+case70_Docket_19255105,case70,water_plumbing,residential,M.D. Pa.,False,TEMPLATE_ONLY,22,maintenance;installation_defect
+case71_Docket_68948964,case71,roof_wind_hail,commercial,E.D.N.Y.,False,TEMPLATE_ONLY,2,maintenance;installation_defect;excluded_cause
+case72_Docket_69518047,case72,roof_wind_hail,unknown,N.D. Fla.,False,TEMPLATE_ONLY,1,
+case73_Docket_66736841,case73,roof_wind_hail,commercial,W.D. Tex.,True,CASE_EXTRACTED,123,wear_and_tear;cosmetic;pre_existing;maintenance;no_functional_damage;installation_defect
+case74_Docket_68260013,case74,roof_wind_hail,residential,M.D. Fla.,False,TEMPLATE_ONLY,6,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case75_Docket_72492134,case75,roof_wind_hail,commercial,N.D. Ill.,True,TEMPLATE_ONLY,0,wear_and_tear;cosmetic;maintenance;installation_defect;excluded_cause
+case76_Docket_65593663,case76,fire_smoke,residential,E.D. La.,False,TEMPLATE_ONLY,2,excluded_cause
+case79_Docket_71525967,case79,water_plumbing,residential,M.D. Ala.,False,TEMPLATE_ONLY,49,
+case80_Docket_72134266,case80,structural_foundation,unknown,M.D. Fla.,False,TEMPLATE_ONLY,6,maintenance
+case81_Docket_68120931,case81,other_losses,residential,S.D. Ohio,False,TEMPLATE_ONLY,0,
+case82_Docket_71875544,case82,water_plumbing,unknown,N.D. Ga.,False,TEMPLATE_ONLY,2,
+case84_Docket_71988038,case84,roof_wind_hail,unknown,W.D. Tenn.,True,TEMPLATE_ONLY,45,wear_and_tear;pre_existing;installation_defect;insufficient_wind
+case86_Docket_15709058,case86,roof_wind_hail,unknown,S.D. Fla.,False,TEMPLATE_ONLY,0,wear_and_tear;pre_existing
+case87_Docket_71994608,case87,roof_wind_hail,residential,E.D. La.,True,CASE_EXTRACTED,0,wear_and_tear;insufficient_wind
+case88_Docket_65646030,case88,structural_foundation,unknown,E.D. Va.,False,TEMPLATE_ONLY,1,wear_and_tear;maintenance;installation_defect;excluded_cause
+case94_Docket_7067259,case94,roof_wind_hail,commercial,N.D. Ill.,True,CASE_EXTRACTED,54,maintenance;installation_defect;excluded_cause;insufficient_wind
+case95_Docket_67533889,case95,roof_wind_hail,residential,tnmd,True,CASE_EXTRACTED,0,wear_and_tear;maintenance;installation_defect;excluded_cause;insufficient_wind
+case96_Docket_68961772,case96,other_losses,residential,S.D. Miss.,True,CASE_EXTRACTED,38,wear_and_tear;pre_existing;maintenance;installation_defect;excluded_cause;insufficient_wind
+case97_Docket_59997009,case97,roof_wind_hail,commercial,D. Colo.,True,CASE_EXTRACTED,250,wear_and_tear;cosmetic;maintenance;no_functional_damage;installation_defect;excluded_cause
+case98_Docket_16488887,case98,roof_wind_hail,unknown,E.D. Tex.,False,TEMPLATE_ONLY,7,excluded_cause
+case99_Docket_16489022,case99,roof_wind_hail,unknown,E.D. Tex.,False,TEMPLATE_ONLY,7,excluded_cause

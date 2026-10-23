@@ -1,0 +1,14 @@
+{
+ "module": "ai_vs_carrier",
+ "output_schema": {
+  "comparison": [
+   {
+    "line_item": "str",
+    "carrier": "str",
+    "independent": "str",
+    "status": "enum",
+    "evidence_needed": "str"
+   }
+  ]
+ }
+}

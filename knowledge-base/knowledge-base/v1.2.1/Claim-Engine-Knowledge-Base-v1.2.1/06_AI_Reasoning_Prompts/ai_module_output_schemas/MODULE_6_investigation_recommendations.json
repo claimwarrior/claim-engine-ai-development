@@ -1,0 +1,15 @@
+{
+ "module": "investigation_recommendations",
+ "output_schema": {
+  "evidence_gaps": [
+   "str"
+  ],
+  "recommended_investigations": [
+   {
+    "step": "str",
+    "establishes": "str",
+    "appropriate_when": "str"
+   }
+  ]
+ }
+}

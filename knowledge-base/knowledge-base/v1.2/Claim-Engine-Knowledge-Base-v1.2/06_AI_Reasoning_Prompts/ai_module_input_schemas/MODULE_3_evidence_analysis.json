@@ -1,0 +1,10 @@
+{
+ "module": "evidence_analysis",
+ "input_fields": [
+  "propositions",
+  "active_claim_evidence"
+ ],
+ "retrieval_filters": [
+  "damage_mechanism"
+ ]
+}

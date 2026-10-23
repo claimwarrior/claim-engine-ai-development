@@ -1,0 +1,9 @@
+scenario_id,group,source_case,category,original_score,independent_verdict,fail_reasons
+1,roof/storm,case15,roof_wind_hail,9PASS/12,PASS_RELEVANCE_OK,
+2,roof/storm,case01,roof_wind_hail,10PASS/12,PASS_RELEVANCE_OK,
+3,roof/storm,case471,roof_wind_hail,10PASS/12,PASS_RELEVANCE_OK,
+4,roof/storm,case97,roof_wind_hail,10PASS/12,PASS_RELEVANCE_OK,
+5,roof/storm,case198,roof_wind_hail,9PASS/12,PASS_RELEVANCE_OK,
+6,water/plumbing,case447,water_plumbing,9PASS/12,PASS_RELEVANCE_OK,
+7,water/plumbing,case200,water_plumbing,9PASS/12,PASS_RELEVANCE_OK,
+8,commercial/structural,case313,structural_foundation,7PASS/12,PASS_RELEVANCE_OK,

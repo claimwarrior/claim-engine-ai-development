@@ -1,0 +1,59 @@
+{"method": "HAAG functional test squares per slope", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "freshness vs oxidation", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "ASCE 7 zone pattern", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "lift-shingle fastener count/placement", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "field-wide vs zone pattern", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "manufacturer install spec", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "HAAG test squares", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "soft-metal collateral survey", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "repairability test", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "slope-by-slope density", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "product-availability research", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "state matching-law check", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "test squares all slopes", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "seal-integrity on adjacent", "applies_to_mechanisms": ["roof_wind_hail"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "moisture-meter mapping", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "IICRC S500 class", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "plumber failure analysis", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "IR thermography", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "invasive moisture mapping", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "air/surface sampling", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "S520 assessment", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "drying-log review", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "psychrometric analysis", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "full-path moisture mapping", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "moisture + material-integrity testing", "applies_to_mechanisms": ["water_plumbing"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "thermal + cavity inspection", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "char mapping", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "soot sampling by room", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "HVAC inspection", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "chloride/acidity testing", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "corrosion assessment", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "NADCA duct inspection", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "component swab testing", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "test-cleaning", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "odor assessment", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "ozone/hydroxyl test", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "char-depth gauging", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "structural engineering review", "applies_to_mechanisms": ["fire_smoke"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "elevation survey", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "crack monitoring", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "plumbing test", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "crack mapping", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "monitoring over time", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "level/plumb survey", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "structural review", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "geotechnical soils report", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "site-drainage assessment", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "geotech", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "independent peer review", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "methodology audit (Daubert-adjacent)", "applies_to_mechanisms": ["structural_foundation"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "forensic accounting", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "income-loss model", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "restoration-schedule analysis", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "expense-necessity review", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "inventory count + salvage review", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "equipment diagnostic", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "repair-vs-replace analysis", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "line-item reconciliation", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}
+{"method": "code-upgrade review", "applies_to_mechanisms": ["commercial_bi"], "establishes": "helps distinguish competing causes for this mechanism", "provenance": "general_technical_guidance"}

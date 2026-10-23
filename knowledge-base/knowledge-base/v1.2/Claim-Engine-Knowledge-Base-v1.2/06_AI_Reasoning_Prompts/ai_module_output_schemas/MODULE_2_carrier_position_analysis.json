@@ -1,0 +1,16 @@
+{
+ "module": "carrier_position_analysis",
+ "output_schema": {
+  "carrier_position_by_issue": [
+   {
+    "issue": "str",
+    "carrier_position": "str|NOT_DOCUMENTED",
+    "statement_type": "enum",
+    "source": {
+     "document": "str",
+     "page": "int"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "description": "Claim Engine reusable claim-intelligence record. Organized around claim PROBLEMS (loss type, denial reason, damage mechanism, evidence gaps) for retrieval, not docket numbers. Knowledge is split into six categories that must NOT be merged.",
+  "record": {
+    "intelligence_id": "string (CE-INTEL-<case>)",
+    "record_type": "case_intelligence | playbook | relationship",
+    "schema_version": "string",
+    "source_case_ids": ["string (folder = docket-qualified case id)"],
+    "jurisdiction": {"court": "string", "state": "2-letter or empty", "binding_status": "VERIFY note - district dockets are not binding statewide authority"},
+    "claim_loss_intelligence": {"loss_type": "enum", "property_type": "enum", "building_components_inferred": ["string"], "reported_damage_tags": ["string"], "materials": ["string"], "competing_explanations_detected": ["denial_ground"], "attribution_note": "tags are context-derived, not visually validated"},
+    "carrier_position_intelligence": {"has_genuine_carrier_conclusion": "bool", "documented_rationale": "string | NOT_EXTRACTED", "carrier_findings": [{"statement": "string", "source_file": "string", "source_page": "int"}], "denial_ground_signals": ["string"], "attribution": "DIRECT_SOURCE_CONFIRMED | NOT_EXTRACTED", "source_limitations": "string"},
+    "investigation_intelligence": {"recommended_investigations": ["string"], "evidence_missing_or_to_obtain": ["string"], "when_appropriate": "string"},
+    "estimate_intelligence": {"scope_terms": ["string"], "repair_vs_replace_signal": "bool", "note": "string"},
+    "litigation_strategy_intelligence": {"documented_outcome": "string", "outcome_source": "documented terminating docket entry | docket status | not harvested", "expert_challenge": "bool", "transferable_lessons": ["object"]},
+    "attorney_prep_intelligence": {"evidence_an_attorney_needs": ["string"], "legal_questions_to_verify": ["string"], "jurisdiction_research_required": "bool"},
+    "knowledge_categories": {
+      "source_confirmed_facts": "facts stated in the filed record (estimate scope present, documented disposition)",
+      "expert_opinions": "attributed carrier/engineer conclusions ONLY, with source file+page",
+      "court_findings": "statements attributable to a court order/opinion",
+      "researcher_derived_lessons": "the loss-type x denial-ground framework + bespoke expert lessons (NOT case-specific proof)",
+      "general_technical_guidance": "national standards (HAAG, ASTM, ASCE 7, NFPA 921, IICRC) - not legal advice",
+      "unverified_hypotheses": "keyword-detected signals with no confirmed carrier conclusion"
+    },
+    "recommendation_tier": "INSUFFICIENT EVIDENCE | CARRIER POSITION POTENTIALLY SUPPORTED | CHALLENGE SUPPORTABLE",
+    "mapped_playbooks": ["D2A-*"],
+    "source_documents": [{"file": "string", "page": "int"}],
+    "verification_status": "SOURCE_EXTRACTED_UNVALIDATED | TEMPLATE_NO_CARRIER_CONCLUSION",
+    "expert_review_status": "PENDING_EXPERT_REVIEW | ATTORNEY_REVIEW_REQUIRED",
+    "evidence_quality_score": "int 0-7 (genuine conclusion + scope + documented outcome + expert narrative + photos)",
+    "related_intelligence_ids": ["CE-INTEL-*"]
+  },
+  "retrieval_facets": ["loss_type", "subtype_damage_tag", "denial_reason", "damage_mechanism", "building_component", "material", "property_type", "engineering_dispute", "estimate_disagreement", "missing_evidence", "claim_stage", "jurisdiction_state", "legal_issue"],
+  "relationship_chain": "claim_problem -> possible_causes -> evidence_requirements -> investigation_options -> relevant_historical_cases -> potential_response_strategy -> attorney_referral_requirements",
+  "honesty_rules": ["carrier position recorded only where a genuine attributed conclusion exists", "never merge the six knowledge categories", "retrieval is not model training", "no capability is human-expert-validated until marked so"]
+}

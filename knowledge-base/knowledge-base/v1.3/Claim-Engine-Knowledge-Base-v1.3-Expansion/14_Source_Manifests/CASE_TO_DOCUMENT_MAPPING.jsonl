@@ -1,0 +1,20 @@
+{"case_id": "CE-CASE-0001", "document_ids": ["CE-DOC-00004", "CE-DOC-00002", "CE-DOC-00003", "CE-DOC-00001", "CE-DOC-00006", "CE-DOC-00005"], "num_documents": 6}
+{"case_id": "CE-CASE-0002", "document_ids": ["CE-DOC-00007", "CE-DOC-00009", "CE-DOC-00008"], "num_documents": 3}
+{"case_id": "CE-CASE-0003", "document_ids": ["CE-DOC-00010", "CE-DOC-00012", "CE-DOC-00014", "CE-DOC-00013", "CE-DOC-00011"], "num_documents": 5}
+{"case_id": "CE-CASE-0004", "document_ids": ["CE-DOC-00015"], "num_documents": 1}
+{"case_id": "CE-CASE-0005", "document_ids": ["CE-DOC-00019", "CE-DOC-00018", "CE-DOC-00016", "CE-DOC-00017", "CE-DOC-00022", "CE-DOC-00021", "CE-DOC-00020"], "num_documents": 7}
+{"case_id": "CE-CASE-0006", "document_ids": ["CE-DOC-00025", "CE-DOC-00024", "CE-DOC-00023", "CE-DOC-00029", "CE-DOC-00030", "CE-DOC-00028", "CE-DOC-00027", "CE-DOC-00026"], "num_documents": 8}
+{"case_id": "CE-CASE-0007", "document_ids": ["CE-DOC-00031", "CE-DOC-00033", "CE-DOC-00032", "CE-DOC-00035", "CE-DOC-00034"], "num_documents": 5}
+{"case_id": "CE-CASE-0008", "document_ids": ["CE-DOC-00043", "CE-DOC-00042", "CE-DOC-00041", "CE-DOC-00038", "CE-DOC-00037", "CE-DOC-00036", "CE-DOC-00040", "CE-DOC-00039", "CE-DOC-00049", "CE-DOC-00048", "CE-DOC-00045", "CE-DOC-00044", "CE-DOC-00047", "CE-DOC-00046"], "num_documents": 14}
+{"case_id": "CE-CASE-0009", "document_ids": ["CE-DOC-00053", "CE-DOC-00051", "CE-DOC-00050", "CE-DOC-00063", "CE-DOC-00062", "CE-DOC-00061", "CE-DOC-00060", "CE-DOC-00054", "CE-DOC-00056", "CE-DOC-00055", "CE-DOC-00057", "CE-DOC-00059", "CE-DOC-00058", "CE-DOC-00052"], "num_documents": 14}
+{"case_id": "CE-CASE-0010", "document_ids": ["CE-DOC-00064", "CE-DOC-00065"], "num_documents": 2}
+{"case_id": "CE-CASE-0011", "document_ids": ["CE-DOC-00069", "CE-DOC-00068", "CE-DOC-00067", "CE-DOC-00066"], "num_documents": 4}
+{"case_id": "CE-CASE-0012", "document_ids": ["CE-DOC-00072", "CE-DOC-00071", "CE-DOC-00070", "CE-DOC-00074", "CE-DOC-00073"], "num_documents": 5}
+{"case_id": "CE-CASE-0013", "document_ids": ["CE-DOC-00079", "CE-DOC-00078", "CE-DOC-00077", "CE-DOC-00076", "CE-DOC-00075", "CE-DOC-00083", "CE-DOC-00082", "CE-DOC-00081", "CE-DOC-00080", "CE-DOC-00085", "CE-DOC-00084"], "num_documents": 11}
+{"case_id": "CE-CASE-0014", "document_ids": ["CE-DOC-00087", "CE-DOC-00086", "CE-DOC-00089", "CE-DOC-00088"], "num_documents": 4}
+{"case_id": "CE-CASE-0015", "document_ids": ["CE-DOC-00092", "CE-DOC-00091", "CE-DOC-00090", "CE-DOC-00093"], "num_documents": 4}
+{"case_id": "CE-CASE-0016", "document_ids": ["CE-DOC-00094", "CE-DOC-00095", "CE-DOC-00096"], "num_documents": 3}
+{"case_id": "CE-CASE-0017", "document_ids": ["CE-DOC-00097", "CE-DOC-00099", "CE-DOC-00098", "CE-DOC-00101", "CE-DOC-00100"], "num_documents": 5}
+{"case_id": "CE-CASE-0018", "document_ids": ["CE-DOC-00102"], "num_documents": 1}
+{"case_id": "CE-CASE-0019", "document_ids": ["CE-DOC-00103", "CE-DOC-00104", "CE-DOC-00106", "CE-DOC-00105"], "num_documents": 4}
+{"case_id": "CE-CASE-0020", "document_ids": ["CE-DOC-00108", "CE-DOC-00109", "CE-DOC-00107", "CE-DOC-00110", "CE-DOC-00112", "CE-DOC-00111"], "num_documents": 6}

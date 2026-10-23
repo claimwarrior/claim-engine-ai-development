@@ -1,0 +1,21 @@
+# Claim Engine — AI Development dependencies
+
+# --- Python ---
+# The acquisition / download / extraction / intelligence pipeline uses the STANDARD LIBRARY only:
+#   urllib, bz2, csv, json, concurrent.futures, hashlib, re, subprocess
+# No third-party Python package is required to run the pipeline.
+
+# Optional (knowledge-base TF-IDF retrieval prototype only):
+numpy>=1.26
+
+# --- External binaries (install via OS package manager, not pip) ---
+# poppler-utils   : pdftotext, pdfinfo, pdftoppm   (required for document reading)
+# tesseract-ocr   : tesseract                       (optional; only for scanned PDFs with no text layer)
+
+# --- Runtime inputs (NOT committed) ---
+# A CourtListener API token file, supplied at runtime as a command-line argument.
+# Obtain a token at https://www.courtlistener.com/ (Tier-3: 20/min, 250/hr, 1000/day rolling).
+
+# --- External data (NOT in this repo; see SOURCE_DATA_MANIFEST.md) ---
+# CourtListener bulk data (public, CC Public Domain) and the original RECAP PDFs are fetched/streamed
+# at runtime; they are not vendored here.

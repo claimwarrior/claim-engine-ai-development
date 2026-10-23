@@ -1,0 +1,18 @@
+{
+ "module": "historical_knowledge_application",
+ "output_schema": {
+  "retrieved": [
+   {
+    "case_id": "str",
+    "issue_id": "str",
+    "why_matched": "str",
+    "applies_to_active_claim": "bool",
+    "source": {
+     "document": "str",
+     "page": "int"
+    },
+    "documented_outcome": "str"
+   }
+  ]
+ }
+}

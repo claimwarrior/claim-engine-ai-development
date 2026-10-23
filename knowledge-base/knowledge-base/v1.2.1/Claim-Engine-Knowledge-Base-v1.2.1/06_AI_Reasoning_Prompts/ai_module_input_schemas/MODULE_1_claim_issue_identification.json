@@ -1,0 +1,14 @@
+{
+ "module": "claim_issue_identification",
+ "input_fields": [
+  "loss_type",
+  "carrier_position",
+  "damage_observations",
+  "inspection_findings",
+  "engineering_findings",
+  "estimate_disagreements"
+ ],
+ "retrieval_filters": [
+  "loss_type"
+ ]
+}

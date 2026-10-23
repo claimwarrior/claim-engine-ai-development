@@ -1,0 +1,588 @@
+{
+ "meta": {
+  "reasoning_mode": "deterministic_fallback (structured synthesis; no LLM)",
+  "llm_invoked": false,
+  "llm_provider": "deterministic_fallback",
+  "retrieval_methods": {
+   "keyword": true,
+   "tfidf_semantic": true,
+   "structured_metadata_filter": true,
+   "evidence_quality_ranking": true,
+   "issue_metadata_match": true,
+   "jurisdiction_filter": true,
+   "embeddings_semantic": false
+  }
+ },
+ "1_claim_overview": {
+  "[ACTIVE]_documented_facts": {
+   "loss_type": "roof_wind_hail",
+   "date_of_loss": "2025-04-12",
+   "property_type": "residential",
+   "state": "TX",
+   "carrier_position": "Carrier attributes roof damage to wear and tear and age, not the hailstorm",
+   "damage_observations": "circular bruising and granule loss on north and west slopes"
+  },
+  "missing_information": [
+   "policy_language",
+   "engineering_findings"
+  ]
+ },
+ "2_disputed_issues": [
+  {
+   "issue": "roof wind hail dispute",
+   "mechanism": "roof_wind_hail",
+   "component": "roof covering"
+  },
+  {
+   "issue": "scope/valuation dispute",
+   "mechanism": "roof_wind_hail",
+   "component": "per scope line-items"
+  }
+ ],
+ "3_carrier_position": [
+  {
+   "issue": "roof wind hail dispute",
+   "[ACTIVE]_carrier_position": "Carrier attributes roof damage to wear and tear and age, not the hailstorm",
+   "documented_in_active_file": true,
+   "is_adverse": true
+  },
+  {
+   "issue": "scope/valuation dispute",
+   "[ACTIVE]_carrier_position": "carrier scope omits full slope replacement",
+   "documented_in_active_file": true,
+   "is_adverse": false
+  }
+ ],
+ "4_evidence_assessment": [
+  {
+   "issue": "roof wind hail dispute",
+   "evidence_supporting_carrier": [
+    "Carrier attributes roof damage to wear and tear and age, not the hailstorm",
+    "see competing hypotheses for which evidence would support the carrier"
+   ],
+   "evidence_contradicting_carrier": [
+    "insured engineer HAAG test squares showing mat fracture",
+    "NOAA hail report 1.75in on the date of loss"
+   ],
+   "competing_hypotheses": [
+    {
+     "explanation": "Recent hail/wind impact (covered peril)",
+     "supporting_evidence": [
+      "date-matched NOAA hail/gust event",
+      "fresh mat fracture / spatter on soft metals",
+      "directional/zone pattern (ASCE 7)"
+     ],
+     "contradictory_evidence": [
+      "no qualifying event near DOL",
+      "only oxidized/old marks",
+      "field-wide uniform (not zone) pattern"
+     ],
+     "missing_evidence": [
+      "NOAA/METAR for the DOL",
+      "HAAG functional test squares",
+      "pre-loss aerial imagery"
+     ],
+     "verification_methods": [
+      "HAAG functional-damage test",
+      "ASTM D3161/D7158 rating vs gusts"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Age-related deterioration / wear (often excluded)",
+     "supporting_evidence": [
+      "roof at/near end of service life",
+      "oxidation, granule loss consistent with age",
+      "no qualifying event"
+     ],
+     "contradictory_evidence": [
+      "fresh fractures",
+      "qualifying event present"
+     ],
+     "missing_evidence": [
+      "roof age / install date",
+      "maintenance history"
+     ],
+     "verification_methods": [
+      "core sampling / weathering assessment"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Installation defect (may be excluded as workmanship)",
+     "supporting_evidence": [
+      "field-wide fastener/sealant defects",
+      "uniform non-creased lift",
+      "no qualifying event"
+     ],
+     "contradictory_evidence": [
+      "damage concentrated in ASCE 7 zones",
+      "creasing present"
+     ],
+     "missing_evidence": [
+      "lift-shingle fastener inspection",
+      "manufacturer install spec"
+     ],
+     "verification_methods": [
+      "fastener count/placement inspection"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Manufacturing defect",
+     "supporting_evidence": [
+      "same-lot failure pattern",
+      "manufacturer advisory/recall"
+     ],
+     "contradictory_evidence": [
+      "damage tracks weather, not lot"
+     ],
+     "missing_evidence": [
+      "shingle lot/manufacturer records"
+     ],
+     "verification_methods": [
+      "lab analysis of samples"
+     ],
+     "uncertainty": "high",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Mechanical / foot-traffic damage",
+     "supporting_evidence": [
+      "localized, traffic-path marks"
+     ],
+     "contradictory_evidence": [
+      "widespread, weather-pattern damage"
+     ],
+     "missing_evidence": [
+      "inspection notes on traffic paths"
+     ],
+     "verification_methods": [
+      "on-roof inspection"
+     ],
+     "uncertainty": "high",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Prior unrepaired damage (pre-existing)",
+     "supporting_evidence": [
+      "prior claim / pre-loss imagery shows damage"
+     ],
+     "contradictory_evidence": [
+      "no prior record; damage fresh"
+     ],
+     "missing_evidence": [
+      "prior-claim history",
+      "date-stamped pre-loss imagery"
+     ],
+     "verification_methods": [
+      "weathering comparison"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    }
+   ]
+  },
+  {
+   "issue": "scope/valuation dispute",
+   "evidence_supporting_carrier": [
+    "carrier position as stated",
+    "see competing hypotheses for which evidence would support the carrier"
+   ],
+   "evidence_contradicting_carrier": [
+    "NONE PROVIDED in the active file - obtain loss-appropriate testing (see investigation)"
+   ],
+   "competing_hypotheses": [
+    {
+     "explanation": "Recent hail/wind impact (covered peril)",
+     "supporting_evidence": [
+      "date-matched NOAA hail/gust event",
+      "fresh mat fracture / spatter on soft metals",
+      "directional/zone pattern (ASCE 7)"
+     ],
+     "contradictory_evidence": [
+      "no qualifying event near DOL",
+      "only oxidized/old marks",
+      "field-wide uniform (not zone) pattern"
+     ],
+     "missing_evidence": [
+      "NOAA/METAR for the DOL",
+      "HAAG functional test squares",
+      "pre-loss aerial imagery"
+     ],
+     "verification_methods": [
+      "HAAG functional-damage test",
+      "ASTM D3161/D7158 rating vs gusts"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Age-related deterioration / wear (often excluded)",
+     "supporting_evidence": [
+      "roof at/near end of service life",
+      "oxidation, granule loss consistent with age",
+      "no qualifying event"
+     ],
+     "contradictory_evidence": [
+      "fresh fractures",
+      "qualifying event present"
+     ],
+     "missing_evidence": [
+      "roof age / install date",
+      "maintenance history"
+     ],
+     "verification_methods": [
+      "core sampling / weathering assessment"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Installation defect (may be excluded as workmanship)",
+     "supporting_evidence": [
+      "field-wide fastener/sealant defects",
+      "uniform non-creased lift",
+      "no qualifying event"
+     ],
+     "contradictory_evidence": [
+      "damage concentrated in ASCE 7 zones",
+      "creasing present"
+     ],
+     "missing_evidence": [
+      "lift-shingle fastener inspection",
+      "manufacturer install spec"
+     ],
+     "verification_methods": [
+      "fastener count/placement inspection"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Manufacturing defect",
+     "supporting_evidence": [
+      "same-lot failure pattern",
+      "manufacturer advisory/recall"
+     ],
+     "contradictory_evidence": [
+      "damage tracks weather, not lot"
+     ],
+     "missing_evidence": [
+      "shingle lot/manufacturer records"
+     ],
+     "verification_methods": [
+      "lab analysis of samples"
+     ],
+     "uncertainty": "high",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Mechanical / foot-traffic damage",
+     "supporting_evidence": [
+      "localized, traffic-path marks"
+     ],
+     "contradictory_evidence": [
+      "widespread, weather-pattern damage"
+     ],
+     "missing_evidence": [
+      "inspection notes on traffic paths"
+     ],
+     "verification_methods": [
+      "on-roof inspection"
+     ],
+     "uncertainty": "high",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Prior unrepaired damage (pre-existing)",
+     "supporting_evidence": [
+      "prior claim / pre-loss imagery shows damage"
+     ],
+     "contradictory_evidence": [
+      "no prior record; damage fresh"
+     ],
+     "missing_evidence": [
+      "prior-claim history",
+      "date-stamped pre-loss imagery"
+     ],
+     "verification_methods": [
+      "weathering comparison"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    }
+   ]
+  }
+ ],
+ "5_historical_intelligence": [
+  {
+   "issue": "roof wind hail dispute",
+   "[HISTORICAL KB]_retrieved_cases": [
+    {
+     "case": "case44",
+     "issue_id": "CE-ISSUE-0231",
+     "carrier_statement": "We previously observed slate and other tile roofs in the gated community with comparable damage to what was observed on the subject roof.",
+     "source": {
+      "file": "exhibit1.pdf",
+      "page": 5
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.235
+    },
+    {
+     "case": "case44",
+     "issue_id": "CE-ISSUE-0230",
+     "carrier_statement": "Hail spatters and scuffs measuring 2.5” were observed at the subject residence and at other nearby residences we inspected in the community.",
+     "source": {
+      "file": "exhibit1.pdf",
+      "page": 5
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.197
+    },
+    {
+     "case": "case280",
+     "issue_id": "CE-ISSUE-0131",
+     "carrier_statement": "The.aVerage':Ilifeexpectancy of the in us elaStrirrierid roof coating is generally abotif$00.4 (7) years, including It is my professional opinion that normal we",
+     "source": {
+      "file": "exhibit1.pdf",
+      "page": 74
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.196
+    },
+    {
+     "case": "case108",
+     "issue_id": "CE-ISSUE-0020",
+     "carrier_statement": "Kaemmerling reviewed weather data and concluded that the January 2022 storm was the only storm capable of causing the damage to Plaintiff’s roof.",
+     "source": {
+      "file": "exhibit1.pdf",
+      "page": 3
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.188
+    }
+   ],
+   "applicable_playbooks": [
+    "PB-ROOF-HAIL-VS-DETERIORATION",
+    "PB-ROOF-WIND-UPLIFT-VS-INSTALL",
+    "PB-ROOF-FUNCTIONAL-VS-COSMETIC"
+   ]
+  },
+  {
+   "issue": "scope/valuation dispute",
+   "[HISTORICAL KB]_retrieved_cases": [
+    {
+     "case": "case04",
+     "issue_id": "CE-ISSUE-0009",
+     "carrier_statement": " Ongoing signs of water ponding on the roof were observed at several locations (Photograph 13).",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.095
+    },
+    {
+     "case": "case73",
+     "issue_id": "CE-ISSUE-0285",
+     "carrier_statement": "Our investigation found widespread evidence of traumatic impact consistent with hail and/or windblown projectiles on or around the date of loss.",
+     "source": {
+      "file": "exhibit1.pdf",
+      "page": 5
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.087
+    },
+    {
+     "case": "case108",
+     "issue_id": "CE-ISSUE-0020",
+     "carrier_statement": "Kaemmerling reviewed weather data and concluded that the January 2022 storm was the only storm capable of causing the damage to Plaintiff’s roof.",
+     "source": {
+      "file": "exhibit1.pdf",
+      "page": 3
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.078
+    },
+    {
+     "case": "case286",
+     "issue_id": "CE-ISSUE-0138",
+     "carrier_statement": "Based on my inspection, I observed: 1.",
+     "source": {
+      "file": "estimate exhibit",
+      "page": null
+     },
+     "documented_outcome": {
+      "value": "SETTLED_OR_DISMISSED_W_PREJUDICE",
+      "source": "documented terminating docket entry"
+     },
+     "statement_type": "CARRIER_ENGINEER_CONCLUSION",
+     "relevance": 0.074
+    }
+   ],
+   "applicable_playbooks": [
+    "PB-ROOF-HAIL-VS-DETERIORATION",
+    "PB-ROOF-WIND-UPLIFT-VS-INSTALL",
+    "PB-ROOF-FUNCTIONAL-VS-COSMETIC"
+   ]
+  }
+ ],
+ "6_investigation_opportunities": [
+  {
+   "issue": "roof wind hail dispute",
+   "recommended": [
+    "NOAA/METAR for the DOL",
+    "HAAG functional test squares",
+    "pre-loss aerial imagery",
+    "roof age / install date",
+    "maintenance history",
+    "lift-shingle fastener inspection",
+    "ASTM D3161/D7158 rating vs gusts",
+    "HAAG functional-damage test",
+    "core sampling / weathering assessment",
+    "fastener count/placement inspection",
+    "lab analysis of samples",
+    "on-roof inspection",
+    "weathering comparison"
+   ]
+  },
+  {
+   "issue": "scope/valuation dispute",
+   "recommended": [
+    "NOAA/METAR for the DOL",
+    "HAAG functional test squares",
+    "pre-loss aerial imagery",
+    "roof age / install date",
+    "maintenance history",
+    "lift-shingle fastener inspection",
+    "ASTM D3161/D7158 rating vs gusts",
+    "HAAG functional-damage test",
+    "core sampling / weathering assessment",
+    "fastener count/placement inspection",
+    "lab analysis of samples",
+    "on-roof inspection",
+    "weathering comparison"
+   ]
+  }
+ ],
+ "7_strategy_assessment": [
+  {
+   "issue": "roof wind hail dispute",
+   "recommendation": "CHALLENGE SUPPORTABLE",
+   "factual_triggers": [
+    "documented carrier position: \"Carrier attributes roof damage to wear and tear and age, not the hailstorm\"",
+    "contradicting evidence: insured engineer HAAG test squares showing mat fracture",
+    "contradicting evidence: NOAA hail report 1.75in on the date of loss"
+   ],
+   "rationale": "A documented carrier position is materially contradicted by identified evidence (above). Gates 1-6 satisfied for this issue.",
+   "gates": {
+    "1_carrier_position_identified": true,
+    "2_relevant_technical_issue": true,
+    "3_specific_contradicting_evidence": true,
+    "4_explains_contradiction": true,
+    "5_missing_or_conflicting_identified": true,
+    "6_source_supported_rationale": true
+   }
+  },
+  {
+   "issue": "scope/valuation dispute",
+   "recommendation": "INSUFFICIENT EVIDENCE",
+   "factual_triggers": [
+    "documented carrier statement: \"carrier scope omits full slope replacement\""
+   ],
+   "rationale": "A carrier statement is present but neither clearly adverse nor contradicted; insufficient to classify a challenge. Recommend targeted investigation.",
+   "gates": {
+    "1_carrier_position_identified": true,
+    "2_relevant_technical_issue": true,
+    "3_specific_contradicting_evidence": false,
+    "4_explains_contradiction": false,
+    "5_missing_or_conflicting_identified": true,
+    "6_source_supported_rationale": true
+   }
+  }
+ ],
+ "8_action_plan": [
+  {
+   "issue": "roof wind hail dispute",
+   "priority": "high",
+   "next_step": [
+    "NOAA/METAR for the DOL",
+    "HAAG functional test squares",
+    "pre-loss aerial imagery"
+   ],
+   "depends_on": "obtaining the active carrier position + loss-appropriate testing",
+   "no_deadlines_invented": true
+  },
+  {
+   "issue": "scope/valuation dispute",
+   "priority": "medium (investigation first)",
+   "next_step": [
+    "NOAA/METAR for the DOL",
+    "HAAG functional test squares",
+    "pre-loss aerial imagery"
+   ],
+   "depends_on": "obtaining the active carrier position + loss-appropriate testing",
+   "no_deadlines_invented": true
+  }
+ ],
+ "9_attorney_preparation": {
+  "legal_questions_to_verify": [
+   "Concurrent-causation / anti-concurrent-cause rule (state-specific)",
+   "Governing TX law on roof wind hail (VERIFY)"
+  ],
+  "attorney_evidence_checklist": [
+   "policy + endorsements index [ACTIVE]",
+   "denial letter [ACTIVE]",
+   "carrier/engineer report [ACTIVE]",
+   "independent report + estimate [ACTIVE]",
+   "captioned photo set [ACTIVE]",
+   "claim chronology [ACTIVE]",
+   "relevant historical case citations [HISTORICAL KB, cited above]",
+   "state-law research memo (VERIFY)"
+  ],
+  "note": "No legal conclusions are offered; items marked VERIFY require attorney research in the governing state."
+ },
+ "10_confidence_and_limitations": {
+  "reasoning_engine": "deterministic_fallback (structured synthesis; no LLM)",
+  "actual_LLM_invoked": false,
+  "limitations": [
+   "Historical knowledge is public CourtListener-derived and de-identified; it NEVER establishes facts about THIS active claim.",
+   "Where the active carrier position is not provided, no challenge is asserted (INSUFFICIENT EVIDENCE).",
+   "No capability is human-expert-validated; attorney/engineer review required before action.",
+   "Deterministic fallback used (no LLM credentials): structured synthesis over retrieved evidence, NOT semantic LLM reasoning."
+  ]
+ }
+}

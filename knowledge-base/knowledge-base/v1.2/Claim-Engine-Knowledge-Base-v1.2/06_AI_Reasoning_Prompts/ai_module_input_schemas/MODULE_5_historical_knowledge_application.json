@@ -1,0 +1,13 @@
+{
+ "module": "historical_knowledge_application",
+ "input_fields": [
+  "active_issue",
+  "retrieval_filters"
+ ],
+ "retrieval_filters": [
+  "loss_type",
+  "damage_mechanism",
+  "denial_reason",
+  "state"
+ ]
+}

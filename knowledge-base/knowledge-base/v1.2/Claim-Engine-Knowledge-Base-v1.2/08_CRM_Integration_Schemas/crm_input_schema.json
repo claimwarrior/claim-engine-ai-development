@@ -1,0 +1,30 @@
+{
+ "schema_version": "1.2",
+ "description": "What the CRM MAY send; no field is required; the AI must handle incomplete claims.",
+ "fields": {
+  "claim_id": "str",
+  "state": "str",
+  "jurisdiction": "str",
+  "property_type": "enum",
+  "date_of_loss": "date",
+  "loss_type": "enum",
+  "claim_stage": "enum",
+  "policy_excerpts": "str",
+  "carrier_position": "str",
+  "carrier_estimate": "obj",
+  "independent_estimate": "obj",
+  "engineering_findings": "str",
+  "inspection_findings": "str",
+  "damage_observations": "str",
+  "photographs": [
+   {
+    "id": "str",
+    "observation": "str"
+   }
+  ],
+  "correspondence": "str",
+  "available_evidence": [
+   "str"
+  ]
+ }
+}

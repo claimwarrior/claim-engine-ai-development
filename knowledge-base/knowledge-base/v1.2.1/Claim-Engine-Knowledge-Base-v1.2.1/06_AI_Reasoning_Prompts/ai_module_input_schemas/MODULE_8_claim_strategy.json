@@ -1,0 +1,11 @@
+{
+ "module": "claim_strategy",
+ "input_fields": [
+  "issues",
+  "evidence_assessments",
+  "carrier_positions"
+ ],
+ "retrieval_filters": [
+  "damage_mechanism"
+ ]
+}

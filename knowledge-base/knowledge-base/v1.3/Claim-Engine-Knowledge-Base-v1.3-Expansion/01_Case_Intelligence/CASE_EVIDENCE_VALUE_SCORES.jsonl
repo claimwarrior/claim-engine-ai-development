@@ -1,0 +1,20 @@
+{"case_id": "CE-CASE-0001", "tier": "B", "evidence_value_score": 11, "evidence_types_present": ["COURT_DECISION", "EXHIBIT", "EXPERT_REPORT", "OTHER", "PROCEDURAL"], "num_available_docs": 6}
+{"case_id": "CE-CASE-0002", "tier": "B", "evidence_value_score": 6, "evidence_types_present": ["EXHIBIT", "EXPERT_REPORT", "OTHER", "PROCEDURAL"], "num_available_docs": 3}
+{"case_id": "CE-CASE-0003", "tier": "DEFER", "evidence_value_score": 12, "evidence_types_present": ["DEPOSITION", "ENGINEER_REPORT", "EXHIBIT", "OTHER", "PLEADING", "PROCEDURAL"], "num_available_docs": 5}
+{"case_id": "CE-CASE-0004", "tier": "A", "evidence_value_score": 5, "evidence_types_present": ["COURT_DECISION", "OTHER", "PROCEDURAL"], "num_available_docs": 1}
+{"case_id": "CE-CASE-0005", "tier": "B", "evidence_value_score": 18, "evidence_types_present": ["COURT_DECISION", "ENGINEER_REPORT", "EXHIBIT", "PHOTOS", "PLEADING", "PROCEDURAL"], "num_available_docs": 7}
+{"case_id": "CE-CASE-0006", "tier": "B", "evidence_value_score": 19, "evidence_types_present": ["COURT_DECISION", "ESTIMATE", "EXHIBIT", "PHOTOS", "PLEADING", "POLICY"], "num_available_docs": 8}
+{"case_id": "CE-CASE-0007", "tier": "A", "evidence_value_score": 13, "evidence_types_present": ["ESTIMATE", "EXHIBIT", "EXPERT_REPORT", "OTHER", "PROCEDURAL"], "num_available_docs": 5}
+{"case_id": "CE-CASE-0008", "tier": "A", "evidence_value_score": 15, "evidence_types_present": ["COURT_DECISION", "EXHIBIT", "EXPERT_REPORT", "OTHER", "PLEADING", "POLICY", "PROCEDURAL"], "num_available_docs": 14}
+{"case_id": "CE-CASE-0009", "tier": "B", "evidence_value_score": 18, "evidence_types_present": ["COURT_DECISION", "ESTIMATE", "EXHIBIT", "EXPERT_REPORT", "OTHER", "PROCEDURAL"], "num_available_docs": 14}
+{"case_id": "CE-CASE-0010", "tier": "B", "evidence_value_score": 5, "evidence_types_present": ["COURT_DECISION", "OTHER", "PLEADING", "PROCEDURAL"], "num_available_docs": 2}
+{"case_id": "CE-CASE-0011", "tier": "C", "evidence_value_score": 5, "evidence_types_present": ["COURT_DECISION", "OTHER", "PROCEDURAL"], "num_available_docs": 4}
+{"case_id": "CE-CASE-0012", "tier": "A", "evidence_value_score": 15, "evidence_types_present": ["COURT_DECISION", "ENGINEER_REPORT", "EXHIBIT", "OTHER", "PLEADING", "PROCEDURAL"], "num_available_docs": 5}
+{"case_id": "CE-CASE-0013", "tier": "A", "evidence_value_score": 13, "evidence_types_present": ["ESTIMATE", "EXHIBIT", "EXPERT_REPORT", "OTHER", "PROCEDURAL"], "num_available_docs": 11}
+{"case_id": "CE-CASE-0014", "tier": "B", "evidence_value_score": 6, "evidence_types_present": ["EXHIBIT", "EXPERT_REPORT", "OTHER", "PLEADING", "PROCEDURAL"], "num_available_docs": 4}
+{"case_id": "CE-CASE-0015", "tier": "A", "evidence_value_score": 5, "evidence_types_present": ["COURT_DECISION", "OTHER", "PLEADING", "PROCEDURAL"], "num_available_docs": 4}
+{"case_id": "CE-CASE-0016", "tier": "B", "evidence_value_score": 7, "evidence_types_present": ["ESTIMATE", "EXHIBIT", "OTHER", "PLEADING", "PROCEDURAL"], "num_available_docs": 3}
+{"case_id": "CE-CASE-0017", "tier": "B", "evidence_value_score": 5, "evidence_types_present": ["COURT_DECISION", "EXHIBIT", "OTHER", "PLEADING", "PROCEDURAL"], "num_available_docs": 5}
+{"case_id": "CE-CASE-0018", "tier": "C", "evidence_value_score": 5, "evidence_types_present": ["COURT_DECISION", "PROCEDURAL"], "num_available_docs": 1}
+{"case_id": "CE-CASE-0019", "tier": "DEFER", "evidence_value_score": 11, "evidence_types_present": ["COURT_DECISION", "EXHIBIT", "EXPERT_REPORT", "OTHER", "PROCEDURAL"], "num_available_docs": 4}
+{"case_id": "CE-CASE-0020", "tier": "B", "evidence_value_score": 11, "evidence_types_present": ["COURT_DECISION", "EXHIBIT", "EXPERT_REPORT", "OTHER", "PLEADING", "PROCEDURAL"], "num_available_docs": 6}

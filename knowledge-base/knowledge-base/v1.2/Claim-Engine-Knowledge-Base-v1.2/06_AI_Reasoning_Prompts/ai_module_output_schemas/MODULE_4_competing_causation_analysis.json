@@ -1,0 +1,24 @@
+{
+ "module": "competing_causation_analysis",
+ "output_schema": {
+  "competing_hypotheses": [
+   {
+    "explanation": "str",
+    "supporting": [
+     "str"
+    ],
+    "contradictory": [
+     "str"
+    ],
+    "missing": [
+     "str"
+    ],
+    "verification": [
+     "str"
+    ],
+    "uncertainty": "enum"
+   }
+  ],
+  "decider": "what evidence would resolve it"
+ }
+}

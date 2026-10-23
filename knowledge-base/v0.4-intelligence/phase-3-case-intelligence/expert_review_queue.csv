@@ -1,0 +1,6 @@
+item_id,artifact,what,reviewer_type,priority,reason
+ERQ-001,v0.4-intelligence/program-1-causation/*,34 causation hypotheses + 10 decision trees,Forensic engineer / HAAG-cert / fire O&C (NFPA 1033) / IICRC,HIGH,AI_AUTHORED_SOURCE_REFERENCED - not expert-approved
+ERQ-002,phase-3.../property_insurance_legal_research.jsonl,2 legal principles (FL appraisal-of-causation; CO bad-faith reasonable-basis),"Property insurance attorney (licensed, per state)",HIGH,Legal holdings require KeyCite + jurisdiction verification before use
+ERQ-003,phase-3.../real_claim_case_studies.jsonl (CE-CASE-0003/4/5),3 company-reported PA case outcomes,Public adjuster SME,MEDIUM,Level-2 only; figures not independently verified
+ERQ-004,phase-3.../claim_failure_intelligence.jsonl,2 failure patterns,Property insurance attorney,HIGH,Jurisdiction-specific; non-precedential (CO)
+ERQ-005,phase-3.../candidate_lessons_ingested.jsonl,6 candidate lessons,PA + attorney,MEDIUM,"""reported not validated""; promote only after case-grounding"

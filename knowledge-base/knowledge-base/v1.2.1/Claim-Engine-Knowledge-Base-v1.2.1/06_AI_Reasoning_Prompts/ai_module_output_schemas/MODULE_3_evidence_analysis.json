@@ -1,0 +1,14 @@
+{
+ "module": "evidence_analysis",
+ "output_schema": {
+  "evidence_assessments": [
+   {
+    "proposition": "str",
+    "evidence_item": "str",
+    "classification": "enum",
+    "passage": "str",
+    "rationale": "str"
+   }
+  ]
+ }
+}

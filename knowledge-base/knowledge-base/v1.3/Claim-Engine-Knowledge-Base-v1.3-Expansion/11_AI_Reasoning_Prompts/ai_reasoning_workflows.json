@@ -1,0 +1,16 @@
+{
+ "schema_version": "1.2",
+ "pipeline_order": [
+  "claim_issue_identification",
+  "carrier_position_analysis",
+  "evidence_analysis",
+  "competing_causation_analysis",
+  "historical_knowledge_application",
+  "investigation_recommendations",
+  "ai_vs_carrier",
+  "claim_strategy",
+  "attorney_referral_preparation"
+ ],
+ "provider_neutral": true,
+ "note": "Wire each module to your own LLM; outputs chain (issues -> carrier position -> evidence -> hypotheses -> historical -> investigation -> ai_vs_carrier -> strategy -> attorney)."
+}

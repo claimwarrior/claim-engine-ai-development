@@ -1,0 +1,13 @@
+{
+ "module": "claim_issue_identification",
+ "output_schema": {
+  "issues": [
+   {
+    "issue": "str",
+    "damage_mechanism": "enum",
+    "disputed_building_component": "str",
+    "basis_in_documents": "str"
+   }
+  ]
+ }
+}

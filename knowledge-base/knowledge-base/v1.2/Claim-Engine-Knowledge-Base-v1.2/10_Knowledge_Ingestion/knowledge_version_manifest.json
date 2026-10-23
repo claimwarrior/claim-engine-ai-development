@@ -1,0 +1,24 @@
+{
+ "schema_version": "1.2",
+ "package": "Claim-Engine-Knowledge-Base-v1.2",
+ "lineage": [
+  "v1.0 (records+retrieval)",
+  "v1.1 (issues+reasoning engine)",
+  "v1.2 (evidence propositions, mechanism library, developer package)"
+ ],
+ "provenance_states": [
+  "SOURCE_EXTRACTED",
+  "AI_DERIVED",
+  "PENDING_REVIEW",
+  "EXPERT_APPROVED",
+  "REJECTED",
+  "SUPERSEDED"
+ ],
+ "preserved": [
+  "359 case records",
+  "308 issue records",
+  "31 playbooks (v1.1) refined to v1.2",
+  "version history (knowledge_versions.jsonl)"
+ ],
+ "rule": "AI-generated interpretations are never EXPERT_APPROVED without a named human approver."
+}

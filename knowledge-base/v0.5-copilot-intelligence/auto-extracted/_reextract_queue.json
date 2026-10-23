@@ -1,0 +1,12 @@
+{
+ "reason": "auto-extraction pulled policy boilerplate or unrelated text; needs targeted re-extraction (engineer-conclusion/denial-letter section) before bespoke synthesis",
+ "folders": [
+  "case143_Docket_60659774",
+  "case467_Docket_14815311",
+  "case469_Docket_6313541",
+  "case191_Docket_71585193",
+  "case218_Docket_67109624",
+  "case297_Docket_6493936",
+  "case166_Docket_59982400"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "module": "claim_strategy",
+ "output_schema": {
+  "strategy_by_issue": [
+   {
+    "issue": "str",
+    "recommendation": "enum",
+    "factual_triggers": [
+     "str"
+    ],
+    "missing_evidence": [
+     "str"
+    ],
+    "rationale": "str"
+   }
+  ]
+ }
+}

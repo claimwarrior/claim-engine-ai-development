@@ -1,0 +1,14 @@
+{
+ "loss_type": "roof_wind_hail",
+ "date_of_loss": "2025-04-12",
+ "property_type": "residential",
+ "state": "TX",
+ "carrier_position": "Carrier attributes roof damage to wear and tear and age, not the hailstorm",
+ "damage_observations": "circular bruising and granule loss on north and west slopes",
+ "inspection_findings": "insured engineer confirmed mat fracture on HAAG test squares",
+ "estimate_disagreements": "carrier scope omits full slope replacement",
+ "available_evidence": [
+  "insured engineer HAAG test squares showing mat fracture",
+  "NOAA hail report 1.75in on the date of loss"
+ ]
+}

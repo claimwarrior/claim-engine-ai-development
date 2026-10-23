@@ -1,0 +1,4749 @@
+[
+ {
+  "folder": "case01_Docket_71264110",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case03_Docket_70754581",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "expert_challenge"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case04_Docket_67559436",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case05_Docket_65405958",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case06_Docket_17100006",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "D. Colo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case07_Docket_61586764",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case08_Docket_69034752",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Ohio",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case09_Docket_8482066",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "N.D. Ala.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case101_Docket_6257976",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case102_Docket_67423901",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case103_Docket_6247545",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case104_Docket_6259441",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case105_Docket_5122830",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case106_Docket_16416097",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case107_Docket_6334079",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case108_Docket_68000504",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "denial",
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case109_Docket_68276996",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "denial",
+   "expert_challenge",
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case111_Docket_61687652",
+  "category": "structural_foundation",
+  "property_type": "residential",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case114_Docket_73529380",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "gamd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case115_Docket_72130716",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case116_Docket_69598041",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case118_Docket_73362229",
+  "category": "structural_foundation",
+  "property_type": "residential",
+  "court": "ncwd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case119_Docket_63139150",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case11_Docket_72385238",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case120_Docket_67135988",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case122_Docket_69491471",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "N.D. Ohio",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case123_Docket_68858816",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "D.N.J.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case125_Docket_66706505",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case126_Docket_18551995",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "D. Mass.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case128_Docket_43185905",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Wash.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case12_Docket_73505368",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case130_Docket_13351995",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "ded",
+  "dispute": [
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case134_Docket_71984055",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "S.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case136_Docket_17286886",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case138_Docket_71100588",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case13_Docket_73128959",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "summary_judgment"
+  ],
+  "has_report": false,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case140_Docket_62982747",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "S.D. Miss.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case141_Docket_69485543",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "W.D. Mo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case144_Docket_74882088",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "med",
+  "dispute": [
+   "denial",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case145_Docket_70312547",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case146_Docket_17189513",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case147_Docket_73171797",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case148_Docket_66822665",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Mo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case14_Docket_70757297",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case151_Docket_16194399",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case152_Docket_16093528",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case153_Docket_73719039",
+  "category": "commercial_bi",
+  "property_type": "unknown",
+  "court": "D. Kan.",
+  "dispute": [
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case154_Docket_7735147",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "S.D. Ohio",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case155_Docket_17243407",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case156_Docket_74835104",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "N.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case157_Docket_7624591",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case158_Docket_16471965",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case159_Docket_66754219",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "S.D. Miss.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case15_Docket_8482066",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ala.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case161_Docket_68445798",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case162_Docket_59962552",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "M.D. Ala.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case163_Docket_16254570",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case164_Docket_68900098",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "mtd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case165_Docket_16599060",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case169_Docket_71702774",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "mdd",
+  "dispute": [
+   "denial",
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case16_Docket_60370224",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "nced",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case170_Docket_67801671",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case171_Docket_69186054",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case172_Docket_18722089",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "W.D. La.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case174_Docket_71844587",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case176_Docket_63135063",
+  "category": "structural_foundation",
+  "property_type": "residential",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case177_Docket_16788233",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case178_Docket_18373652",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "D.S.C.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case179_Docket_73208159",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "denial",
+   "underpayment",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case17_Docket_69447734",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case180_Docket_72152471",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case181_Docket_68827733",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case183_Docket_67817179",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "D. Kan.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case184_Docket_69438617",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case188_Docket_71309767",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case18_Docket_71734670",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "E.D. Va.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case190_Docket_73267196",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case191_Docket_71585193",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "E.D. Va.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case197_Docket_71868572",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "denial",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case198_Docket_68810888",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case199_Docket_73213537",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case19_Docket_71017714",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case200_Docket_72069932",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "dcd",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case201_Docket_26976211",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "W.D. Ky.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case202_Docket_60051616",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "D. Colo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case203_Docket_17372160",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "D. Conn.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case209_Docket_67713822",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "denial",
+   "underpayment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case20_Docket_64870283",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "mdd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case210_Docket_6425868",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "denial",
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case213_Docket_69674691",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case218_Docket_67109624",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case219_Docket_67723104",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "N.D. Ala.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case222_Docket_69488719",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "S.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case223_Docket_68016972",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "gamd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case225_Docket_70554115",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case226_Docket_67797459",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case228_Docket_65645787",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "W.D. Wash.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case22_Docket_74648990",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "denial",
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case231_Docket_70904252",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "N.D. Ohio",
+  "dispute": [
+   "denial",
+   "underpayment",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case232_Docket_69768309",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "D. Mass.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case233_Docket_60625475",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case236_Docket_64905089",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "nmd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case237_Docket_69162582",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "wyd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case238_Docket_70896914",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "W.D. Pa.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case239_Docket_70424827",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "N.D. Fla.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case23_Docket_68849437",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case240_Docket_70803207",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case242_Docket_70720203",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case243_Docket_71941201",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "E.D. Mich.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case244_Docket_67468345",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case245_Docket_69458926",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "D. Ariz.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case246_Docket_14593418",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case249_Docket_68327037",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "D. Colo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case252_Docket_6588124",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case254_Docket_69538037",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case255_Docket_70566044",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "utd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case256_Docket_71503526",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "utd",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case258_Docket_67962818",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "S.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case259_Docket_60119116",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case25_Docket_64892789",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case260_Docket_70966724",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "lamd",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case261_Docket_65585112",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "D. Colo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case262_Docket_60632246",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "nced",
+  "dispute": [
+   "denial",
+   "appraisal",
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case263_Docket_68432329",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case264_Docket_72184093",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case265_Docket_63185578",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case268_Docket_69241756",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "alsd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case26_Docket_67095746",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Tenn.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case271_Docket_69438900",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "mab",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case272_Docket_7194480",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "D.N.J.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case273_Docket_69802438",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "ncmd",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case274_Docket_68516386",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "E.D. La.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case276_Docket_18750968",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case277_Docket_18532725",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "denial",
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case278_Docket_66924780",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "S.D. Ohio",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case279_Docket_29112206",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial",
+   "appraisal",
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case27_Docket_17325782",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "N.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case280_Docket_16790363",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case281_Docket_63374446",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "W.D. Tenn.",
+  "dispute": [
+   "denial",
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case282_Docket_68773848",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case283_Docket_15939842",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "vid",
+  "dispute": [
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case284_Docket_6981966",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "S.D. Miss.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case285_Docket_72129759",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "msnd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case286_Docket_60188877",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "denial",
+   "expert_challenge",
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case287_Docket_59074069",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "D. Mass.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case288_Docket_64946325",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "ncmd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case289_Docket_70677255",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "D.R.I.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case28_Docket_72352968",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "lamd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case290_Docket_67863960",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case291_Docket_71576229",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "innd",
+  "dispute": [
+   "denial",
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case294_Docket_68995873",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case296_Docket_66699915",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "D. Colo.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case297_Docket_6493936",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. Mich.",
+  "dispute": [
+   "denial",
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case298_Docket_18454941",
+  "category": "commercial_bi",
+  "property_type": "commercial",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "expert_challenge",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case299_Docket_68039189",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "E.D. La.",
+  "dispute": [
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case29_Docket_17208534",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case300_Docket_69230613",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. La.",
+  "dispute": [
+   "underpayment",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case301_Docket_67497033",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "S.D.N.Y.",
+  "dispute": [
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case305_Docket_64858646",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "N.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case306_Docket_60276395",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "W.D. La.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case307_Docket_67861261",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case309_Docket_59710494",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "D. Mass.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case30_Docket_71915144",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "denial",
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case310_Docket_59738766",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case311_Docket_68163014",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. La.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case312_Docket_68150149",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. La.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case313_Docket_74683617",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case314_Docket_67665409",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "E.D. La.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case315_Docket_68622496",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "E.D. Va.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case317_Docket_15880854",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case318_Docket_70261603",
+  "category": "structural_foundation",
+  "property_type": "residential",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case31_Docket_65751613",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "N.D. Cal.",
+  "dispute": [
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case320_Docket_16798073",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "E.D. La.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case322_Docket_69660990",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case325_Docket_73567748",
+  "category": "structural_foundation",
+  "property_type": "commercial",
+  "court": "D.S.C.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case326_Docket_8166800",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "tned",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case327_Docket_17292841",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "W.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case328_Docket_72533736",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "E.D. La.",
+  "dispute": [
+   "denial",
+   "appraisal",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case329_Docket_6243111",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case334_Docket_73669834",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case335_Docket_70260750",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case336_Docket_74678369",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case337_Docket_17356430",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "appraisal",
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case338_Docket_69012416",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "D. Colo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case339_Docket_63175644",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "D. Minn.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case33_Docket_68356072",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "denial",
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case340_Docket_8495903",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case341_Docket_60645080",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case342_Docket_69052879",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Ky.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case344_Docket_71926444",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "ncwd",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case346_Docket_69385179",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "wyd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case347_Docket_69716316",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "tned",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case348_Docket_67936281",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "S.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case349_Docket_70017564",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "N.D. Ala.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case350_Docket_71908518",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "insd",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case351_Docket_70239613",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "D.R.I.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case353_Docket_70829709",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case354_Docket_66761159",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "S.D. Ohio",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case355_Docket_69435278",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case356_Docket_69435602",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case357_Docket_68203624",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case358_Docket_17299131",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "N.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case359_Docket_6320535",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case35_Docket_67959146",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case360_Docket_17351552",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "D. Colo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case361_Docket_60654643",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "E.D. Mich.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case362_Docket_17129971",
+  "category": "commercial_bi",
+  "property_type": "commercial",
+  "court": "W.D. Wash.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case363_Docket_64897119",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case364_Docket_64453777",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "S.D. Ohio",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case365_Docket_73247711",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "vid",
+  "dispute": [
+   "denial",
+   "causation_exclusion",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case366_Docket_59998144",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case368_Docket_59819356",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "D.S.C.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case369_Docket_6197993",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case370_Docket_16185560",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case371_Docket_73504563",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case373_Docket_6300168",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case374_Docket_69595950",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "W.D. Tenn.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case375_Docket_69764405",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "idd",
+  "dispute": [
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case377_Docket_16490879",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case378_Docket_72332580",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "dcd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case379_OPINION_Citizens_Property_Insurance_Corp_v_Demetrescu",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case37_Docket_69029773",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case380_OPINION_Monzo_v_Nationwide_Property__Casualty_Insuranc",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case381_OPINION_MERRICK_PRESERVE_CONDOMINIUM_ASSOCIATION_INC_v",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case382_OPINION_Stamatakis_v_Metropolitan_Property__Casualty_I",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case383_OPINION_Citizens_Property_Insurance_Corp_v_Mallett",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case384_OPINION_in_Re_Allstate_Vehicle_and_Property_Insurance",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case385_OPINION_Boardwalk_Apartments_LC_v_State_Auto_Property",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case386_OPINION_Cullman_Bowling_Center_LLC_v_Tower_Insurance_C",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case387_OPINION_Pottenburgh_v_Dryden_Mutual_Insurance_Co",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case388_OPINION_Quade_v_Secura_Insurance",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case389_OPINION_Cooper_v_Farmers_Insurance_Exchange",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case38_Docket_67626781",
+  "category": "structural_foundation",
+  "property_type": "commercial",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case390_OPINION_Walsh_Securities_Inc_v_Cristo_Property_Managem",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case391_OPINION_Gumwood_HP_Shopping_Partners_LP_v_Simon_Proper",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case392_OPINION_in_Re_Liberty_Insurance_Corporation",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case393_OPINION_Suzanne_Harvey_etc_v_Geico_General_Insurance_C",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case394_OPINION_In_Re_Ace_American_Insurance_Company_Endurance",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case395_OPINION_Heritage_Property__Casualty_Insurance_Company",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case396_OPINION_CHEN_PENG_AND_XINGZHI_CHEN_v_CITIZENS_PROPERTY",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case397_OPINION_Citizens_Property_Insurance_v_Simkar_LLC",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case398_OPINION_Travelers_Property_Casualty_Co_of_America_v_Na",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case399_OPINION_Varlen_Corporation_v_Liberty_Mutual_Insurance",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case39_Docket_18568852",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "D. Mass.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case400_OPINION_FIREMANS_FUND_INSURANCE_COMPANY_v_HOLDER_CONST",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case401_OPINION_Scottsdale_Insurance_v_Deere__Co",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case402_OPINION_Thoens_v_Safeco_Insurance",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case403_OPINION_Cary_v_Automobile_Insurance",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "unknown",
+  "dispute": [
+   "legal_principle"
+  ],
+  "has_report": false,
+  "has_photos": false,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case40_Docket_7173923",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case431_Docket_69879500",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "W.D. Wash.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case432_Docket_70654893",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case433_Docket_18541368",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case434_Docket_17088513",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Wash.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case436_Docket_16548058",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "W.D. Wash.",
+  "dispute": [
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case438_Docket_18583694",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "W.D. Wash.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case439_Docket_7909570",
+  "category": "structural_foundation",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case43_Docket_73176987",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case440_Docket_17095976",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "D. Ariz.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case441_Docket_59902632",
+  "category": "water_plumbing",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case443_Docket_59973868",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case444_Docket_66764677",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case445_Docket_63340160",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "E.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case446_Docket_60093992",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case447_Docket_61649552",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "W.D. Tenn.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case448_Docket_69393579",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "nced",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case449_Docket_59708426",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial",
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case44_Docket_69016575",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case450_Docket_18493185",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case452_Docket_73138126",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case453_Docket_5367032",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "gamd",
+  "dispute": [
+   "expert_challenge"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case453_Docket_59747141",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case454_Docket_17182639",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "tnmd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case455_Docket_17226782",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "N.D. Ohio",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case455_Docket_6133959",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case456_Docket_59736259",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "E.D. La.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case457_Docket_16021555",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "denial",
+   "summary_judgment",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case457_Docket_17245055",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case458_Docket_18748292",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "insd",
+  "dispute": [
+   "expert_challenge",
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case458_Docket_68509516",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case459_Docket_16839528",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "N.D. Ala.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case45_Docket_7811557",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case461_Docket_7558952",
+  "category": "structural_foundation",
+  "property_type": "residential",
+  "court": "D. Conn.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case462_Docket_17339355",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "denial",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case462_Docket_44677133",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "denial",
+   "appraisal",
+   "expert_challenge",
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case463_Docket_72491156",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case464_Docket_59948939",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "hid",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case465_Docket_63310863",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case465_Docket_68512764",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case466_Docket_71612057",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "E.D. La.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case466_Docket_72806982",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "tnmd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case467_Docket_14815311",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case467_Docket_71517728",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case468_Docket_68203833",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case469_Docket_6313541",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "N.D. Ala.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case469_Docket_71489395",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "nyeb",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case470_Docket_67999427",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case470_Docket_73647821",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case471_Docket_67869498",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case471_Docket_68308181",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case472_Docket_62629458",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "nced",
+  "dispute": [
+   "underpayment",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case472_Docket_73482620",
+  "category": "other_losses",
+  "property_type": "unknown",
+  "court": "tned",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case473_Docket_71958475",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case474_Docket_59676346",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "denial",
+   "appraisal",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case474_Docket_64883126",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "hid",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case475_Docket_16372741",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case475_Docket_16939452",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case476_Docket_71300243",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case476_Docket_73715644",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "med",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case477_Docket_14519632",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "oked",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case477_Docket_65644256",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "D. Colo.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": true
+ },
+ {
+  "folder": "case478_Docket_70687614",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "utd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case479_Docket_14552172",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case47_Docket_69858226",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case480_Docket_67846402",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "D. Colo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case481_Docket_73662357",
+  "category": "structural_foundation",
+  "property_type": "commercial",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case482_Docket_69336544",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case484_Docket_67345724",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case485_Docket_60678373",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "ded",
+  "dispute": [
+   "summary_judgment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case487_Docket_66580443",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "med",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case489_Docket_59875167",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case48_Docket_6875141",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case492_Docket_68132141",
+  "category": "other_losses",
+  "property_type": "commercial",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": true
+ },
+ {
+  "folder": "case49_Docket_72169325",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case50_Docket_67287279",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "W.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case51_Docket_16470747",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "S.D. Tex.",
+  "dispute": [
+   "denial",
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case52_Docket_68311947",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case53_Docket_17379477",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "E.D. Mo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case55_Docket_68856338",
+  "category": "commercial_bi",
+  "property_type": "residential",
+  "court": "D.R.I.",
+  "dispute": [
+   "appraisal"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case56_Docket_71898430",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "N.D. Tex.",
+  "dispute": [
+   "denial",
+   "appraisal",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case57_Docket_71965994",
+  "category": "cross_loss_legal",
+  "property_type": "unknown",
+  "court": "W.D. Okla.",
+  "dispute": [
+   "denial",
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case58_Docket_67114148",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "W.D. La.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case59_Docket_71170913",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "C.D. Cal.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case61_Docket_16913848",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "W.D. Ky.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case65_Docket_60508410",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "D. Colo.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case66_Docket_72517859",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "N.D.W. Va.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case67_Docket_71896723",
+  "category": "fire_smoke",
+  "property_type": "commercial",
+  "court": "E.D. Va.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case68_Docket_72301002",
+  "category": "fire_smoke",
+  "property_type": "unknown",
+  "court": "E.D. Va.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case69_Docket_62986492",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "D. Colo.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case70_Docket_19255105",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "M.D. Pa.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case71_Docket_68948964",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "E.D.N.Y.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case72_Docket_69518047",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "N.D. Fla.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case73_Docket_66736841",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "W.D. Tex.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case74_Docket_68260013",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "underpayment"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case75_Docket_72492134",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case76_Docket_65593663",
+  "category": "fire_smoke",
+  "property_type": "residential",
+  "court": "E.D. La.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case79_Docket_71525967",
+  "category": "water_plumbing",
+  "property_type": "residential",
+  "court": "M.D. Ala.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case80_Docket_72134266",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "M.D. Fla.",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case81_Docket_68120931",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "S.D. Ohio",
+  "dispute": [
+   "denial"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case82_Docket_71875544",
+  "category": "water_plumbing",
+  "property_type": "unknown",
+  "court": "N.D. Ga.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case84_Docket_71988038",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "W.D. Tenn.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case86_Docket_15709058",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "S.D. Fla.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case87_Docket_71994608",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "E.D. La.",
+  "dispute": [
+   "denial",
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case88_Docket_65646030",
+  "category": "structural_foundation",
+  "property_type": "unknown",
+  "court": "E.D. Va.",
+  "dispute": [
+   "business_interruption"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case94_Docket_7067259",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "N.D. Ill.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case95_Docket_67533889",
+  "category": "roof_wind_hail",
+  "property_type": "residential",
+  "court": "tnmd",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case96_Docket_68961772",
+  "category": "other_losses",
+  "property_type": "residential",
+  "court": "S.D. Miss.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case97_Docket_59997009",
+  "category": "roof_wind_hail",
+  "property_type": "commercial",
+  "court": "D. Colo.",
+  "dispute": [
+   "causation_exclusion"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": true,
+  "has_judicial": false
+ },
+ {
+  "folder": "case98_Docket_16488887",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ },
+ {
+  "folder": "case99_Docket_16489022",
+  "category": "roof_wind_hail",
+  "property_type": "unknown",
+  "court": "E.D. Tex.",
+  "dispute": [
+   "scope_dispute"
+  ],
+  "has_report": true,
+  "has_photos": true,
+  "has_estimate": false,
+  "has_judicial": false
+ }
+]

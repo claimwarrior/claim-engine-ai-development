@@ -1,0 +1,13 @@
+{
+ "loss_type": "commercial_bi",
+ "date_of_loss": "2025-05-05",
+ "property_type": "commercial",
+ "state": "TX",
+ "carrier_position": "Carrier disputes the business interruption period and restoration scope after a covered fire",
+ "damage_observations": "fire damage to the kitchen; 6-week closure claimed",
+ "estimate_disagreements": "carrier limits the period of restoration to 3 weeks",
+ "available_evidence": [
+  "contractor restoration schedule showing 6 weeks",
+  "monthly P&L for prior 12 months"
+ ]
+}

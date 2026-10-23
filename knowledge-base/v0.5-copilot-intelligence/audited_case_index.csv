@@ -1,0 +1,15 @@
+folder,priority,quality_score,carrier,report_firm,pe,photos_approx,graphics,exhibits,perils,denial_grounds,evidence_items,caption
+case01_Docket_71264110,A,85,Chubb Insurance,DeFacto Consulting,Fortune Pro,111,27,1,hail;hurricane;storm;structural;water;wind,cosmetic;deterioration;excluded;installation;long-term;maintenance;pre-existing;preexisting;wear,appraisal;engineer;estimate;exclude;moisture;repair;replace;reservation of rights;xactimate,
+case02_Docket_69536469,B,70,,Mistras Group,ACUREN INS,8,0,1,structural,long-term;maintenance,engineer;forensic;repair,
+case03_Docket_70754581,A,100,Selective Insurance,Wohlscheid,its Ex,67,4,4,fire;flood;hail;hurricane;storm;structural;tornado;water;wind,deterioration;excluded;wear;wear and tear,daubert;deposition;engineer;estimate;exclude;forensic;moisture;repair;replace,
+case04_Docket_67559436,A,85,,EFI Global,Nar Sripadanna,51,25,2,hail;storm;water;wind,deterioration;maintenance;pre-existing,engineer;estimate;forensic;repair;replace,
+case05_Docket_65405958,B,65,,CLAIM CONSULTING,undersigned authority,24,13,1,fire;water;wind,installation,affidavit;estimate;exclude;repair;replace;xactimate,
+case06_Docket_17100006,B,65,,,Date Ins,11,75,4,fire;hail;hurricane;storm;water;wind,excluded;installation,estimate;exclude;moisture;repair;replace;xactimate,
+case07_Docket_61586764,B,70,State Farm Insurance,ProNet Group,Ryan L. Logan,30,0,1,hail;storm;structural;tornado;water;wind,cosmetic;deterioration;installation;long-term;maintenance;wear;wear and tear,engineer;forensic;moisture;repair;replace,
+case08_Docket_69034752,A,85,,,Case Ty,19,0,1,hail;storm;water;wind,long term;no coverage,declaration;denial letter;engineer;estimate;exclude;repair;replace,
+case09_Docket_8482066,C,20,,,,9,0,1,,,,
+case10_Docket_74644002,C,20,,,,28,8,1,,,,
+case11_Docket_72385238,C,40,,,"ch
+o",7,0,1,,installation,,
+case12_Docket_73505368,C,45,Travelers Insurance,,TO AP,7,0,1,hail;wind,,affidavit;appraisal;estimate;repair;replace;xactimate,
+case13_Docket_73128959,C,28,,,District of,1,17,2,,,deposition;summary judgment,

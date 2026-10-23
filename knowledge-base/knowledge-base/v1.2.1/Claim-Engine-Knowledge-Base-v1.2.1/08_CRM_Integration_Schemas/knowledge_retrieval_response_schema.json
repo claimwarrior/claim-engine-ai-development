@@ -1,0 +1,22 @@
+{
+ "schema_version": "1.2",
+ "results": [
+  {
+   "intelligence_id": "str",
+   "issue_id": "str",
+   "parent_case": "str",
+   "why_matched": "str",
+   "source_documents": [
+    {
+     "file": "str",
+     "page": "int"
+    }
+   ],
+   "verification_status": "enum",
+   "applies_to_active_claim": "bool (developer/LLM decides)",
+   "relevance": "float",
+   "rank_score": "float",
+   "limitations": "str"
+  }
+ ]
+}

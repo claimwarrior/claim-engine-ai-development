@@ -1,0 +1,50 @@
+# --- Secrets / credentials (never commit) ---
+*token*
+*.token
+*secret*
+*credential*
+*.env
+.env*
+*.pem
+*.key
+*apikey*
+*password*
+courtlistener_token.txt
+
+# --- Large binaries / original source documents / datasets (kept out of git) ---
+*.zip
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bz2
+*.gz
+*.7z
+source_documents/
+**/source_documents/
+*.sqlite
+*.db
+# Large raw datasets are excluded at staging time (>2 MB CSVs, FEMA/CALFIRE/NFIRS dumps).
+# Small manifests, matrices, and source registries (<2 MB) ARE tracked.
+
+# --- Claude / session artifacts ---
+_claude-session-sync/
+*.jsonl.transcript
+.claude/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env/
+*.egg-info/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.obsidian/
+.idea/
+.vscode/

@@ -1,0 +1,11 @@
+{
+  "accepted_cases": 20,
+  "pct_with_substantive_evidence": 70.0,
+  "pct_with_documented_carrier_position": 35.0,
+  "pct_with_engineering_evidence": 15.0,
+  "pct_with_competing_technical_evidence": 0.0,
+  "pct_with_estimate_evidence": 50.0,
+  "pct_with_identifiable_outcome": 20.0,
+  "pct_propositions_with_pinpoint_source": 100.0,
+  "pct_intelligence_records_resolving_to_source": 100.0
+}

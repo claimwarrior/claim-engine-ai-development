@@ -1,0 +1,13 @@
+event_type,property_damage_investigation_pathway,evidence_hierarchy_note
+Hail,roofing component investigation (asphalt/tile/metal/low-slope); soft-metal collateral,weather occurrence != probable exposure != property-specific observation != verified causation
+Thunderstorm Wind,roof uplift + envelope; wind-driven-rain entry paths,weather occurrence != probable exposure != property-specific observation != verified causation
+Tornado,structural + envelope + debris impact; total-loss valuation,weather occurrence != probable exposure != property-specific observation != verified causation
+High Wind,roof-to-wall connections; siding/windows,weather occurrence != probable exposure != property-specific observation != verified causation
+Hurricane (Typhoon),wind vs flood allocation; envelope; BI,weather occurrence != probable exposure != property-specific observation != verified causation
+Flood,material moisture exposure; NFIP interplay,weather occurrence != probable exposure != property-specific observation != verified causation
+Flash Flood,surface water; foundation; contents,weather occurrence != probable exposure != property-specific observation != verified causation
+Lightning,electrical system / surge damage,weather occurrence != probable exposure != property-specific observation != verified causation
+Winter Storm,snow load; ice dam; freeze,weather occurrence != probable exposure != property-specific observation != verified causation
+Heavy Snow,snow-load structural,weather occurrence != probable exposure != property-specific observation != verified causation
+Cold/Wind Chill,freeze/burst plumbing,weather occurrence != probable exposure != property-specific observation != verified causation
+Ice Storm,ice dam; weight-of-ice,weather occurrence != probable exposure != property-specific observation != verified causation

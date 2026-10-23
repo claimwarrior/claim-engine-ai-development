@@ -1,0 +1,31 @@
+{"playbook_id": "PB-ROOF-HAIL-VS-DETERIORATION", "applicable_mechanisms": ["roof_wind_hail"], "linked_case_count": 10, "linked_cases": ["case01", "case03", "case04", "case07", "case108", "case109", "case147", "case15", "case157", "case198"]}
+{"playbook_id": "PB-ROOF-WIND-UPLIFT-VS-INSTALL", "applicable_mechanisms": ["roof_wind_hail"], "linked_case_count": 10, "linked_cases": ["case01", "case03", "case04", "case07", "case108", "case109", "case147", "case15", "case157", "case198"]}
+{"playbook_id": "PB-ROOF-FUNCTIONAL-VS-COSMETIC", "applicable_mechanisms": ["roof_wind_hail"], "linked_case_count": 10, "linked_cases": ["case01", "case03", "case04", "case07", "case108", "case109", "case147", "case15", "case157", "case198"]}
+{"playbook_id": "PB-ROOF-REPAIRABILITY", "applicable_mechanisms": ["roof_wind_hail"], "linked_case_count": 10, "linked_cases": ["case01", "case03", "case04", "case07", "case108", "case109", "case147", "case15", "case157", "case198"]}
+{"playbook_id": "PB-ROOF-MATCHING", "applicable_mechanisms": ["roof_wind_hail"], "linked_case_count": 10, "linked_cases": ["case01", "case03", "case04", "case07", "case108", "case109", "case147", "case15", "case157", "case198"]}
+{"playbook_id": "PB-ROOF-FULL-VS-LOCALIZED", "applicable_mechanisms": ["roof_wind_hail"], "linked_case_count": 10, "linked_cases": ["case01", "case03", "case04", "case07", "case108", "case109", "case147", "case15", "case157", "case198"]}
+{"playbook_id": "PB-WATER-SUDDEN-VS-SEEPAGE", "applicable_mechanisms": ["water_plumbing"], "linked_case_count": 10, "linked_cases": ["case01", "case04", "case122", "case157", "case161", "case170", "case200", "case26", "case271", "case306"]}
+{"playbook_id": "PB-WATER-HIDDEN-MOISTURE", "applicable_mechanisms": ["water_plumbing"], "linked_case_count": 10, "linked_cases": ["case01", "case04", "case122", "case157", "case161", "case170", "case200", "case26", "case271", "case306"]}
+{"playbook_id": "PB-WATER-MOLD-MICROBIAL", "applicable_mechanisms": ["water_plumbing"], "linked_case_count": 10, "linked_cases": ["case01", "case04", "case122", "case157", "case161", "case170", "case200", "case26", "case271", "case306"]}
+{"playbook_id": "PB-WATER-DRYING-MITIGATION", "applicable_mechanisms": ["water_plumbing"], "linked_case_count": 10, "linked_cases": ["case01", "case04", "case122", "case157", "case161", "case170", "case200", "case26", "case271", "case306"]}
+{"playbook_id": "PB-WATER-MIGRATION-CONCEALED", "applicable_mechanisms": ["water_plumbing"], "linked_case_count": 10, "linked_cases": ["case01", "case04", "case122", "case157", "case161", "case170", "case200", "case26", "case271", "case306"]}
+{"playbook_id": "PB-WATER-REPAIR-VS-REPLACE", "applicable_mechanisms": ["water_plumbing"], "linked_case_count": 10, "linked_cases": ["case01", "case04", "case122", "case157", "case161", "case170", "case200", "case26", "case271", "case306"]}
+{"playbook_id": "PB-FIRE-VISIBLE-VS-CONCEALED", "applicable_mechanisms": ["fire_smoke"], "linked_case_count": 7, "linked_cases": ["case128", "case265", "case31", "case349", "case363", "case375", "case467"]}
+{"playbook_id": "PB-FIRE-SMOKE-MIGRATION", "applicable_mechanisms": ["fire_smoke"], "linked_case_count": 7, "linked_cases": ["case128", "case265", "case31", "case349", "case363", "case375", "case467"]}
+{"playbook_id": "PB-FIRE-SOOT-RESIDUE", "applicable_mechanisms": ["fire_smoke"], "linked_case_count": 7, "linked_cases": ["case128", "case265", "case31", "case349", "case363", "case375", "case467"]}
+{"playbook_id": "PB-FIRE-HVAC-CONTAMINATION", "applicable_mechanisms": ["fire_smoke"], "linked_case_count": 7, "linked_cases": ["case128", "case265", "case31", "case349", "case363", "case375", "case467"]}
+{"playbook_id": "PB-FIRE-CLEANING-VS-REPLACEMENT", "applicable_mechanisms": ["fire_smoke"], "linked_case_count": 7, "linked_cases": ["case128", "case265", "case31", "case349", "case363", "case375", "case467"]}
+{"playbook_id": "PB-FIRE-ODOR", "applicable_mechanisms": ["fire_smoke"], "linked_case_count": 7, "linked_cases": ["case128", "case265", "case31", "case349", "case363", "case375", "case467"]}
+{"playbook_id": "PB-FIRE-STRUCTURAL", "applicable_mechanisms": ["fire_smoke"], "linked_case_count": 7, "linked_cases": ["case128", "case265", "case31", "case349", "case363", "case375", "case467"]}
+{"playbook_id": "PB-STRUCT-SETTLEMENT-VS-SUDDEN", "applicable_mechanisms": ["structural_foundation"], "linked_case_count": 4, "linked_cases": ["case200", "case313", "case461", "case467"]}
+{"playbook_id": "PB-STRUCT-FOUNDATION-CRACK", "applicable_mechanisms": ["structural_foundation"], "linked_case_count": 4, "linked_cases": ["case200", "case313", "case461", "case467"]}
+{"playbook_id": "PB-STRUCT-FRAMING-DEFORMATION", "applicable_mechanisms": ["structural_foundation"], "linked_case_count": 4, "linked_cases": ["case200", "case313", "case461", "case467"]}
+{"playbook_id": "PB-STRUCT-DIFFERENTIAL", "applicable_mechanisms": ["structural_foundation"], "linked_case_count": 4, "linked_cases": ["case200", "case313", "case461", "case467"]}
+{"playbook_id": "PB-STRUCT-SOIL-DRAINAGE", "applicable_mechanisms": ["structural_foundation"], "linked_case_count": 4, "linked_cases": ["case200", "case313", "case461", "case467"]}
+{"playbook_id": "PB-STRUCT-ENGINEERING-CAUSATION", "applicable_mechanisms": ["structural_foundation"], "linked_case_count": 4, "linked_cases": ["case200", "case313", "case461", "case467"]}
+{"playbook_id": "PB-COMM-BI-DOCUMENTATION", "applicable_mechanisms": ["commercial_bi"], "linked_case_count": 0, "linked_cases": []}
+{"playbook_id": "PB-COMM-PERIOD-RESTORATION", "applicable_mechanisms": ["commercial_bi"], "linked_case_count": 0, "linked_cases": []}
+{"playbook_id": "PB-COMM-EXTRA-EXPENSE", "applicable_mechanisms": ["commercial_bi"], "linked_case_count": 0, "linked_cases": []}
+{"playbook_id": "PB-COMM-INVENTORY", "applicable_mechanisms": ["commercial_bi"], "linked_case_count": 0, "linked_cases": []}
+{"playbook_id": "PB-COMM-EQUIPMENT", "applicable_mechanisms": ["commercial_bi"], "linked_case_count": 0, "linked_cases": []}
+{"playbook_id": "PB-COMM-REPAIR-SCOPE", "applicable_mechanisms": ["commercial_bi"], "linked_case_count": 0, "linked_cases": []}

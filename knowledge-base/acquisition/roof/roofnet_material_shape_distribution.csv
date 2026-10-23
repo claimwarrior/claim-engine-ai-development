@@ -1,0 +1,38 @@
+dimension,value,count,pct_of_total
+material_class,MetalSheetMaterials,23568,47.46
+material_class,Unknown,7347,14.79
+material_class,ClayTiles,6797,13.69
+material_class,AsphaltTiles,5709,11.50
+material_class,AmorphousConcrete,4112,8.28
+material_class,AmorphousAsphalt,936,1.88
+material_class,ConcreteTiles,621,1.25
+material_class,AmorphousMembrane,328,0.66
+material_class,StoneSlates,148,0.30
+material_class,AmorphousFabric,36,0.07
+material_class,Thatch,20,0.04
+material_class,GreenVegetative,17,0.03
+material_class,PolycarbonateSheetMaterials,12,0.02
+material_class,GlassSheetMaterials,10,0.02
+material_class,WoodTiles,1,0.00
+roofshape,(blank),44025,88.65
+roofshape,Flat,5370,10.81
+roofshape,gabled,153,0.31
+roofshape,hipped,62,0.12
+roofshape,flat,27,0.05
+roofshape,pitched,10,0.02
+roofshape,skillion,6,0.01
+roofshape,half-hipped,3,0.01
+roofshape,pyramidal,2,0.00
+roofshape,many,1,0.00
+roofshape,round,1,0.00
+roofshape,quadruple,1,0.00
+roofshape,gambrel,1,0.00
+continent,North America,33711,67.88
+continent,Asia,7382,14.86
+continent,Europe,3711,7.47
+continent,Africa,2561,5.16
+continent,Middle East,1140,2.30
+continent,South America,847,1.71
+continent,Oceania,310,0.62
+solar_panels,False,49033,98.73
+solar_panels,True,629,1.27

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1.2",
+ "proposition_fields": [
+  "proposition_id",
+  "parent_issue_id",
+  "parent_case",
+  "disputed_question",
+  "damage_mechanism",
+  "documented_finding",
+  "evidence_type",
+  "speaker",
+  "possible_relevance",
+  "limitations",
+  "missing_information",
+  "investigation_methods",
+  "documented_outcome",
+  "provenance",
+  "verification_status"
+ ],
+ "relationship_classifications": [
+  "SUPPORTS_CARRIER",
+  "CONTRADICTS_CARRIER",
+  "SUPPORTS_POLICYHOLDER",
+  "SUPPORTS_ALTERNATIVE_HYPOTHESIS",
+  "INCONCLUSIVE",
+  "UNRELATED",
+  "UNVERIFIABLE"
+ ],
+ "rules": [
+  "a classification is tied to a specific proposition + issue (never a whole document)",
+  "the carrier is not assumed wrong",
+  "populate only fields the source supports"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema_version": "1.1",
+ "sections": [
+  "1_claim_overview",
+  "2_disputed_issues",
+  "3_carrier_position",
+  "4_evidence_assessment",
+  "5_historical_intelligence",
+  "6_investigation_opportunities",
+  "7_strategy_assessment",
+  "8_action_plan",
+  "9_attorney_preparation",
+  "10_confidence_and_limitations"
+ ],
+ "labels": {
+  "[ACTIVE]": "facts from the active claim",
+  "[HISTORICAL KB]": "public CourtListener-derived knowledge with case id + source citation"
+ },
+ "recommendation_values": [
+  "CHALLENGE SUPPORTABLE",
+  "CARRIER POSITION POTENTIALLY SUPPORTED",
+  "INSUFFICIENT EVIDENCE"
+ ],
+ "rules": [
+  "historical facts never establish active-claim facts",
+  "no invented quotations/outcomes/deadlines",
+  "actual_LLM_invoked reported per run"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "module": "attorney_referral_preparation",
+ "output_schema": {
+  "attorney_package": {
+   "factual_disputes": [
+    "str"
+   ],
+   "evidence_for": [
+    "str"
+   ],
+   "evidence_against": [
+    "str"
+   ],
+   "expert_findings": [
+    "str"
+   ],
+   "unresolved_legal_questions_VERIFY": [
+    "str"
+   ],
+   "exhibit_checklist": [
+    "str"
+   ]
+  }
+ }
+}

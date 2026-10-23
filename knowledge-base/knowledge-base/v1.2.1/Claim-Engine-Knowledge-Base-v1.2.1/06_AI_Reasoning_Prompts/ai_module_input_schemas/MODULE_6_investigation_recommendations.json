@@ -1,0 +1,11 @@
+{
+ "module": "investigation_recommendations",
+ "input_fields": [
+  "issue",
+  "carrier_position",
+  "available_evidence"
+ ],
+ "retrieval_filters": [
+  "damage_mechanism"
+ ]
+}

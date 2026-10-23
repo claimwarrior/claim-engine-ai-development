@@ -1,0 +1,43 @@
+target_area,mechanism,existing_cases,existing_issues,existing_evidence_props,existing_carrier_position_props,existing_carrier_position_issues,existing_engineering_report_props,existing_estimate_props,existing_outcome_props,v13_target_cases,knowledge_gap_cases,evidence_density_per_case,acquisition_priority
+Roof / Wind / Hail,roof_wind_hail,116,175,300,48,80,20,28,0,300,184,0.8,HIGH
+Water / Plumbing,water_plumbing,62,100,130,41,51,8,7,1,300,238,0.9,HIGH
+Fire / Smoke,fire_smoke,56,68,98,10,18,3,17,0,200,144,0.5,HIGH
+Structural / Foundation,structural_foundation,26,40,67,14,22,8,7,1,100,74,1.1,LOWER
+Commercial / BI,commercial_bi,1,4,0,0,0,0,0,0,100,99,0.0,HIGH
+Other property,other_losses,19,36,0,0,6,0,0,0,0,0,0.0,FLEXIBLE (no fixed target)
+
+# --- v1.3 ACQUISITION UPDATE (new accepted cases) ---
+mechanism,v13_target,new_accepted_cases,new_evidence_props,new_carrier_props,new_engineer_props,new_estimate_props,remaining_gap
+roof_wind_hail,300,4,5,1,0,1,296
+water_plumbing,300,5,5,1,0,0,295
+fire_smoke,200,2,3,0,0,0,198
+structural_foundation,100,4,24,0,1,5,96
+commercial_bi,100,3,2,0,0,0,97
+other_losses,0,2,0,0,0,0,0
+
+# --- v1.3 ACQUISITION UPDATE (new accepted cases) ---
+mechanism,v13_target,new_accepted_cases,new_evidence_props,new_carrier_props,new_engineer_props,new_estimate_props,remaining_gap
+roof_wind_hail,300,4,5,1,0,1,296
+water_plumbing,300,5,5,1,0,0,295
+fire_smoke,200,2,3,0,0,0,198
+structural_foundation,100,4,24,0,1,5,96
+commercial_bi,100,3,2,0,0,0,97
+other_losses,0,2,0,0,0,0,0
+
+# --- v1.3 ACQUISITION UPDATE (new accepted cases) ---
+mechanism,v13_target,new_accepted_cases,new_evidence_props,new_carrier_props,new_engineer_props,new_estimate_props,remaining_gap
+roof_wind_hail,300,4,5,1,0,1,296
+water_plumbing,300,5,5,1,0,0,295
+fire_smoke,200,2,3,0,0,0,198
+structural_foundation,100,4,24,0,1,5,96
+commercial_bi,100,3,2,0,0,0,97
+other_losses,0,2,0,0,0,0,0
+
+# --- v1.3 ACQUISITION UPDATE (new accepted cases) ---
+mechanism,v13_target,new_accepted_cases,new_evidence_props,new_carrier_props,new_engineer_props,new_estimate_props,remaining_gap
+roof_wind_hail,300,4,6,2,0,1,296
+water_plumbing,300,5,5,1,0,0,295
+fire_smoke,200,2,10,0,0,2,198
+structural_foundation,100,4,37,0,1,7,96
+commercial_bi,100,3,2,0,0,0,97
+other_losses,0,2,0,0,0,0,0

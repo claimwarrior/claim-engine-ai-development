@@ -1,0 +1,234 @@
+{
+ "meta": {
+  "reasoning_mode": "deterministic_fallback (structured synthesis; no LLM)",
+  "llm_invoked": false,
+  "llm_provider": "deterministic_fallback",
+  "retrieval_methods": {
+   "keyword": true,
+   "tfidf_semantic": true,
+   "structured_metadata_filter": true,
+   "evidence_quality_ranking": true,
+   "issue_metadata_match": true,
+   "jurisdiction_filter": true,
+   "embeddings_semantic": false
+  }
+ },
+ "1_claim_overview": {
+  "[ACTIVE]_documented_facts": {
+   "loss_type": "structural_foundation",
+   "date_of_loss": "2025-03-10",
+   "property_type": "residential",
+   "state": "CO",
+   "carrier_position": "Carrier denies foundation/framing damage based on pre-existing long-term settlement",
+   "damage_observations": "stair-step cracks in masonry; interior drywall cracking"
+  },
+  "missing_information": [
+   "policy_language",
+   "engineering_findings",
+   "estimate_disagreements"
+  ]
+ },
+ "2_disputed_issues": [
+  {
+   "issue": "structural foundation dispute",
+   "mechanism": "structural_foundation",
+   "component": "foundation/slab"
+  }
+ ],
+ "3_carrier_position": [
+  {
+   "issue": "structural foundation dispute",
+   "[ACTIVE]_carrier_position": "Carrier denies foundation/framing damage based on pre-existing long-term settlement",
+   "documented_in_active_file": true,
+   "is_adverse": true
+  }
+ ],
+ "4_evidence_assessment": [
+  {
+   "issue": "structural foundation dispute",
+   "evidence_supporting_carrier": [
+    "Carrier denies foundation/framing damage based on pre-existing long-term settlement",
+    "see competing hypotheses for which evidence would support the carrier"
+   ],
+   "evidence_contradicting_carrier": [
+    "NONE PROVIDED in the active file - obtain loss-appropriate testing (see investigation)"
+   ],
+   "competing_hypotheses": [
+    {
+     "explanation": "Sudden covered movement (e.g., plumbing-leak-induced)",
+     "supporting_evidence": [
+      "recent leak + correlated movement"
+     ],
+     "contradictory_evidence": [
+      "long-term differential settlement"
+     ],
+     "missing_evidence": [
+      "plumbing test",
+      "elevation survey"
+     ],
+     "verification_methods": [
+      "relative-elevation survey; geotech"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Pre-existing / long-term settlement (often excluded)",
+     "supporting_evidence": [
+      "historic cracking, prior movement"
+     ],
+     "contradictory_evidence": [
+      "recent event correlation"
+     ],
+     "missing_evidence": [
+      "pre-loss elevation survey",
+      "prior records"
+     ],
+     "verification_methods": [
+      "geotechnical soil analysis"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Expansive/consolidating soil (earth-movement exclusion)",
+     "supporting_evidence": [
+      "soil type, seasonal movement"
+     ],
+     "contradictory_evidence": [
+      "covered-peril trigger"
+     ],
+     "missing_evidence": [
+      "soils report"
+     ],
+     "verification_methods": [
+      "geotechnical investigation"
+     ],
+     "uncertainty": "high",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Original construction/design defect",
+     "supporting_evidence": [
+      "under-designed footing/compaction"
+     ],
+     "contradictory_evidence": [
+      "adequate original design"
+     ],
+     "missing_evidence": [
+      "construction/permit records"
+     ],
+     "verification_methods": [
+      "structural engineering review"
+     ],
+     "uncertainty": "high",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    },
+    {
+     "explanation": "Drainage/grading / maintenance",
+     "supporting_evidence": [
+      "poor drainage, grading toward structure"
+     ],
+     "contradictory_evidence": [
+      "adequate drainage"
+     ],
+     "missing_evidence": [
+      "site drainage assessment"
+     ],
+     "verification_methods": [
+      "grading/drainage inspection"
+     ],
+     "uncertainty": "medium",
+     "knowledge_category": "general_technical_guidance (requires expert review; not proven by a historical case)"
+    }
+   ]
+  }
+ ],
+ "5_historical_intelligence": [
+  {
+   "issue": "structural foundation dispute",
+   "[HISTORICAL KB]_retrieved_cases": [],
+   "applicable_playbooks": [
+    "PB-STRUCT-SETTLEMENT-VS-SUDDEN",
+    "PB-STRUCT-FOUNDATION-CRACK",
+    "PB-STRUCT-FRAMING-DEFORMATION"
+   ]
+  }
+ ],
+ "6_investigation_opportunities": [
+  {
+   "issue": "structural foundation dispute",
+   "recommended": [
+    "plumbing test",
+    "elevation survey",
+    "pre-loss elevation survey",
+    "prior records",
+    "soils report",
+    "construction/permit records",
+    "geotechnical investigation",
+    "geotechnical soil analysis",
+    "grading/drainage inspection",
+    "relative-elevation survey; geotech",
+    "structural engineering review"
+   ]
+  }
+ ],
+ "7_strategy_assessment": [
+  {
+   "issue": "structural foundation dispute",
+   "recommendation": "CARRIER POSITION POTENTIALLY SUPPORTED",
+   "factual_triggers": [
+    "documented adverse carrier finding: \"Carrier denies foundation/framing damage based on pre-existing long-term settlement\""
+   ],
+   "rationale": "The carrier's adverse finding stands on this record and no contradicting evidence has been identified. A challenge is NOT yet supportable; obtain the missing evidence above first (the carrier position may be correct).",
+   "gates": {
+    "1_carrier_position_identified": true,
+    "2_relevant_technical_issue": true,
+    "3_specific_contradicting_evidence": false,
+    "4_explains_contradiction": false,
+    "5_missing_or_conflicting_identified": true,
+    "6_source_supported_rationale": true
+   }
+  }
+ ],
+ "8_action_plan": [
+  {
+   "issue": "structural foundation dispute",
+   "priority": "medium (obtain contradicting evidence before disputing)",
+   "next_step": [
+    "plumbing test",
+    "elevation survey",
+    "pre-loss elevation survey"
+   ],
+   "depends_on": "obtaining the active carrier position + loss-appropriate testing",
+   "no_deadlines_invented": true
+  }
+ ],
+ "9_attorney_preparation": {
+  "legal_questions_to_verify": [
+   "Concurrent-causation / anti-concurrent-cause rule (state-specific)",
+   "Governing CO law on structural foundation (VERIFY)"
+  ],
+  "attorney_evidence_checklist": [
+   "policy + endorsements index [ACTIVE]",
+   "denial letter [ACTIVE]",
+   "carrier/engineer report [ACTIVE]",
+   "independent report + estimate [ACTIVE]",
+   "captioned photo set [ACTIVE]",
+   "claim chronology [ACTIVE]",
+   "relevant historical case citations [HISTORICAL KB, cited above]",
+   "state-law research memo (VERIFY)"
+  ],
+  "note": "No legal conclusions are offered; items marked VERIFY require attorney research in the governing state."
+ },
+ "10_confidence_and_limitations": {
+  "reasoning_engine": "deterministic_fallback (structured synthesis; no LLM)",
+  "actual_LLM_invoked": false,
+  "limitations": [
+   "Historical knowledge is public CourtListener-derived and de-identified; it NEVER establishes facts about THIS active claim.",
+   "Where the active carrier position is not provided, no challenge is asserted (INSUFFICIENT EVIDENCE).",
+   "No capability is human-expert-validated; attorney/engineer review required before action.",
+   "Deterministic fallback used (no LLM credentials): structured synthesis over retrieved evidence, NOT semantic LLM reasoning."
+  ]
+ }
+}

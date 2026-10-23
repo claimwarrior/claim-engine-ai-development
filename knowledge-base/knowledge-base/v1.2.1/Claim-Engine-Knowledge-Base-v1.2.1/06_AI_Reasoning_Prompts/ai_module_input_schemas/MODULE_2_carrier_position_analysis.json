@@ -1,0 +1,10 @@
+{
+ "module": "carrier_position_analysis",
+ "input_fields": [
+  "carrier_denial_or_report_text",
+  "policy_excerpts"
+ ],
+ "retrieval_filters": [
+  "loss_type"
+ ]
+}

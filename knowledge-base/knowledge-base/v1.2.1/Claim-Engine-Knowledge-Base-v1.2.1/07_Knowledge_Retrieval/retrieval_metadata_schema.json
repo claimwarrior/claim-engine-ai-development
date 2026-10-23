@@ -1,0 +1,38 @@
+{
+ "schema_version": "1.2",
+ "record_metadata": {
+  "intelligence_id": "str",
+  "record_type": "enum",
+  "source_case_ids": [
+   "str"
+  ],
+  "jurisdiction": {
+   "state": "str"
+  },
+  "damage_mechanism": "enum",
+  "disputed_building_component": "str",
+  "denial_ground_signals": [
+   "str"
+  ],
+  "property_type": "enum",
+  "has_genuine_carrier_conclusion": "bool",
+  "verification_status": "enum",
+  "evidence_quality_score": "int",
+  "source_documents": [
+   {
+    "file": "str",
+    "page": "int"
+   }
+  ]
+ },
+ "match_explanation_fields": [
+  "matched_filters",
+  "tfidf_relevance",
+  "rank_score",
+  "why_matched"
+ ],
+ "provenance_fields": [
+  "verification_status",
+  "provenance (SOURCE_EXTRACTED|AI_DERIVED|general_technical_guidance)"
+ ]
+}

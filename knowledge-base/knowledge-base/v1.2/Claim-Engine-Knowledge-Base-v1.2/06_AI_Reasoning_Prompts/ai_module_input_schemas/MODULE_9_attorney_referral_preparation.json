@@ -1,0 +1,12 @@
+{
+ "module": "attorney_referral_preparation",
+ "input_fields": [
+  "issues",
+  "evidence_assessments",
+  "jurisdiction"
+ ],
+ "retrieval_filters": [
+  "state",
+  "legal_issue"
+ ]
+}

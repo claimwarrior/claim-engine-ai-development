@@ -1,0 +1,12 @@
+{
+ "loss_type": "fire_smoke",
+ "date_of_loss": "2025-06-20",
+ "property_type": "residential",
+ "state": "CA",
+ "carrier_position": "Carrier pays visible fire damage but disputes smoke contamination in adjacent rooms as cosmetic cleanable residue",
+ "damage_observations": "soot in adjacent rooms and HVAC returns; persistent odor",
+ "inspection_findings": "soot continuity to the fire origin not yet mapped",
+ "available_evidence": [
+  "insured IH report: chloride-bearing residue in adjacent rooms"
+ ]
+}

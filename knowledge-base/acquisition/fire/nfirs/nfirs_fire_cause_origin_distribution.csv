@@ -1,0 +1,60 @@
+field,value_decoded,count
+AREA_ORIG,Undetermined,124419
+AREA_ORIG,"Outside area, other",70499
+AREA_ORIG,"Engine area, running gear, wheel area",66487
+AREA_ORIG,"Open area - outside; included are farmland, field",46326
+AREA_ORIG,"Cooking area, kitchen",42723
+AREA_ORIG,"Highway, parking lot, street: on or near",20517
+AREA_ORIG,Other,20236
+AREA_ORIG,"Wildland, woods",17213
+AREA_ORIG,"Vehicle area, other",15202
+AREA_ORIG,Bedroom - < 5 persons; included are jail or prison,12070
+AREA_ORIG,"Vehicle storage area; garage, carport",11390
+AREA_ORIG,Operator/passenger area of transportation equip.,8892
+AREA_ORIG,"Common room, den, family room, living room, lounge",8813
+AREA_ORIG,"Chute/container - trash, rubbish, waste",8094
+AREA_ORIG,Wall surface: exterior,7485
+HEAT_SOURC,Undetermined,296055
+HEAT_SOURC,"Heat from powered equipment, other",35265
+HEAT_SOURC,Arcing,34580
+HEAT_SOURC,Heat source: other,31665
+HEAT_SOURC,"Radiated, conducted heat from operating equipment",28394
+HEAT_SOURC,Hot ember or ash,22996
+HEAT_SOURC,"Hot or smoldering object, other",21029
+HEAT_SOURC,"Spark, ember or flame from operating equipment",16147
+HEAT_SOURC,Cigarette lighter,11981
+HEAT_SOURC,Heat from other open flame or smoking materials,11696
+HEAT_SOURC,Cigarette,9333
+HEAT_SOURC,"Heat from direct flame, convection currents",7668
+HEAT_SOURC,"Heat, spark from friction",6748
+HEAT_SOURC,Flame/torch used for lighting,6232
+HEAT_SOURC,Match,5650
+FIRST_IGN,Undetermined,293027
+FIRST_IGN,"Light vegetation - not crop, including grass",56357
+FIRST_IGN,"Electrical wire, cable insulation",24241
+FIRST_IGN,"Rubbish, trash, or waste",23945
+FIRST_IGN,"Item First Ignited, Other",21398
+FIRST_IGN,"Cooking materials, including edible materials",19159
+FIRST_IGN,"Organic materials, other",15269
+FIRST_IGN,"Heavy vegetation - not crop, including trees",11963
+FIRST_IGN,Flammable liquid/gas - in/from engine or burner,10373
+FIRST_IGN,Multiple items first ignited,9687
+FIRST_IGN,Exterior wall covering or finish,6538
+FIRST_IGN,"Structural component or finish, other",6527
+FIRST_IGN,Appliance housing or casing,5937
+FIRST_IGN,Structural member or framing,5661
+FIRST_IGN,"Chips, including wood chips",4637
+CAUSE_IGN,Unintentional,259451
+CAUSE_IGN,Cause undetermined after investigation,120506
+CAUSE_IGN,Intentional,68666
+CAUSE_IGN,Cause under investigation,59016
+CAUSE_IGN,Failure of equipment or heat source,58706
+CAUSE_IGN,Act of nature,12865
+CAUSE_IGN,"Cause, other",7503
+CAUSE_IGN,CAUSE OF IGNITION,1
+FIRE_SPRD,FIRE SPREAD,419274
+FIRE_SPRD,Confined to building of origin,54569
+FIRE_SPRD,Confined to room of origin,53955
+FIRE_SPRD,Confined to object of origin,30430
+FIRE_SPRD,Confined to floor of origin,14362
+FIRE_SPRD,Beyond building of origin,14124
