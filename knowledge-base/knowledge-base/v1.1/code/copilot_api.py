@@ -14,10 +14,12 @@ def analyze_claim_op(req): return _iso({'operation':'analyze_claim','result':ana
 def analyze_issue_op(req):
     claim=req.get('active_claim',{}); issues=CIA.identify_issues(claim)
     target=req.get('issue_mechanism')
-    sel=[i for i in issues if i['damage_mechanism']==target] or issues[:1]
-    full=analyze_claim(claim)
-    picked=[s for s in full['7_strategy_assessment'] if target is None or True]
-    return _iso({'operation':'analyze_issue','issues':sel,'strategy':full['7_strategy_assessment'],'competing_hypotheses':CH.hypotheses(target or (sel[0]['damage_mechanism'] if sel else 'roof_wind_hail'))})
+    if not target:
+        return _iso({'operation':'analyze_issue','error':'issue_mechanism is required'})
+    sel=[i for i in issues if i['damage_mechanism']==target]
+    full=analyze_claim(claim, issue_mechanism=target)
+    return _iso({'operation':'analyze_issue','issues':sel,'strategy':full['7_strategy_assessment'],
+                 'competing_hypotheses':CH.hypotheses(target) if sel else []})
 def retrieve_cases_op(req):
     return _iso({'operation':'retrieve_relevant_cases','results':HR.search(req.get('query',''),mechanism=req.get('mechanism'),component=req.get('component'),denial_reason=req.get('denial_reason'),state=req.get('state'),require_documented_carrier=req.get('require_documented_carrier',False),top=req.get('top',5))})
 def retrieve_playbooks_op(req):

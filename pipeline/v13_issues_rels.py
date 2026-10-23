@@ -4,7 +4,7 @@ propositions. Issues: one per (case, mechanism) with a documented carrier/engine
 policyholder allegation; captures carrier vs independent engineer separately, estimate disagreement,
 documented outcome, and the supporting proposition ids. Relationships: meaning-based (not party-based)
 stance comparison within a case+mechanism. All AI_DERIVED where inferred; source-extracted where quoted."""
-import os, sys, json, collections, itertools, re
+import os, sys, json, collections, itertools, re, hashlib
 BASE=sys.argv[1]
 props=[json.loads(l) for l in open(os.path.join(BASE,'intel','evidence_propositions_v13.jsonl'),encoding='utf-8')]
 DQ={'roof_wind_hail':'Whether the roof/wind/hail damage was caused by a covered event or by deterioration/installation.',
@@ -30,7 +30,7 @@ for case,cps in by_case.items():
         ueng=[p for p in mps if p['statement_type']=='ENGINEER_OPINION_UNSPECIFIED']
         alleg=[p for p in mps if p['statement_type']=='POLICYHOLDER_ALLEGATION']
         if not (carrier or ceng or ieng or ueng or alleg): continue
-        seq+=1; iid='CE-ISSUE3-%04d'%seq
+        seq+=1; iid='CE-ISSUE3-'+hashlib.sha256((case+':'+m).encode()).hexdigest()[:24]
         cp=(carrier+ceng)[0] if (carrier or ceng) else None
         est=[p for p in cps if p['statement_type']=='ESTIMATE_FINDING']
         outc=next((p for p in cps if p['statement_type']=='DOCUMENTED_OUTCOME'),None)
@@ -50,7 +50,7 @@ for case,cps in by_case.items():
           'documented_outcome':(outc['factual_or_technical_statement'] if outc else None),
           'supporting_evidence_proposition_ids':supp,
           'confidence':('SOURCE_ESTABLISHED' if (carrier or ceng or ieng) else 'ALLEGATION_ONLY'),
-          'verification_status':'SOURCE_EXTRACTED','origin':'v1.3_expansion'})
+          'verification_status':'PROVISIONAL_AI_DERIVED','origin':'v1.3_expansion'})
 with open(os.path.join(BASE,'intel','claim_issues_v13.jsonl'),'w',encoding='utf-8') as f:
     for i in issues: f.write(json.dumps(i,ensure_ascii=False)+'\n')
 # ISSUE_TO_SOURCE_MAPPING: each issue -> the documents+pages of its supporting propositions
@@ -76,20 +76,20 @@ def stance(p):
 by_cm=collections.defaultdict(list)
 for p in props:
     if p.get('relevant_damage_mechanism'): by_cm[(p['case_id'],p['relevant_damage_mechanism'])].append(p)
-rels=[]; rid=0; order={'CONTRADICTS':0,'QUALIFIES':1,'ALTERNATIVE_EXPLANATION':2,'CORROBORATES':3,'SUPPORTS':4,'INCONCLUSIVE':5}
+rels=[]; rid=0; order={'POTENTIAL_CONTRADICTION':0,'QUALIFIES':1,'ALTERNATIVE_EXPLANATION':2,'CORROBORATES':3,'SUPPORTS':4,'INCONCLUSIVE':5}
 for (case,mech),ps in by_cm.items():
     if len(ps)<2: continue
     local=[]
     for a,b in itertools.combinations(ps,2):
         sa,sb=stance(a),stance(b); ta,tb=a['statement_type'],b['statement_type']
         if 'POLICY' in (sa,sb) and sa!=sb: rt,bs='QUALIFIES','Policy wording bounds the other statement.'
-        elif sa in('CARRIER','PH') and sb in('CARRIER','PH') and sa!=sb: rt,bs='CONTRADICTS','Opposing stances on cause/coverage (compared by finding, not party).'
+        elif sa in('CARRIER','PH') and sb in('CARRIER','PH') and sa!=sb: rt,bs='POTENTIAL_CONTRADICTION','Opposing keyword stances (not a verified technical contradiction) on cause/coverage (compared by finding, not party).'
         elif sa==sb and sa in('CARRIER','PH'):
             rt,bs=('CORROBORATES','Same-direction findings of the same type.') if ta==tb and ta in ENG|{'INSPECTION_OBSERVATION'} else ('SUPPORTS','Findings lean the same way.')
         elif {ta,tb}&ENG and len({ta,tb}&ENG)>=1 and ('CARRIER_ENGINEER_OPINION' in (ta,tb) and ('INDEPENDENT_ENGINEER_OPINION' in (ta,tb))):
             rt,bs='ALTERNATIVE_EXPLANATION','Opposing-retained engineers; compare actual findings, not retention.'
         else: rt,bs='INCONCLUSIVE','Same mechanism, stance indeterminate from extracted text.'
-        rid+=1; local.append({'relationship_id':'CE-REL3-%05d'%rid,'case_id':case,'damage_mechanism':mech,'source_proposition':a['proposition_id'],'proposition_a_type':ta,'target_proposition':b['proposition_id'],'proposition_b_type':tb,'relationship_type':rt,'specific_reason':bs,'relationship_basis':'analytically_inferred','provisional':True,'derivation':'AI_DERIVED stance comparison of the read passages; PROVISIONAL until verified against the source material','verification_status':'PROVISIONAL_AI_DERIVED'})
+        rid+=1; local.append({'relationship_id':'CE-REL3-'+hashlib.sha256((a['proposition_id']+':'+b['proposition_id']).encode()).hexdigest()[:24],'case_id':case,'damage_mechanism':mech,'source_proposition':a['proposition_id'],'proposition_a_type':ta,'target_proposition':b['proposition_id'],'proposition_b_type':tb,'relationship_type':rt,'specific_reason':bs,'relationship_basis':'analytically_inferred','provisional':True,'derivation':'AI_DERIVED stance comparison of the read passages; PROVISIONAL until verified against the source material','verification_status':'PROVISIONAL_AI_DERIVED'})
     local.sort(key=lambda r:order.get(r['relationship_type'],9)); rels.extend(local[:30])
 open(os.path.join(BASE,'intel','evidence_relationships_v13.jsonl'),'w',encoding='utf-8').write('\n'.join(json.dumps(r,ensure_ascii=False) for r in rels))
 bt=collections.Counter(r['relationship_type'] for r in rels)

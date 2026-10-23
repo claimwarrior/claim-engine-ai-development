@@ -15,9 +15,11 @@ PB_BY_MECH={}
 for p in PLAYBOOKS:
     for m in (p.get('applicable_mechanisms') or [p.get('loss_category')]):
         PB_BY_MECH.setdefault(m,[]).append(p.get('playbook_id') or p.get('record_id'))
-def analyze_claim(claim):
+def analyze_claim(claim, issue_mechanism=None):
     adapter=get_adapter()
     issues=CIA.identify_issues(claim)
+    if issue_mechanism is not None:
+        issues=[i for i in issues if i['damage_mechanism']==issue_mechanism]
     per_issue=[]
     for iss in issues:
         mech=iss['damage_mechanism']
@@ -32,11 +34,15 @@ def analyze_claim(claim):
         inv=sorted({m for h in hyps for m in h['verification_methods']})
         gate=EG.evaluate(iss['carrier_position_documented'], iss['carrier_active_position'], bool(mech),
                          contradicting_evidence=contradicting, missing_evidence=[m for h in hyps for m in h['missing_evidence']][:6],
-                         active_claim_evidence=active_contra)
+                         active_claim_evidence=active_contra, issue_mechanism=mech,
+                         carrier_source=claim.get('carrier_source'),
+                         conflict_review=(claim.get('evidence_reviews') or {}).get(mech),
+                         source_rationale=(claim.get('source_rationales') or {}).get(mech),
+                         supporting_evidence=claim.get('supporting_evidence'))
         legalq=['Governing %s law on %s (VERIFY)'%(claim.get('state') or '?', mech.replace('_',' ')),'Concurrent-causation / anti-concurrent-cause rule (state-specific)']
         per_issue.append({'issue':iss,'retrieved':retr,'hypotheses':hyps,'investigation':inv,'gate':gate,
-          'supporting_carrier':([iss['carrier_active_position']] if iss['carrier_position_is_adverse'] else ['carrier position as stated'])+['see competing hypotheses for which evidence would support the carrier'],
-          'contradicting_carrier':(contradicting or ['NONE PROVIDED in the active file - obtain loss-appropriate testing (see investigation)']),
+          'supporting_carrier':gate['accepted_support'] or ['NONE VERIFIED; a carrier assertion alone is not independent supporting evidence'],
+          'contradicting_carrier':(gate['accepted_contradictions'] or ['NONE VERIFIED for this issue - obtain loss-appropriate cited evidence (see investigation)']),
           'legal_questions':legalq})
     meta={'reasoning_mode':('LLM-assisted (%s)'%adapter.provider if adapter.available else 'deterministic_fallback (structured synthesis; no LLM)'),
           'llm_invoked':False,'llm_provider':adapter.provider,'retrieval_methods':HR.retrieval_methods()}

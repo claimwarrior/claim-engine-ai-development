@@ -1,0 +1,16 @@
+{
+  "status": "PENDING_REVIEW",
+  "base_ami_id": null,
+  "base_ami_owner": "099720109477",
+  "architecture": "x86_64",
+  "os": "Ubuntu 24.04 LTS",
+  "python3_package_version": null,
+  "poppler_utils_package_version": null,
+  "tesseract_ocr_package_version": null,
+  "awscli_version": "2.38.5",
+  "awscli_archive_sha256": null,
+  "ssm_agent_version": null,
+  "ssm_package_sha256": null,
+  "release_git_commit": null,
+  "release_archive_sha256": null
+}

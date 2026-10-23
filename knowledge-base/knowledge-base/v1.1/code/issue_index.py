@@ -4,8 +4,12 @@ retrieval can match on the actual disputed issue, not the whole case. Reused by 
 import os, re, json, math, collections
 TOK=re.compile(r'[a-z0-9]+')
 class IssueIndex:
-    def __init__(self, issues_path):
-        self.issues=[json.loads(l) for l in open(issues_path,encoding='utf-8')]
+    def __init__(self, issues_path, extra=None):
+        with open(issues_path,encoding='utf-8') as f:
+            self.issues=[json.loads(l) for l in f if l.strip()]
+        self.issues += list(extra or [])
+        if len({i['issue_id'] for i in self.issues}) != len(self.issues):
+            raise ValueError('duplicate issue IDs in retrieval index')
         self.docs=[self._text(i) for i in self.issues]
         self.toks=[TOK.findall(d) for d in self.docs]; self.N=len(self.docs) or 1
         df=collections.Counter()

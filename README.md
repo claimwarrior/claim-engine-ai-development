@@ -45,3 +45,11 @@ retrieval prototype optionally uses numpy.
 - The intelligence files in this repo were PII-sanitized (emails, phones, addresses, ID numbers redacted).
 - Original filings are third-party public records that may contain copyrighted exhibits and PII — they are
   **not** redistributed here; de-identify and clear with counsel before any external use.
+
+## Unattended worker (review branch)
+
+The scheduled worker is prepared in [deployment/README.md](deployment/README.md).
+All schedules and acquisition remain disabled. The legacy `bulk_resolve.py` entrypoint now
+refuses acquisition; its former token-file arguments are retired. New scheduled execution
+requires the reviewed configuration, explicit enablement, and initialized/restored durable state.
+Run offline regression tests with `python -m unittest discover -s tests -v`.
