@@ -81,13 +81,23 @@ def publish(state, root):
     atomic_json(root/'CURRENT.json', {'generation':generation.name})
 
 
-def run(config, root, candidates, *, enabled=False):
+def run(config, root, candidates, *, enabled=False, supervised_pilot_seconds=None):
     if not enabled or config.get('acquisition_enabled') is not True:
         raise ValueError('acquisition disabled: both reviewed config and explicit flag required')
     if not config.get('source_retention') or not config.get('notification_ready'):
         raise ValueError('notification and source-retention decisions pending')
     root=Path(root); root.mkdir(parents=True, exist_ok=True)
-    run_day, stop, admit = window(datetime.now(timezone.utc))
+    now = datetime.now(timezone.utc)
+    if supervised_pilot_seconds is None:
+        run_day, stop, admit = window(now)
+    else:
+        if config.get('supervised_pilot_approved') is not True:
+            raise ValueError('supervised pilot approval required')
+        if type(supervised_pilot_seconds) is not int or not 240 <= supervised_pilot_seconds <= 1800:
+            raise ValueError('supervised pilot must be bounded to 240..1800 seconds')
+        run_day = 'pilot-' + now.strftime('%Y%m%dT%H%M%SZ')
+        stop = now.timestamp() + supervised_pilot_seconds
+        admit = stop - 180
     deadline=min(stop, time.time()+8*3600)
     if not (root/'state.sqlite').exists():
         raise ValueError('state missing: explicitly initialize or restore verified checkpoint before starting')
@@ -253,8 +263,10 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--config',required=True); ap.add_argument('--data',required=True)
     ap.add_argument('--candidates',required=True); ap.add_argument('--allow-acquisition',action='store_true')
+    ap.add_argument('--supervised-pilot-seconds',type=int)
     args=ap.parse_args()
-    run(json.loads(Path(args.config).read_text()),args.data,args.candidates,enabled=args.allow_acquisition)
+    run(json.loads(Path(args.config).read_text()),args.data,args.candidates,enabled=args.allow_acquisition,
+        supervised_pilot_seconds=args.supervised_pilot_seconds)
 
 
 if __name__=='__main__':
