@@ -1,5 +1,9 @@
 # Unattended worker — review package, NOT deployed
 
+For the deployed supervised-pilot state, see [live pilot status](../docs/LIVE_PILOT_STATUS.md).
+The defaults and review package described below remain disabled; the live pilot
+uses separately recorded exact parameters and has not performed acquisition.
+
 Baseline: migration `master`, commit `5060ca7f6de1630dafdedd7645350e74112a2ce1`.
 Purpose: laptop-independent nightly acquisition and extraction in `us-east-2`.
 No CodeCommit migration, CodePipeline, merge, AWS provisioning, schedule activation, or acquisition is part of this change.

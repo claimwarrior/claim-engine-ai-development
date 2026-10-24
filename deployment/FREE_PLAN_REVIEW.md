@@ -1,5 +1,10 @@
 # AWS Free plan review — 2026-10-22 (client date)
 
+Current status update (October 23, 2026 client date): the owner verified PAID/ACTIVE
+and $100 credits in CloudShell. Terminal STS confirmed the same account. No plan
+upgrade was performed by this deployment. See [live pilot status](../docs/LIVE_PILOT_STATUS.md).
+The Free-plan analysis below is historical.
+
 The user's stated account status is Free plan, $100 credits and no payment card. STS identity was verified earlier in this session, but STS does not reveal billing plan, credit balance or product entitlements. A read-only `freetier get-account-plan-state --profile claim-engine` attempt failed through the configured proxy; no upgrade or paid-only activation was attempted. Therefore the exact account's availability is **not certified**.
 
 AWS's current FAQ explicitly says most new signups do not require a payment method, with exceptions for identity verification. Older cached FAQ/support pages still say cards are required. Use the current October 2026 signup guidance and the account's own plan state, not those older assumptions.
