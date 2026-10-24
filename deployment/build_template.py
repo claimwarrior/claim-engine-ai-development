@@ -41,6 +41,7 @@ def template():
         allow(['secretsmanager:GetSecretValue'],ref('CourtListenerArn')),
         allow(['s3:ListBucket','s3:ListBucketVersions'],get('Artifacts','Arn')),
         allow(['s3:GetObject'],sub('${Artifacts.Arn}/*')),
+        allow(['s3:GetObjectVersion'],sub('${Artifacts.Arn}/checkpoints/*')),
         allow(['s3:PutObject'],[sub('${Artifacts.Arn}/checkpoints/*'),sub('${Artifacts.Arn}/reports/*'),sub('${Artifacts.Arn}/control/heartbeat.json')]),
         allow(['s3:GetObject'],sub('arn:${AWS::Partition}:s3:::${ReleaseBucket}/${ReleaseKey}')),
         allow(['ssm:UpdateInstanceInformation','ssmmessages:CreateControlChannel','ssmmessages:CreateDataChannel',

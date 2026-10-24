@@ -80,6 +80,8 @@ class Client:
                     if r.get('window_seconds') not in (60,3600,86400):
                         raise RemoteFailure('unsupported account quota window')
                 # The shared account can change concurrently; 429 handling remains authoritative.
+            if self.clock() >= self.deadline:
+                raise LimitReached('request deadline after quota verification')
             self.state.reserve_request(self.limits)
             req = urllib.request.Request(url, headers={'Authorization': 'Token '+self._token,
                                                       'User-Agent': 'ClaimEngine-review/2'})

@@ -5,7 +5,7 @@ import re
 def content_doctype(text):
     t = text.lower()
     # Pleadings often reproduce a full court caption and quote decisions.
-    if re.search(r'\b(complaint|amended complaint|petition for damages|answer and affirmative defenses)\b', t[:4000]):
+    if re.search(r'^\s*(?:(?:first|second|third|fourth)\s+)?(?:amended\s+)?(?:complaint(?:\s+for\s+[^\n]+)?|petition for damages|answer and affirmative defenses)\s*$', t[:4000], re.M):
         return 'PLEADING', False, False
     judicial_title = re.search(r'\b(memorandum opinion|opinion and order|findings of fact|order granting|order denying|final judgment)\b', t[:4000])
     judicial_act = re.search(r'it is (hereby )?ordered|the court (finds|concludes|holds)|we (affirm|reverse|vacate|remand)', t)

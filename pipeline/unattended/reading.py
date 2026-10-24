@@ -57,6 +57,7 @@ def read_document(state, document, pdf, deadline, execute=execute, clock=time.ti
     text = '\n'.join(pages[n]['text'] for n in range(1, count+1))
     dtype, court, carrier = content_doctype(text)
     props = []
+    seen = set()
     for n in range(1, count+1):
         if pages[n]['status'] != 'READ':
             continue
@@ -69,6 +70,9 @@ def read_document(state, document, pdf, deadline, execute=execute, clock=time.ti
                 kind = 'POLICYHOLDER_ALLEGATION'
             if kind not in SUBSTANTIVE:
                 continue
+            if (n, sentence) in seen:
+                continue
+            seen.add((n, sentence))
             props.append({'proposition_id': stable_id('CE-PROP-v2', document['id'], n, sentence, VERSION),
                           'case_id': stable_id('CE-CASE-v2', document['docket']), 'document_id': document['id'],
                           'source_page': n, 'source_document_ref': {'dataset_version': VERSION, 'document_id': document['id'], 'sha256': document['sha']}, 'statement_type': kind, 'factual_or_technical_statement': sentence,

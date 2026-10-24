@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 from .http import Client, download, AuthenticationFailure, RemoteFailure, validate_url
 from .reading import read_document
 from .state import State, LimitReached, atomic_json, single_worker, stable_id
+from ..hv_filter import HighValueFilter
 
 ZONE = ZoneInfo('America/Los_Angeles')
 
@@ -94,7 +95,9 @@ def run(config, root, candidates, *, enabled=False):
         state=State(root/'state.sqlite')
         run_id=run_day
         previous=state.db.execute('SELECT status FROM runs WHERE id=?',(run_id,)).fetchone()
-        if previous and previous[0]=='success':
+        backlog = state.db.execute("SELECT count(*) FROM documents WHERE status NOT IN ('complete','not_qualified')").fetchone()[0]
+        pending = state.db.execute("SELECT count(*) FROM candidates WHERE status IN ('pending','resolving')").fetchone()[0]
+        if previous and previous[0]=='success' and not backlog and not pending:
             state.close(); return
         started=time.time(); last_backup=0
         counts={'accepted':state.setting('accepted:'+run_id,0),'downloaded':0,'fully_read':0,'partial':0,'failed':0}
@@ -147,7 +150,7 @@ def run(config, root, candidates, *, enabled=False):
                                 validate_url(url,{'storage.courtlistener.com'})
                                 did=stable_id('CE-DOC-v2','courtlistener',str(doc['id']))
                                 state.db.execute('INSERT OR IGNORE INTO documents(id,docket,url,payload) VALUES (?,?,?,?)',
-                                                 (did,row['id'],url,json.dumps({'source_id':doc['id']})))
+                                                 (did,row['id'],url,json.dumps({'source_id':doc['id'],'description':doc.get('description') or ''})))
                             seen=payload.get('_seen_pages',[])
                             if nxt and (nxt in seen or len(seen)>=100): raise RemoteFailure('persistent pagination cycle/limit')
                             if nxt: seen.append(nxt)
@@ -155,10 +158,18 @@ def run(config, root, candidates, *, enabled=False):
                             payload['_next_url']=nxt
                             state.db.execute("UPDATE candidates SET status='resolving',payload=? WHERE id=?",(json.dumps(payload),row['id']))
                         if time.time()-last_backup>=240: checkpoint()
-                    n=state.db.execute('SELECT count(*) FROM documents WHERE docket=?',(row['id'],)).fetchone()[0]
+                    descriptions = [json.loads(d[0]).get('description','') for d in state.db.execute(
+                        'SELECT payload FROM documents WHERE docket=?', (row['id'],))]
+                    tier, score, signals = HighValueFilter().score_docket(descriptions)
+                    accepted = tier in ('A', 'B')
                     with state.db:
-                        state.db.execute('UPDATE candidates SET status=? WHERE id=?',('accepted' if n else 'rejected',row['id']))
-                        if n:
+                        payload.update(ranking_tier=tier, ranking_score=score, ranking_signals=signals,
+                                       qualification='METADATA_RANKED_NOT_CONTENT_VERIFIED')
+                        state.db.execute('UPDATE candidates SET status=?,payload=? WHERE id=?',
+                                         ('accepted' if accepted else 'rejected', json.dumps(payload), row['id']))
+                        if not accepted:
+                            state.db.execute("UPDATE documents SET status='not_qualified' WHERE docket=? AND status='pending'", (row['id'],))
+                        if accepted:
                             counts['accepted']+=1
                             state.db.execute('INSERT OR REPLACE INTO settings VALUES (?,?)',('accepted:'+run_id,json.dumps(counts['accepted'])))
                 except LimitReached:
@@ -170,8 +181,10 @@ def run(config, root, candidates, *, enabled=False):
                     counts['failed']+=1
                     continue
             # Existing backlog is processed even when no new candidates are admitted.
-            for row in state.db.execute("SELECT * FROM documents WHERE status!='complete'").fetchall():
-                if time.time()+180>=deadline: break
+            for row in state.db.execute("SELECT * FROM documents WHERE status NOT IN ('complete','not_qualified')").fetchall():
+                if time.time()+180>=deadline:
+                    acquisition_limited=True
+                    break
                 if shutil.disk_usage(root).free < 2*1024**3: raise LimitReached('disk reserve')
                 try:
                     sha=row['sha']; path=root/'objects'/(str(sha)+'.pdf')
@@ -198,6 +211,10 @@ def run(config, root, candidates, *, enabled=False):
                         state.db.execute("UPDATE documents SET status='failed',error='processing_failed' WHERE id=?",(row['id'],))
                 if time.time()-last_backup>=240: checkpoint()
             publish(state,root)
+            if state.db.execute("SELECT count(*) FROM documents WHERE status NOT IN ('complete','not_qualified')").fetchone()[0]:
+                acquisition_limited=True
+            if state.db.execute("SELECT count(*) FROM candidates WHERE status IN ('pending','resolving')").fetchone()[0]:
+                acquisition_limited=True
             status=('limited' if acquisition_limited else 'success') if not counts['failed'] and not counts['partial'] else 'partial'
         except LimitReached:
             status='limited'
@@ -210,7 +227,7 @@ def run(config, root, candidates, *, enabled=False):
             report={'run_id':run_id,'started':started,'finished':time.time(),'status':status,'counts':counts,
                     'release_commit':config.get('release_commit','UNVERIFIED'),
                     'checkpoint_sha256':file_hash(root/'checkpoint.sqlite') if (root/'checkpoint.sqlite').exists() else None,
-                    'backlog_documents':state.db.execute("SELECT count(*) FROM documents WHERE status!='complete'").fetchone()[0],
+                    'backlog_documents':state.db.execute("SELECT count(*) FROM documents WHERE status NOT IN ('complete','not_qualified')").fetchone()[0],
                     'candidate_statuses':{r[0]:r[1] for r in state.db.execute('SELECT status,count(*) FROM candidates GROUP BY status')},
                     'document_statuses':{r[0]:r[1] for r in state.db.execute('SELECT status,count(*) FROM documents GROUP BY status')},
                     'reserved_download_bytes_24h':state.db.execute('SELECT coalesce(sum(bytes),0) FROM downloads WHERE at>?',(time.time()-86400,)).fetchone()[0],

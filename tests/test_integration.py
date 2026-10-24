@@ -42,7 +42,7 @@ class Integration(unittest.TestCase):
         class Client:
             def __init__(self,*args,**kwargs): pass
             def document_pages(self,docket,start_url=None):
-                yield [{'id':100,'is_available':True,'filepath_local':'a.pdf'}],None
+                yield [{'id':100,'is_available':True,'filepath_local':'a.pdf','description':'Independent engineering report'}],None
         add(patch.object(worker,'Client',Client))
     def tearDown(self):
         for p in reversed(self.stack): p.stop()
@@ -139,9 +139,9 @@ print(len(h.IDX.issues),len(r.RECS))
             def document_pages(self,docket,start_url=None):
                 seen.append(start_url)
                 if start_url is None:
-                    yield [{'id':100,'is_available':True,'filepath_local':'a.pdf'}],'https://www.courtlistener.com/api/rest/v4/recap-documents/?page=2'
+                    yield [{'id':100,'is_available':True,'filepath_local':'a.pdf','description':'Independent engineering report'}],'https://www.courtlistener.com/api/rest/v4/recap-documents/?page=2'
                     raise LimitReached('quota')
-                yield [{'id':101,'is_available':True,'filepath_local':'b.pdf'}],None
+                yield [{'id':101,'is_available':True,'filepath_local':'b.pdf','description':'Xactimate estimate'}],None
         with patch.object(worker,'Client',InterruptedClient), patch.object(worker,'read_document',side_effect=self.result):
             worker.run(self.config,self.root,self.candidates,enabled=True)
             self.assertEqual(json.loads((self.root/'report.json').read_text())['status'],'limited')

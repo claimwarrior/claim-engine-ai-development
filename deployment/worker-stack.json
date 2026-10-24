@@ -179,6 +179,15 @@
                 {
                   "Effect": "Allow",
                   "Action": [
+                    "s3:GetObjectVersion"
+                  ],
+                  "Resource": {
+                    "Fn::Sub": "${Artifacts.Arn}/checkpoints/*"
+                  }
+                },
+                {
+                  "Effect": "Allow",
+                  "Action": [
                     "s3:PutObject"
                   ],
                   "Resource": [

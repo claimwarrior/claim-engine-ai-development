@@ -66,6 +66,9 @@ def evaluate(carrier_position_documented, carrier_statement, mechanism_identifie
     return {'recommendation': recommendation, 'gates': gates,
             'accepted_contradictions':contra if source_ok and gates['2_relevant_technical_issue'] else [],
             'accepted_support':supports if source_ok and gates['2_relevant_technical_issue'] else [],
-            'factual_triggers': [e['statement'] for e in contra], 'missing_evidence': missing,
+            'factual_triggers': ([e['statement'] for e in contra]
+                                 if recommendation == CHALLENGE else
+                                 [e['statement'] for e in supports] if recommendation == SUPPORTED else []),
+            'missing_evidence': missing,
             'rationale': (source_rationale['statement'] if recommendation != INSUFF else
                           'Evidence gates are incomplete; investigate before asserting a challenge or carrier support.')}

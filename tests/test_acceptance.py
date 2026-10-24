@@ -273,7 +273,7 @@ class Offline(unittest.TestCase):
 
     def test_promotion_loaded_on_next_search_and_rejection_removes_it(self):
         candidate=dict(HR.IDX.issues[0]); candidate.update(issue_id='OFFLINE-PROMOTED',damage_mechanism='test_mechanism')
-        payload={'candidate':candidate,'source_documents':[{'document_id':'test-source','page':1}]}
+        payload={'candidate':candidate,'source_documents':[candidate['source_document']]}
         KV.append_version(self.root,'candidate','PENDING_REVIEW',payload)
         KP.promote(self.root,'candidate','offline reviewer')
         with patch.object(HR,'DATA',str(self.root)):
