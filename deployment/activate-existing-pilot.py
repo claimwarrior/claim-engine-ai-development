@@ -17,10 +17,12 @@ import uuid
 
 ACCOUNT = INSTANCE = VOLUME = VOLUME_UUID = BUCKET = TOPIC = EMAIL = SECRET = None
 REGION = 'us-east-2'
-RELEASE = '153f03b8df91cddc3b040b6c059117b083fcc063'
-EXPECTED_BLOBS = {'pipeline/classify12.py': '35a53c66c05e0c62972bc39eb32f8561f2161a10', 'pipeline/classify13.py': '789697896513fe93cf3309fc0ed8cdee8664aee6', 'pipeline/document_quality.py': '2cb6c78d4de0ebe01160b54e3faa0910a13201a5', 'pipeline/hv_filter.py': 'f1aa30e36f75bb1fa7774939499ee5330c39cf3e', 'pipeline/unattended/__init__.py': 'f93f010271e8962614ea0e69197633a6131607ed', 'pipeline/unattended/http.py': 'acfd015c05e5597ae439f04fa76c360e87d0454e', 'pipeline/unattended/reading.py': 'a7682a248636eafeaa92418fec2f979c19eb361f', 'pipeline/unattended/state.py': 'b63e26f24467beba1d451e94c038e0e0e2d67561', 'pipeline/unattended/worker.py': '9db798bc5c2796622cf84de241251627d9e1b6ba', 'pipeline/v13_issues_rels.py': 'a2fbdf71af0f64769234b92791e4d7abf1045887'}
+RELEASE = '153f03b8df91cddc3b040b6c059117b083fcc063+qualification-'+'ee63f54b2b96'
+EXPECTED_BLOBS = {'pipeline/classify12.py': '35a53c66c05e0c62972bc39eb32f8561f2161a10', 'pipeline/classify13.py': '789697896513fe93cf3309fc0ed8cdee8664aee6', 'pipeline/document_quality.py': '2cb6c78d4de0ebe01160b54e3faa0910a13201a5', 'pipeline/hv_filter.py': 'ee63f54b2b9654ff075544f3b1195ff69ea46c23', 'pipeline/unattended/__init__.py': 'f93f010271e8962614ea0e69197633a6131607ed', 'pipeline/unattended/http.py': 'acfd015c05e5597ae439f04fa76c360e87d0454e', 'pipeline/unattended/reading.py': 'a7682a248636eafeaa92418fec2f979c19eb361f', 'pipeline/unattended/state.py': 'b63e26f24467beba1d451e94c038e0e0e2d67561', 'pipeline/unattended/worker.py': '9db798bc5c2796622cf84de241251627d9e1b6ba', 'pipeline/v13_issues_rels.py': 'a2fbdf71af0f64769234b92791e4d7abf1045887'}
 
 
+QUALIFICATION_OLD_BLOB = 'f1aa30e36f75bb1fa7774939499ee5330c39cf3e'
+QUALIFICATION_PATCH = 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiUGhhc2UgMyAtIGNvbmZpZ3VyYWJsZSBoaWdoLXZhbHVlIGNhbmRpZGF0ZSBmaWx0ZXIuIFNjb3JlcyBhIGRvY2tldCdzIEFWQUlMQUJMRSBkb2N1bWVudHMgYWdhaW5zdApldmlkZW5jZSBzaWduYWxzIGFuZCBhc3NpZ25zIGEgUkFOS0lORyB0aWVyLiBJTVBPUlRBTlQ6IHRpdGxlcy9kZXNjcmlwdGlvbnMgYXJlIHVzZWQgZm9yIFJBTktJTkcgT05MWTsKdGhlIEZJTkFMIGV2aWRlbmNlIGNsYXNzaWZpY2F0aW9uIG11c3QgY29tZSBmcm9tIHJlYWRpbmcgdGhlIGFjdHVhbCBkb2N1bWVudHMgKHJlYWQtZmlyc3Qgc3RhZ2UpLiBUaGlzCmNvbXBvbmVudCBkZWNpZGVzIHdoYXQgdG8gc3BlbmQgYSByZXNvbHZlL2Rvd25sb2FkIG9uLCBub3Qgd2hhdCBhIGNhc2UgJ2NvbnRhaW5zJy4KCkNvbmZpZyBpcyBhIGRpY3Qgb2Yge3NpZ25hbDogKHJlZ2V4LCB3ZWlnaHQpfTsgb3ZlcnJpZGUgdG8gcmV0dW5lIHdpdGhvdXQgY2hhbmdpbmcgY29kZS4KIiIiCmltcG9ydCByZQpERUZBVUxUX1NJR05BTFMgPSB7CiAjIHNpZ25hbCBuYW1lOiAgICAgICAgICAgICAgICAgKHJlZ2V4IG9uIGRvYyBkZXNjcmlwdGlvbiwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3ZWlnaHQpCiAnY2Fycmllcl9lbmdpbmVlcmluZ19yZXBvcnQnOiAgKHInKGNhcnJpZXJ8ZGVmZW5kYW50fGluc3VyZXIpW14uXXswLDMwfShlbmdpbmVlcnxmb3JlbnNpYyl8ZW5naW5lZXJ8Zm9yZW5zaWN8aGFhZycsIDEwKSwKICdpbmRlcGVuZGVudF9lbmdpbmVlcmluZ19yZXBvcnQnOihyJyhwbGFpbnRpZmZ8aW5zdXJlZHxpbmRlcGVuZGVudClbXi5dezAsMzB9KGVuZ2luZWVyfGZvcmVuc2ljKScsICAgICAgICAgICAgICAgICAxMCksCiAjIEEgdGVjaG5pY2FsIGluc3BlY3Rpb24gdGl0bGUgaXMgYSByZWFzb24gdG8gUkVBRCwgbm90IHByb29mIG9mIGF1dGhvcnNoaXAgb3IgZmluZGluZ3MuCiAndGVjaG5pY2FsX2luc3BlY3Rpb25fcmVwb3J0JzogKHInXGIoPzpyb29mfHN0cnVjdHVyYWx8cGx1bWJpbmd8YnVpbGRpbmd8cHJvcGVydHl8Y2F1c2UgYW5kIG9yaWdpbilcYltefF17MCwxMjB9XGIoPzppbnNwZWN0aW9ufGNvbnN1bHRpbmcpXGJbXnxdezAsNTB9XGJyZXBvcnRcYnxcYig/OnJvb2Z8c3RydWN0dXJhbHxwbHVtYmluZ3xidWlsZGluZ3xwcm9wZXJ0eSkgaW5zcGVjdGlvbiByZXBvcnRcYicsIDgpLAogJ2NvbXBldGluZ19leHBlcnRfb3BpbmlvbnMnOiAgIChyJ3JlYnV0dGFsfGNvbXBldGluZ3xvcHBvc2luZyBleHBlcnR8c3VwcGxlbWVudGFsIGV4cGVydCcsICAgICAgICAgICAgICAgICAgICAgICAgOSksCiAnZGVuaWFsX29yX2NvdmVyYWdlX2xldHRlcic6ICAgKHInZGVuaWFsfGRlY2xpbnxjb3ZlcmFnZSAoZGV0ZXJtaW5hdGlvbnxkZWNpc2lvbnxwb3NpdGlvbil8cmVzZXJ2YXRpb24gb2YgcmlnaHRzJyw4KSwKICdjYXJyaWVyX29yX2luZGVwZW5kZW50X2VzdGltYXRlJzoocidlc3RpbWF0ZXx4YWN0aW1hdGV8c2NvcGUgb2YgKHJlcGFpcnx3b3JrKXxhcHByYWlzYWwgYXdhcmR8c3VwcGxlbWVudCcsICAgICAgIDgpLAogJ2luc3BlY3Rpb25fcGhvdG9ncmFwaHMnOiAgICAgIChyJ3Bob3RvfHBob3RvZ3JhcGh8XGJmaWd1cmVzP1xiJywgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDQpLAogJ3Rlc3Rpbmdfb3JfbWVhc3VyZW1lbnRzJzogICAgIChyJ3Rlc3QoaW5nfGVkKXxsYWJvcmF0fG1vaXN0dXJlfHNhbXBsZXxtZWFzdXJlbWVudCcsICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgNiksCiAnY292ZXJhZ2VfZGlzcHV0ZSc6ICAgICAgICAgICAgKHInY292ZXJhZ2V8ZXhjbHVzaW9ufGNvdmVyZWQgY2F1c2V8Zmlyc3QuP3BhcnR5JywgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA1KSwKICdidXNpbmVzc19pbnRlcnJ1cHRpb24nOiAgICAgICAocididXNpbmVzcyBpbnRlcnJ1cHRpb258cGVyaW9kIG9mIHJlc3RvcmF0aW9ufGxvc3QgKGluY29tZXxwcm9maXRzKXxleHRyYSBleHBlbnNlJyw3KSwKICdjb3VydF90ZWNobmljYWxfZmluZGluZyc6ICAgICAocidmaW5kaW5ncyBvZiBmYWN0fGNvbmNsdXNpb25zIG9mIGxhd3xtZW1vcmFuZHVtIChvcGluaW9ufGFuZCBvcmRlcil8c3VtbWFyeSBqdWRnbWVudCcsNyksCn0KVElFUl9SVUxFUyA9IHsKICMgdGllcjogcHJlZGljYXRlIG92ZXIgdGhlIHNldCBvZiBtYXRjaGVkIHNpZ25hbCBuYW1lcwogJ0EnOiBsYW1iZGEgczogKCdjYXJyaWVyX2VuZ2luZWVyaW5nX3JlcG9ydCcgaW4gcyBvciAnaW5kZXBlbmRlbnRfZW5naW5lZXJpbmdfcmVwb3J0JyBpbiBzKQogICAgICAgICAgICAgICAgYW5kIChzICYgeydkZW5pYWxfb3JfY292ZXJhZ2VfbGV0dGVyJywnY2Fycmllcl9vcl9pbmRlcGVuZGVudF9lc3RpbWF0ZScsJ2NvdXJ0X3RlY2huaWNhbF9maW5kaW5nJywnY29tcGV0aW5nX2V4cGVydF9vcGluaW9ucyd9KSwKICdCJzogbGFtYmRhIHM6IGJvb2wocyAmIHsnY2Fycmllcl9lbmdpbmVlcmluZ19yZXBvcnQnLCdpbmRlcGVuZGVudF9lbmdpbmVlcmluZ19yZXBvcnQnLCd0ZWNobmljYWxfaW5zcGVjdGlvbl9yZXBvcnQnLCdkZW5pYWxfb3JfY292ZXJhZ2VfbGV0dGVyJywnY2Fycmllcl9vcl9pbmRlcGVuZGVudF9lc3RpbWF0ZScsJ3Rlc3Rpbmdfb3JfbWVhc3VyZW1lbnRzJywnYnVzaW5lc3NfaW50ZXJydXB0aW9uJ30pLAogJ0MnOiBsYW1iZGEgczogYm9vbChzICYgeydjb3VydF90ZWNobmljYWxfZmluZGluZycsJ2luc3BlY3Rpb25fcGhvdG9ncmFwaHMnLCdjb3ZlcmFnZV9kaXNwdXRlJ30pLAp9CmNsYXNzIEhpZ2hWYWx1ZUZpbHRlcjoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBzaWduYWxzPU5vbmUsIHRpZXJfcnVsZXM9Tm9uZSk6CiAgICAgICAgc2VsZi5zaWduYWxzPXtrOihyZS5jb21waWxlKHZbMF0scmUuSSksdlsxXSkgZm9yIGssdiBpbiAoc2lnbmFscyBvciBERUZBVUxUX1NJR05BTFMpLml0ZW1zKCl9CiAgICAgICAgc2VsZi50aWVyX3J1bGVzPXRpZXJfcnVsZXMgb3IgVElFUl9SVUxFUwogICAgZGVmIHNjb3JlX2RvY2tldChzZWxmLCBkb2NfZGVzY3JpcHRpb25zKToKICAgICAgICAiIiJkb2NfZGVzY3JpcHRpb25zOiBsaXN0IG9mIHN0cmluZ3MgKGRvY2tldC1lbnRyeS9kb2N1bWVudCBkZXNjcmlwdGlvbnMpLiBSZXR1cm5zICh0aWVyLCBzY29yZSwgbWF0Y2hlZF9zaWduYWxzKS4iIiIKICAgICAgICBtYXRjaGVkPXNldCgpOyBzY29yZT0wCiAgICAgICAgam9pbmVkPScgfHwgJy5qb2luKGRvY19kZXNjcmlwdGlvbnMgb3IgW10pCiAgICAgICAgZm9yIG5hbWUsKHJ4LHcpIGluIHNlbGYuc2lnbmFscy5pdGVtcygpOgogICAgICAgICAgICBpZiByeC5zZWFyY2goam9pbmVkKTogbWF0Y2hlZC5hZGQobmFtZSk7IHNjb3JlKz13CiAgICAgICAgIyBjb21wZXRpbmcgZW5naW5lZXJpbmcgaWYgQk9USCBjYXJyaWVyIGFuZCBpbmRlcGVuZGVudCBlbmdpbmVlciBhcHBlYXIsIG9yID49MiBlbmdpbmVlci10eXBlIGRvY3MKICAgICAgICBlbmdfZG9jcz1zdW0oMSBmb3IgZCBpbiAoZG9jX2Rlc2NyaXB0aW9ucyBvciBbXSkgaWYgcmUuc2VhcmNoKHInZW5naW5lZXJ8Zm9yZW5zaWMnLGQscmUuSSkpCiAgICAgICAgaWYgZW5nX2RvY3M+PTI6IG1hdGNoZWQuYWRkKCdjb21wZXRpbmdfZXhwZXJ0X29waW5pb25zJyk7IHNjb3JlKz05CiAgICAgICAgZm9yIHRpZXIgaW4gKCdBJywnQicsJ0MnKToKICAgICAgICAgICAgaWYgc2VsZi50aWVyX3J1bGVzW3RpZXJdKG1hdGNoZWQpOiByZXR1cm4gdGllciwgc2NvcmUsIHNvcnRlZChtYXRjaGVkKQogICAgICAgIHJldHVybiAnUkVKRUNUJywgc2NvcmUsIHNvcnRlZChtYXRjaGVkKQppZiBfX25hbWVfXz09J19fbWFpbl9fJzoKICAgIGY9SGlnaFZhbHVlRmlsdGVyKCkKICAgIHRlc3RzPVtbJ0NhcnJpZXIgZW5naW5lZXJpbmcgcmVwb3J0IG9mIHJvb2YnLCdJbmRlcGVuZGVudCBlbmdpbmVlcmluZyByZXBvcnQnLCdYYWN0aW1hdGUgZXN0aW1hdGUnXSwKICAgICAgICAgICBbJ0NvbXBsYWludCcsJ1N1bW1vbnMnLCdDaXZpbCBjb3ZlciBzaGVldCddLAogICAgICAgICAgIFsnTWVtb3JhbmR1bSBPcGluaW9uIGFuZCBPcmRlcicsJ1BsYWludGlmZiBleHBlcnQgZGVjbGFyYXRpb24nXV0KICAgIGZvciB0IGluIHRlc3RzOiBwcmludChmLnNjb3JlX2RvY2tldCh0KSwnPD0nLHQpCg=='
 STACK = 'claim-engine-pilot'
 
 
@@ -90,7 +92,7 @@ def preflight(clients):
 def host_program():
     """No token value is in SSM parameters, command history, or this script."""
     return r'''
-import hashlib,json,os,pathlib,pwd,sqlite3,subprocess
+import base64,hashlib,json,os,pathlib,pwd,sqlite3,subprocess,sys
 root=pathlib.Path('/var/lib/claim-engine')
 source=pathlib.Path('/opt/claim-engine')
 mount=subprocess.check_output(['findmnt','-n','-o','UUID','--target',str(root)],text=True).strip()
@@ -98,7 +100,21 @@ if mount != VOLUME_UUID: raise RuntimeError('Incorrect data-volume mount')
 for name,expected in EXPECTED_BLOBS.items():
     data=(source/name).read_bytes()
     actual=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-    if actual != expected: raise RuntimeError('Pinned code mismatch: '+name)
+    if actual != expected and not (name=='pipeline/hv_filter.py' and actual==QUALIFICATION_OLD_BLOB):
+        raise RuntimeError('Pinned code mismatch: '+name)
+# Reviewed patch only; refuse to overwrite any unrelated deployed code.
+patched=base64.b64decode(QUALIFICATION_PATCH)
+expected=EXPECTED_BLOBS['pipeline/hv_filter.py']
+if hashlib.sha1(b'blob '+str(len(patched)).encode()+b'\0'+patched).hexdigest()!=expected:
+    raise RuntimeError('Qualification patch checksum mismatch')
+target=source/'pipeline/hv_filter.py'
+if target.read_bytes()!=patched:
+    backup=target.with_suffix('.py.before-qualification')
+    if not backup.exists():backup.write_bytes(target.read_bytes())
+    tmp=target.with_suffix('.py.new')
+    with tmp.open('wb') as f:
+        f.write(patched);f.flush();os.fsync(f.fileno())
+    os.chmod(tmp,0o644);os.replace(tmp,target)
 if not (root/'state.sqlite').is_file(): raise RuntimeError('Existing durable state missing; do not initialize/reset')
 with sqlite3.connect('file:'+str(root/'state.sqlite')+'?mode=ro',uri=True) as db:
     if db.execute('PRAGMA integrity_check').fetchone()[0] != 'ok': raise RuntimeError('State integrity check failed')
@@ -113,6 +129,20 @@ for unit in ['claim-engine-worker.service','claim-engine-pilot.service','claim-e
         raise RuntimeError('Worker already active')
 if (pathlib.Path('/etc/claim-engine')/'APPROVED').exists():
     raise RuntimeError('Nightly approval already installed; do not overwrite existing activation')
+# Reopen only the false-negative pilot lead. Preserve quotas and all other state.
+sys.path.insert(0,str(source))
+from pipeline.hv_filter import HighValueFilter
+with sqlite3.connect(root/'state.sqlite') as db:
+    candidate=db.execute("SELECT status,payload FROM candidates WHERE id='61586764'").fetchone()
+    if candidate and candidate[0]=='rejected':
+        descriptions=[json.loads(row[0]).get('description','') for row in db.execute(
+            "SELECT payload FROM documents WHERE docket='61586764'")]
+        tier,score,signals=HighValueFilter().score_docket(descriptions)
+        if tier not in ('A','B'):raise RuntimeError('Recorded pilot docket still does not qualify; no requeue')
+        payload=json.loads(candidate[1]);payload.pop('_next_url',None);payload.pop('_seen_pages',None)
+        payload['reopened_by']='reviewed-technical-inspection-ranking-fix'
+        db.execute("UPDATE candidates SET status='pending',error=NULL,payload=? WHERE id='61586764'",(json.dumps(payload),))
+        db.execute("UPDATE documents SET status='pending' WHERE docket='61586764' AND status='not_qualified'")
 base=json.loads(pathlib.Path('/etc/claim-engine/worker-config.json').read_text())
 if base.get('courtlistener_secret_arn') != SECRET or base.get('bucket') != BUCKET:
     raise RuntimeError('Host configuration targets another secret or bucket')
@@ -220,7 +250,8 @@ def activate(clients):
             time.sleep(5)
         else:raise RuntimeError('SSM did not become online within five minutes')
         header='\n'.join(k+' = '+repr(v) for k,v in {
-            'VOLUME_UUID':VOLUME_UUID,'EXPECTED_BLOBS':EXPECTED_BLOBS,'SECRET':SECRET,'BUCKET':BUCKET,'RELEASE':RELEASE}.items())+'\n'
+            'VOLUME_UUID':VOLUME_UUID,'EXPECTED_BLOBS':EXPECTED_BLOBS,'SECRET':SECRET,'BUCKET':BUCKET,'RELEASE':RELEASE,
+            'QUALIFICATION_OLD_BLOB':QUALIFICATION_OLD_BLOB,'QUALIFICATION_PATCH':QUALIFICATION_PATCH}.items())+'\n'
         encoded=base64.b64encode((header+host_program()).encode()).decode()
         command="python3 - <<'PY'\nimport base64\nexec(compile(base64.b64decode("+repr(encoded)+"),'<reviewed-pilot>','exec'))\nPY"
         response=clients['ssm'].send_command(InstanceIds=[INSTANCE],DocumentName='AWS-RunShellScript',
