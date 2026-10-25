@@ -81,14 +81,23 @@ def publish(state, root):
     atomic_json(root/'CURRENT.json', {'generation':generation.name})
 
 
-def run(config, root, candidates, *, enabled=False, supervised_pilot_seconds=None):
+def run(config, root, candidates, *, enabled=False, supervised_pilot_seconds=None,
+        continuous_cycle_seconds=None):
     if not enabled or config.get('acquisition_enabled') is not True:
         raise ValueError('acquisition disabled: both reviewed config and explicit flag required')
     if not config.get('source_retention') or not config.get('notification_ready'):
         raise ValueError('notification and source-retention decisions pending')
     root=Path(root); root.mkdir(parents=True, exist_ok=True)
     now = datetime.now(timezone.utc)
-    if supervised_pilot_seconds is None:
+    if continuous_cycle_seconds is not None:
+        if supervised_pilot_seconds is not None or config.get('continuous_enabled') is not True:
+            raise ValueError('continuous operation requires separate enablement')
+        if type(continuous_cycle_seconds) is not int or not 240 <= continuous_cycle_seconds <= 1800:
+            raise ValueError('continuous cycle must be bounded to 240..1800 seconds')
+        run_day='cycle-'+now.strftime('%Y%m%dT%H%M%S')+'-'+str(time.time_ns())
+        stop=now.timestamp()+continuous_cycle_seconds
+        admit=stop-180
+    elif supervised_pilot_seconds is None:
         run_day, stop, admit = window(now)
     else:
         if config.get('supervised_pilot_approved') is not True:
@@ -131,7 +140,11 @@ def run(config, root, candidates, *, enabled=False, supervised_pilot_seconds=Non
             with state.db:
                 state.db.execute('INSERT OR REPLACE INTO runs VALUES (?,?,?,?,?)',(run_id,started,None,'running','{}'))
             # Fresh machine requires verified checkpoint restore before this invocation.
-            state.seed(json.loads(line) for line in Path(candidates).read_text().splitlines() if line.strip())
+            with Path(candidates).open() as queue:
+                state.seed(json.loads(line) for line in queue if line.strip())
+            if config.get('bulk_pool_path'):
+                from .bulk_pool import replenish
+                replenish(state,config['bulk_pool_path'])
             secret=aws_json('secretsmanager','get-secret-value','--secret-id',config['courtlistener_secret_arn'])
             token=secret['SecretString']
             client=Client(state,token,admit,verify_remote=True,tick=lambda: checkpoint() if time.time()-last_backup>=240 else None)
@@ -140,7 +153,15 @@ def run(config, root, candidates, *, enabled=False, supervised_pilot_seconds=Non
             verified=config.get('verified_api_limits')
             if not verified or len(verified)!=3:
                 raise ValueError('verified CourtListener limits required')
-            client.limits=tuple(min(a,b) for a,b in zip((4,40,100),verified))
+            requested=(4,40,100)
+            if continuous_cycle_seconds is not None:
+                limits=config.get('limits',{})
+                requested=(limits.get('requests_per_minute',16),limits.get('requests_per_hour',200),
+                           limits.get('requests_per_rolling_day',900))
+                if any(type(x) is not int or x<1 for x in requested):
+                    raise ValueError('invalid continuous request allocation')
+                requested=tuple(min(x,cap) for x,cap in zip(requested,(16,200,900)))
+            client.limits=tuple(min(a,b) for a,b in zip(requested,verified))
             checkpoint()
             for row in state.db.execute("SELECT * FROM candidates WHERE status IN ('pending','resolving')").fetchall():
                 if time.time() >= admit or counts['accepted'] >= 20:
@@ -264,9 +285,11 @@ def main():
     ap.add_argument('--config',required=True); ap.add_argument('--data',required=True)
     ap.add_argument('--candidates',required=True); ap.add_argument('--allow-acquisition',action='store_true')
     ap.add_argument('--supervised-pilot-seconds',type=int)
+    ap.add_argument('--continuous-cycle-seconds',type=int)
     args=ap.parse_args()
     run(json.loads(Path(args.config).read_text()),args.data,args.candidates,enabled=args.allow_acquisition,
-        supervised_pilot_seconds=args.supervised_pilot_seconds)
+        supervised_pilot_seconds=args.supervised_pilot_seconds,
+        continuous_cycle_seconds=args.continuous_cycle_seconds)
 
 
 if __name__=='__main__':
