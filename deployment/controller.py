@@ -1,7 +1,10 @@
 """Lambda control plane. Unit-test with fake clients; imports do not contact AWS.
 
-Reserved concurrency MUST be 1. Each run is admitted once per local date and reserves
-8 hours before StartInstances. If start fails, reservation remains consumed.
+Starts are serialized by S3's atomic IfNoneMatch admission for the local date, not
+by Lambda reserved concurrency. Each admission reserves eight hours before start.
+All simultaneous start invocations in the admitted window target the same key;
+only the conditional-write winner can start the instance. A failed start keeps its
+reservation. Account concurrency may remain at its existing low quota.
 """
 from datetime import datetime, timezone
 import json
