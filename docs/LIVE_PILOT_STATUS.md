@@ -1,5 +1,11 @@
 # Live pilot deployment status — October 23, 2026 (America/Los_Angeles)
 
+October 24 update: terminal AWS authentication expired and the detached login
+process was lost across an environment restart. No new authorization code is being
+requested. [Authenticated CloudShell activation](../deployment/CLOUDSHELL_ACTIVATION.md)
+is prepared and tested offline, using the existing deployment. It has not been
+executed in AWS; the deployment/acquisition observations below remain historical.
+
 The pilot infrastructure is deployed in account `020435124848`, `us-east-2`.
 **The supervised acquisition pilot has not run. No live documents were downloaded.**
 The worker is verified STOPPED while awaiting confirmation; the temporary one-time
