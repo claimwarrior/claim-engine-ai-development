@@ -61,7 +61,8 @@ class Client:
         for attempt in range(6):
             if self.clock() >= self.deadline:
                 raise LimitReached('request deadline')
-            blocked = self.state.setting('blocked_until', 0)
+            blocked = max(self.state.setting('blocked_until', 0),
+                          self.state.setting('quota_recheck_at', 0))
             if blocked > self.clock():
                 raise LimitReached('server retry delay persists across runs')
             delay=self.state.request_delay(self.limits)
@@ -69,17 +70,29 @@ class Client:
                 raise LimitReached('quota wait exceeds acquisition window')
             if delay: self.pause(delay)
             if self.verify_remote and not urllib.parse.urlsplit(url).path.endswith('/api-usage/'):
-                usage=self.json('https://www.courtlistener.com/api/rest/v4/api-usage/')
-                rows=[r for r in usage.get('current_usage',[]) if r.get('scope')=='user']
-                if not rows: raise RemoteFailure('current account quota unavailable')
-                for r in rows:
-                    if not isinstance(r.get('remaining'),int) or not isinstance(r.get('limit'),int):
-                        raise RemoteFailure('invalid account quota schema')
-                    if r.get('blocked') or r['limit']<=0 or r['remaining']<=0:
-                        raise LimitReached('shared account quota exhausted')
-                    if r.get('window_seconds') not in (60,3600,86400):
-                        raise RemoteFailure('unsupported account quota window')
+                cached=self.state.setting('account_usage_cache',{})
+                fresh=(isinstance(cached,dict) and type(cached.get('allowance')) is int
+                       and cached['allowance']>0 and 0<=self.clock()-cached.get('checked_at',0)<60)
+                if not fresh:
+                    usage=self.json('https://www.courtlistener.com/api/rest/v4/api-usage/')
+                    rows=[r for r in usage.get('current_usage',[]) if r.get('scope')=='user']
+                    if not rows: raise RemoteFailure('current account quota unavailable')
+                    for r in rows:
+                        if type(r.get('remaining')) is not int or type(r.get('limit')) is not int:
+                            raise RemoteFailure('invalid account quota schema')
+                        if r.get('blocked') or r['limit']<=0 or r['remaining']<=0:
+                            self.state.put_setting('quota_recheck_at', self.clock()+300)
+                            raise LimitReached('shared account quota exhausted')
+                        if r.get('window_seconds') not in (60,3600,86400):
+                            raise RemoteFailure('unsupported account quota window')
+                    cached={'checked_at':self.clock(),'allowance':min(r['remaining'] for r in rows)}
+                # Reserve cached allowance before sending; failed local reservations also
+                # consume it conservatively. Refresh at most 60 seconds later, or sooner
+                # if this allowance is used. 429 and Retry-After override the cache.
+                cached['allowance']-=1
+                self.state.put_setting('account_usage_cache',cached)
                 # The shared account can change concurrently; 429 handling remains authoritative.
+                self.state.put_setting('quota_recheck_at', 0)
             if self.clock() >= self.deadline:
                 raise LimitReached('request deadline after quota verification')
             self.state.reserve_request(self.limits)
