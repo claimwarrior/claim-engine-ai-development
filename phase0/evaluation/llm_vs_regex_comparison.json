@@ -1,0 +1,32 @@
+{
+  "passages": 67,
+  "statement_type_agreement_regex_vs_LLM": 0.552,
+  "domain_breakdown": {
+    "NONINS": 49,
+    "FP": 6,
+    "LIAB": 12
+  },
+  "first_party_property_pct": 9.0,
+  "contamination_pct_non_first_party": 91.0,
+  "verdict_breakdown": {
+    "NOISE": 7,
+    "AGREE_BUT_OFFTOPIC": 34,
+    "MISLABEL": 25,
+    "AGREE": 1
+  },
+  "regex_misclassification_or_noise_pct": 47.8,
+  "per_regex_type_label_correct": {
+    "CARRIER_STATEMENT": "2/3",
+    "COURT_FINDING": "6/6",
+    "COURT_PROCEDURAL_RULING": "1/6",
+    "COURT_REPORTED_CARRIER_POSITION": "0/1",
+    "DOCUMENTED_OUTCOME": "3/3",
+    "ENGINEER_OPINION_UNSPECIFIED": "0/3",
+    "ESTIMATE_FINDING": "1/8",
+    "EXPERT_OPINION": "2/3",
+    "INSPECTION_OBSERVATION": "0/3",
+    "OTHER_SUBSTANTIVE_SOURCE_FACT": "10/17",
+    "POLICYHOLDER_ALLEGATION": "5/9",
+    "POLICY_LANGUAGE": "5/5"
+  }
+}

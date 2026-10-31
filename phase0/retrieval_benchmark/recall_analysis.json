@@ -1,0 +1,61 @@
+{
+  "baseline_avg_recall@10": 0.322,
+  "expanded_avg_recall@10": 0.322,
+  "diagnosis": [
+    {
+      "q": "cosmetic versus functional hail damage to asphalt shingles",
+      "relevant": 137,
+      "base_recall@10": 0.07,
+      "expanded_recall@10": 0.07,
+      "missed": 127,
+      "missed_vocab_mismatch(sim=0)": 0,
+      "missed_ranking(sim>0)": 127
+    },
+    {
+      "q": "sudden pipe burst versus long-term water seepage",
+      "relevant": 1,
+      "base_recall@10": 1.0,
+      "expanded_recall@10": 1.0,
+      "missed": 0,
+      "missed_vocab_mismatch(sim=0)": 0,
+      "missed_ranking(sim>0)": 0
+    },
+    {
+      "q": "smoke and soot contamination cleaning versus replacement",
+      "relevant": 47,
+      "base_recall@10": 0.21,
+      "expanded_recall@10": 0.21,
+      "missed": 37,
+      "missed_vocab_mismatch(sim=0)": 0,
+      "missed_ranking(sim>0)": 37
+    },
+    {
+      "q": "foundation settlement versus covered sudden structural movement",
+      "relevant": 20,
+      "base_recall@10": 0.5,
+      "expanded_recall@10": 0.5,
+      "missed": 10,
+      "missed_vocab_mismatch(sim=0)": 0,
+      "missed_ranking(sim>0)": 10
+    },
+    {
+      "q": "roof replacement versus repair for hail bruising",
+      "relevant": 137,
+      "base_recall@10": 0.07,
+      "expanded_recall@10": 0.07,
+      "missed": 127,
+      "missed_vocab_mismatch(sim=0)": 0,
+      "missed_ranking(sim>0)": 127
+    },
+    {
+      "q": "wind uplift versus installation defect on the roof",
+      "relevant": 137,
+      "base_recall@10": 0.07,
+      "expanded_recall@10": 0.07,
+      "missed": 127,
+      "missed_vocab_mismatch(sim=0)": 0,
+      "missed_ranking(sim>0)": 127
+    }
+  ],
+  "interpretation": "Most misses are large bootstrap relevant-sets (recall@10 capped when >10 issues match) + vocabulary mismatch (sim=0). Synonym expansion (existing architecture) tests whether vocabulary is the cause."
+}
