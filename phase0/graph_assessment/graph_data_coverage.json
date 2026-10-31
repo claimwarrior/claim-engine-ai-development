@@ -1,0 +1,81 @@
+{
+  "label_audit": {
+    "canonical_vocabulary_size": 14,
+    "types_in_use": {
+      "OTHER_SUBSTANTIVE_SOURCE_FACT": 106,
+      "COURT_FINDING": 36,
+      "COURT_PROCEDURAL_RULING": 35,
+      "EXPERT_OPINION": 9,
+      "INSPECTION_OBSERVATION": 10,
+      "ESTIMATE_FINDING": 52,
+      "CARRIER_STATEMENT": 20,
+      "DOCUMENTED_OUTCOME": 11,
+      "POLICYHOLDER_ALLEGATION": 56,
+      "POLICY_LANGUAGE": 30,
+      "ENGINEER_OPINION_UNSPECIFIED": 6,
+      "COURT_REPORTED_CARRIER_POSITION": 1
+    },
+    "noncanonical_types": [],
+    "alias_map": {
+      "OTHER_SOURCE_FACT": "OTHER_SUBSTANTIVE_SOURCE_FACT"
+    },
+    "all_canonical_or_aliased": true
+  },
+  "graph_edge_populatability": {
+    "total_cases": 20,
+    "total_propositions": 372,
+    "total_issues": 8,
+    "total_relationships": 102,
+    "case_name_present": {
+      "n": 0,
+      "pct": 0.0
+    },
+    "carrier_entity_from_name": {
+      "n": 0,
+      "pct": 0.0
+    },
+    "case_has_carrier_position": {
+      "n": 7,
+      "pct": 35.0
+    },
+    "case_has_engineering_evidence": {
+      "n": 3,
+      "pct": 15.0
+    },
+    "case_has_competing_technical": {
+      "n": 0,
+      "pct": 0.0
+    },
+    "case_has_estimate": {
+      "n": 10,
+      "pct": 50.0
+    },
+    "case_has_court_finding": {
+      "n": 11,
+      "pct": 55.0
+    },
+    "case_has_documented_outcome": {
+      "n": 4,
+      "pct": 20.0
+    },
+    "policy_provision_mentions": {
+      "propositions": 30,
+      "cases": 7,
+      "pct_cases": 35.0
+    },
+    "finding_to_outcome_linkable_cases": {
+      "n": 3,
+      "pct": 15.0
+    },
+    "competing_expert_edges_present": 0
+  },
+  "edge_type_verdicts": {
+    "CASE__involves__CARRIER (party)": "NOT_POPULATABLE",
+    "CASE__disputes__CARRIER_POSITION": "POPULATABLE",
+    "CASE__cites__POLICY_PROVISION": "POPULATABLE",
+    "FINDING__resolves__ISSUE (court finding present)": "POPULATABLE",
+    "ISSUE__resulted_in__OUTCOME": "SPARSE",
+    "ENGINEER_OPINION__contradicts__ENGINEER_OPINION (competing)": "NOT_POPULATABLE",
+    "CASE__related_to__CASE (dedup)": "POPULATABLE (code exists; needs case-name enrichment)"
+  }
+}

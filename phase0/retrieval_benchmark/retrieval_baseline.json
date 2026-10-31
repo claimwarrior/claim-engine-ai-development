@@ -1,0 +1,121 @@
+{
+  "summary": {
+    "questions": 12,
+    "embeddings_enabled": false,
+    "avg_pure_tfidf_precision@5": 0.533,
+    "avg_hybrid_precision@5": 0.7,
+    "avg_hybrid_recall@10": 0.377,
+    "avg_source_correct@5": 1.0,
+    "ground_truth": "BOOTSTRAP (metadata-derived; FLAG FOR SME REVIEW \u2014 not independently verified)"
+  },
+  "per_question": [
+    {
+      "q": "cosmetic versus functional hail damage to asphalt shingles",
+      "relevant_count": 137,
+      "pure_tfidf_precision@5": 1.0,
+      "hybrid_precision@5": 1.0,
+      "hybrid_recall@10": 0.07,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "wind uplift versus installation defect on the roof",
+      "relevant_count": 137,
+      "pure_tfidf_precision@5": 0.6,
+      "hybrid_precision@5": 1.0,
+      "hybrid_recall@10": 0.07,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "sudden pipe burst versus long-term water seepage",
+      "relevant_count": 1,
+      "pure_tfidf_precision@5": 0.2,
+      "hybrid_precision@5": 0.2,
+      "hybrid_recall@10": 1.0,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "hidden water damage and mold from a plumbing leak",
+      "relevant_count": 63,
+      "pure_tfidf_precision@5": 1.0,
+      "hybrid_precision@5": 1.0,
+      "hybrid_recall@10": 0.16,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "smoke and soot contamination requiring cleaning versus replacement",
+      "relevant_count": 47,
+      "pure_tfidf_precision@5": 0.0,
+      "hybrid_precision@5": 1.0,
+      "hybrid_recall@10": 0.21,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "foundation settlement versus covered sudden structural movement",
+      "relevant_count": 20,
+      "pure_tfidf_precision@5": 0.6,
+      "hybrid_precision@5": 1.0,
+      "hybrid_recall@10": 0.5,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "carrier denied the claim as wear and tear and deterioration",
+      "relevant_count": 4,
+      "pure_tfidf_precision@5": 0.6,
+      "hybrid_precision@5": 0.6,
+      "hybrid_recall@10": 1.0,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "competing engineering reports disagree on cause of roof damage",
+      "relevant_count": 137,
+      "pure_tfidf_precision@5": 0.8,
+      "hybrid_precision@5": 1.0,
+      "hybrid_recall@10": 0.07,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "estimate scope dispute and depreciation on the repair",
+      "relevant_count": 3,
+      "pure_tfidf_precision@5": 0.6,
+      "hybrid_precision@5": 0.6,
+      "hybrid_recall@10": 1.0,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "business interruption period of restoration dispute",
+      "relevant_count": 0,
+      "pure_tfidf_precision@5": 0.0,
+      "hybrid_precision@5": 0.0,
+      "hybrid_recall@10": null,
+      "source_correct@5": 1.0,
+      "returned": 4
+    },
+    {
+      "q": "policy exclusion for pre-existing damage",
+      "relevant_count": 1,
+      "pure_tfidf_precision@5": 0.0,
+      "hybrid_precision@5": 0.0,
+      "hybrid_recall@10": 0.0,
+      "source_correct@5": 1.0,
+      "returned": 10
+    },
+    {
+      "q": "roof replacement versus repair for hail bruising",
+      "relevant_count": 137,
+      "pure_tfidf_precision@5": 1.0,
+      "hybrid_precision@5": 1.0,
+      "hybrid_recall@10": 0.07,
+      "source_correct@5": 1.0,
+      "returned": 10
+    }
+  ]
+}

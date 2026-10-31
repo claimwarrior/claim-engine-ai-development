@@ -1,0 +1,20 @@
+{
+  "consistency_check": {
+    "propositions": 372,
+    "reproduced": 368,
+    "reproduction_rate": 0.989,
+    "macro_f1_reproduction": 0.996,
+    "honesty_critical_reproduction_confusions": {
+      "allegation_classified_as_court_finding": 0,
+      "court_finding_classified_as_allegation": 0,
+      "policy_language_as_carrier": 0
+    },
+    "note": "Reproduction rate = classify13 on the stored passage reproduces the shipped label. Measures determinism/drift, NOT accuracy."
+  },
+  "goldset_worksheet": {
+    "sampled": 67,
+    "adversarial": 19,
+    "file": "GOLDSET_WORKSHEET.jsonl",
+    "instructions": "SME fills gold_label + credential; AI/pipeline labels are NOT ground truth."
+  }
+}
