@@ -1,0 +1,33 @@
+[Unit]
+Description=Claim Engine bounded nightly worker
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=/var/lib/claim-engine
+ConditionPathExists=/etc/claim-engine/APPROVED
+
+[Service]
+Type=exec
+User=claim-engine
+Group=claim-engine
+WorkingDirectory=/opt/claim-engine
+ExecStart=/usr/bin/python3 -m pipeline.unattended.worker --config /etc/claim-engine/worker-config.json --data /var/lib/claim-engine --candidates /etc/claim-engine/candidates.jsonl --allow-acquisition
+# Runs on success and failure, including startup failure after the unit's conditions pass.
+ExecStopPost=+/usr/sbin/shutdown -h now
+RuntimeMaxSec=8h
+TimeoutStopSec=180
+KillMode=control-group
+Restart=no
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/claim-engine
+MemoryMax=1500M
+CPUQuota=150%
+LimitCORE=0
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

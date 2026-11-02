@@ -10,7 +10,8 @@ Usage:
   python retrieve.py "hail vs aging on a roof" --loss_type roof_wind_hail
 """
 import os, sys, re, json, math, argparse, collections
-HERE=os.path.dirname(os.path.abspath(__file__)); DATA=os.path.join(HERE,'..','data')
+from retrieval_data import data_path
+HERE=os.path.dirname(os.path.abspath(__file__)); DATA=os.path.dirname(data_path(HERE,'CLAIM_INTELLIGENCE_RECORDS.jsonl'))
 def loadjl(p): return [json.loads(l) for l in open(p,encoding='utf-8')] if os.path.exists(p) else []
 RECS=loadjl(os.path.join(DATA,'CLAIM_INTELLIGENCE_RECORDS.jsonl'))
 PLAYS={p['record_id']:p for p in loadjl(os.path.join(DATA,'CLAIM_STRATEGY_PLAYBOOKS.jsonl'))}

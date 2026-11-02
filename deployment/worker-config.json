@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "region": "us-east-2",
+  "timezone": "America/Los_Angeles",
+  "acquisition_enabled": false,
+  "notification_ready": false,
+  "source_retention": null,
+  "bucket": "REVIEW_REQUIRED",
+  "courtlistener_secret_arn": "REVIEW_REQUIRED",
+  "verified_api_limits": null,
+  "window": {
+    "start": "22:00",
+    "stop_admission": "05:30",
+    "stop": "06:00",
+    "report": "07:00"
+  },
+  "limits": {
+    "requests_per_minute": 4,
+    "requests_per_hour": 40,
+    "requests_per_rolling_day": 100,
+    "accepted_cases_per_night": 20,
+    "download_bytes_per_rolling_day": 2147483648,
+    "document_max_bytes": 33554432,
+    "s3_retained_bytes": 107374182400,
+    "monthly_hours": 248,
+    "monthly_projected_usd": 40,
+    "runtime_seconds": 28800
+  },
+  "source_data_warning": "Private source PDFs and extracted text may contain PII; no retention/deletion policy approved.",
+  "release_commit": null
+}

@@ -7,7 +7,7 @@ def build_response(claim, per_issue, meta, playbooks_by_mech):
     out={
      'meta':meta,
      '1_claim_overview':{
-        '[ACTIVE]_documented_facts':{k:claim.get(k) for k in ('loss_type','date_of_loss','property_type','state','carrier_position','damage_observations') if claim.get(k)},
+        '[ACTIVE]_supplied_facts':{k:claim.get(k) for k in ('loss_type','date_of_loss','property_type','state','carrier_position','damage_observations') if claim.get(k)},
         'missing_information':missing or ['none flagged']},
      '2_disputed_issues':[{'issue':pi['issue']['issue'],'mechanism':pi['issue']['damage_mechanism'],'component':pi['issue']['disputed_building_component']} for pi in per_issue],
      '3_carrier_position':[{'issue':pi['issue']['issue'],'[ACTIVE]_carrier_position':pi['issue']['carrier_active_position'],'documented_in_active_file':pi['issue']['carrier_position_documented'],'is_adverse':pi['issue']['carrier_position_is_adverse']} for pi in per_issue],
@@ -16,7 +16,7 @@ def build_response(claim, per_issue, meta, playbooks_by_mech):
         'competing_hypotheses':pi['hypotheses']} for pi in per_issue],
      '5_historical_intelligence':[{'issue':pi['issue']['issue'],
         '[HISTORICAL KB]_retrieved_cases':[{'case':h['parent_case'],'issue_id':h['issue_id'],'carrier_statement':h['carrier_statement'][:160],
-           'source':h['source_document'],'documented_outcome':h.get('outcome'),'statement_type':'CARRIER_ENGINEER_CONCLUSION' if h['carrier_position_documented'] else 'none','relevance':h['relevance']} for h in pi['retrieved']],
+           'source':h['source_document'],'documented_outcome':h.get('outcome'),'statement_type':h.get('statement_type') or 'UNSPECIFIED_IN_LEGACY_RECORD','relevance':h['relevance']} for h in pi['retrieved']],
         'applicable_playbooks':playbooks_by_mech.get(pi['issue']['damage_mechanism'],[])[:3]} for pi in per_issue],
      '6_investigation_opportunities':[{'issue':pi['issue']['issue'],'recommended':pi['gate']['missing_evidence']+pi['investigation']} for pi in per_issue],
      '7_strategy_assessment':[{'issue':pi['issue']['issue'],'recommendation':pi['gate']['recommendation'],

@@ -11,6 +11,7 @@ def append_version(data_dir, record_id, state, payload, actor='system', note='')
     return v
 def history(data_dir, record_id):
     if not os.path.exists(_store(data_dir)): return []
-    return [json.loads(l) for l in open(_store(data_dir),encoding='utf-8') if json.loads(l)['record_id']==record_id]
+    with open(_store(data_dir),encoding='utf-8') as f:
+        return [r for l in f if l.strip() for r in [json.loads(l)] if r['record_id']==record_id]
 def current_state(data_dir, record_id):
     h=history(data_dir,record_id); return h[-1]['state'] if h else None

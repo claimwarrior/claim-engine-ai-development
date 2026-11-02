@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Phase 3 - configurable high-value candidate filter. Scores a docket's AVAILABLE documents against 10
+"""Phase 3 - configurable high-value candidate filter. Scores a docket's AVAILABLE documents against
 evidence signals and assigns a RANKING tier. IMPORTANT: titles/descriptions are used for RANKING ONLY;
 the FINAL evidence classification must come from reading the actual documents (read-first stage). This
 component decides what to spend a resolve/download on, not what a case 'contains'.
@@ -11,6 +11,8 @@ DEFAULT_SIGNALS = {
  # signal name:                 (regex on doc description,                                       weight)
  'carrier_engineering_report':  (r'(carrier|defendant|insurer)[^.]{0,30}(engineer|forensic)|engineer|forensic|haag', 10),
  'independent_engineering_report':(r'(plaintiff|insured|independent)[^.]{0,30}(engineer|forensic)',                 10),
+ # A technical inspection title is a reason to READ, not proof of authorship or findings.
+ 'technical_inspection_report': (r'\b(?:roof|structural|plumbing|building|property|cause and origin)\b[^|]{0,120}\b(?:inspection|consulting)\b[^|]{0,50}\breport\b|\b(?:roof|structural|plumbing|building|property) inspection report\b', 8),
  'competing_expert_opinions':   (r'rebuttal|competing|opposing expert|supplemental expert',                        9),
  'denial_or_coverage_letter':   (r'denial|declin|coverage (determination|decision|position)|reservation of rights',8),
  'carrier_or_independent_estimate':(r'estimate|xactimate|scope of (repair|work)|appraisal award|supplement',       8),
@@ -24,7 +26,7 @@ TIER_RULES = {
  # tier: predicate over the set of matched signal names
  'A': lambda s: ('carrier_engineering_report' in s or 'independent_engineering_report' in s)
                 and (s & {'denial_or_coverage_letter','carrier_or_independent_estimate','court_technical_finding','competing_expert_opinions'}),
- 'B': lambda s: bool(s & {'carrier_engineering_report','independent_engineering_report','denial_or_coverage_letter','carrier_or_independent_estimate','testing_or_measurements','business_interruption'}),
+ 'B': lambda s: bool(s & {'carrier_engineering_report','independent_engineering_report','technical_inspection_report','denial_or_coverage_letter','carrier_or_independent_estimate','testing_or_measurements','business_interruption'}),
  'C': lambda s: bool(s & {'court_technical_finding','inspection_photographs','coverage_dispute'}),
 }
 class HighValueFilter:

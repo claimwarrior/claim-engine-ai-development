@@ -13,8 +13,10 @@ numpy>=1.26
 # tesseract-ocr   : tesseract                       (optional; only for scanned PDFs with no text layer)
 
 # --- Runtime inputs (NOT committed) ---
-# A CourtListener API token file, supplied at runtime as a command-line argument.
-# Obtain a token at https://www.courtlistener.com/ (Tier-3: 20/min, 250/hr, 1000/day rolling).
+# Scheduled worker reads CourtListener token from AWS Secrets Manager using its instance role.
+# No token value in command arguments/files. Verify actual account limits; old tier assumptions are not current entitlements.
+# AWS CLI v2, poppler-utils and tesseract-ocr must be pinned in the reviewed worker AMI.
+# Controller uses AWS Lambda runtime-provided boto3 (no local SDK required for offline tests).
 
 # --- External data (NOT in this repo; see SOURCE_DATA_MANIFEST.md) ---
 # CourtListener bulk data (public, CC Public Domain) and the original RECAP PDFs are fetched/streamed
